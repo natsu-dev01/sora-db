@@ -214,15 +214,21 @@
     "217540747858162@lid": {
       "jid": "217540747858162@lid",
       "name": "🫧 𝑺𝒂𝒓𝒂𝒊 𝑰𝒏𝒐ñ𝒂𝒏 𝑪𝒉𝒖𝒒𝒖𝒊𝒍í𝒏🫧",
-      "coins": 313,
+      "coins": 948,
       "bank": 0,
-      "xp": 45,
+      "xp": 79,
       "level": 1,
-      "lastDaily": 0,
-      "dailyStreak": 0,
-      "bestStreak": 0,
+      "lastDaily": 1795011548499,
+      "dailyStreak": 1,
+      "bestStreak": 1,
       "streakShields": 0,
-      "missions": null,
+      "missions": {
+        "date": "2026-11-18",
+        "progress": {
+          "daily": 1
+        },
+        "claimed": {}
+      },
       "lastChest": 0,
       "lastInterest": 0,
       "inventory": [],
@@ -244,6 +250,15 @@
           "value": 100,
           "imageUrl": "https://nekos.best/api/v2/waifu/5a244c24-f340-45e4-b638-b71ca0966bb8.png",
           "claimedAt": 1795009915011
+        },
+        {
+          "id": "1795011490383-20764",
+          "name": "Kaori",
+          "category": "Vocaloid",
+          "rarity": "Raro",
+          "value": 220,
+          "imageUrl": "https://nekos.best/api/v2/waifu/e8293828-78e0-4599-bc67-c8acddece2ec.png",
+          "claimedAt": 1795011500058
         }
       ],
       "stocks": {},
@@ -274,10 +289,10 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1794949691022,
-      "updatedAt": 1795011480277,
-      "lastFish": 1794951066828,
-      "lastMine": 1794951074194,
-      "lastHunt": 1794951085928,
+      "updatedAt": 1795011549165,
+      "lastFish": 1795011503435,
+      "lastMine": 1795011507377,
+      "lastHunt": 1795011511684,
       "lastWork": 1795011480276
     },
     "68509795106958@lid": {
@@ -1224,6 +1239,6 @@
   },
   "settings": {},
   "stats": {
-    "commandsUsed": 571
+    "commandsUsed": 576
   }
 }
