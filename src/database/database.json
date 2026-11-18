@@ -100,7 +100,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1794805571112,
-      "updatedAt": 1795012939429,
+      "updatedAt": 1795014281485,
       "lastFish": 1795011015229,
       "lastCrime": 1794834726652,
       "lastMendigo": 1794887218121,
@@ -220,7 +220,7 @@
     "217540747858162@lid": {
       "jid": "217540747858162@lid",
       "name": "🫧 𝑺𝒂𝒓𝒂𝒊 𝑰𝒏𝒐ñ𝒂𝒏 𝑪𝒉𝒖𝒒𝒖𝒊𝒍í𝒏🫧",
-      "coins": 948,
+      "coins": 1003,
       "bank": 0,
       "xp": 79,
       "level": 1,
@@ -265,6 +265,15 @@
           "value": 220,
           "imageUrl": "https://nekos.best/api/v2/waifu/e8293828-78e0-4599-bc67-c8acddece2ec.png",
           "claimedAt": 1795011500058
+        },
+        {
+          "id": "1795014263543-30216",
+          "name": "Mika",
+          "category": "Anime",
+          "rarity": "Raro",
+          "value": 220,
+          "imageUrl": "https://nekos.best/api/v2/waifu/480dc366-3f0e-4152-a24e-7552374b0e08.png",
+          "claimedAt": 1795014275137
         }
       ],
       "stocks": {},
@@ -295,7 +304,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1794949691022,
-      "updatedAt": 1795011549165,
+      "updatedAt": 1795014275137,
       "lastFish": 1795011503435,
       "lastMine": 1795011507377,
       "lastHunt": 1795011511684,
@@ -1434,6 +1443,6 @@
   },
   "settings": {},
   "stats": {
-    "commandsUsed": 607
+    "commandsUsed": 609
   }
 }
