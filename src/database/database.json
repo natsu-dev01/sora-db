@@ -230,7 +230,7 @@
     "217540747858162@lid": {
       "jid": "217540747858162@lid",
       "name": "🫧 𝑺𝒂𝒓𝒂𝒊 𝑰𝒏𝒐ñ𝒂𝒏 𝑪𝒉𝒖𝒒𝒖𝒊𝒍í𝒏🫧",
-      "coins": 2562,
+      "coins": 2674,
       "bank": 0,
       "xp": 325,
       "level": 4,
@@ -302,6 +302,15 @@
           "value": 220,
           "imageUrl": "https://nekos.best/api/v2/waifu/a16f8f5c-4d9e-4d02-a85e-cde000408b8d.png",
           "claimedAt": 1795023520951
+        },
+        {
+          "id": "1795037213831-61745",
+          "name": "Asuka",
+          "category": "Juego",
+          "rarity": "Épico",
+          "value": 450,
+          "imageUrl": "https://nekos.best/api/v2/waifu/79cfe3e7-f786-4c28-b640-befc123cc9c3.png",
+          "claimedAt": 1795037232654
         }
       ],
       "stocks": {},
@@ -332,7 +341,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1794949691022,
-      "updatedAt": 1795037119800,
+      "updatedAt": 1795037232654,
       "lastFish": 1795037089239,
       "lastMine": 1795037119800,
       "lastHunt": 1795037112766,
@@ -1609,6 +1618,6 @@
   },
   "settings": {},
   "stats": {
-    "commandsUsed": 800
+    "commandsUsed": 803
   }
 }
