@@ -1131,7 +1131,7 @@
     },
     "6855573151806@lid": {
       "jid": "6855573151806@lid",
-      "name": "",
+      "name": "Henry",
       "coins": 0,
       "bank": 0,
       "xp": 0,
@@ -1173,7 +1173,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795011124008,
-      "updatedAt": 1795011124029
+      "updatedAt": 1795011486378
     },
     "6855573151806@s.whatsapp.net": {
       "jid": "6855573151806@s.whatsapp.net",
@@ -1224,6 +1224,6 @@
   },
   "settings": {},
   "stats": {
-    "commandsUsed": 569
+    "commandsUsed": 571
   }
 }
