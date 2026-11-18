@@ -3,10 +3,10 @@
     "276995896258574@lid": {
       "jid": "276995896258574@lid",
       "name": "Manuel VG",
-      "coins": 1000000142,
+      "coins": 1000000273,
       "bank": 1000150499,
-      "xp": 175,
-      "level": 2,
+      "xp": 209,
+      "level": 3,
       "lastDaily": 1794806696640,
       "dailyStreak": 0,
       "bestStreak": 0,
@@ -94,14 +94,14 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1794805571112,
-      "updatedAt": 1795010830554,
-      "lastFish": 1794835056483,
+      "updatedAt": 1795011015229,
+      "lastFish": 1795011015229,
       "lastCrime": 1794834726652,
       "lastMendigo": 1794887218121,
       "lastHunt": 1794887342244,
       "lastMine": 1794930563434,
       "lastSalary": 1794952025068,
-      "lastWork": 1795009957579
+      "lastWork": 1795011011656
     },
     "928616320@s.whatsapp.net": {
       "jid": "928616320@s.whatsapp.net",
@@ -1127,6 +1127,6 @@
   },
   "settings": {},
   "stats": {
-    "commandsUsed": 555
+    "commandsUsed": 560
   }
 }
