@@ -5,7 +5,7 @@
       "name": "Manuel VG",
       "coins": 999999999,
       "bank": 1000150499,
-      "xp": 229,
+      "xp": 238,
       "level": 3,
       "lastDaily": 1795011637062,
       "dailyStreak": 1,
@@ -91,13 +91,13 @@
       "pet": {
         "name": "Sora",
         "adoptedAt": 1795017408606,
-        "hunger": 80,
-        "happiness": 80,
-        "xp": 0,
-        "lastFed": 0,
-        "lastPlayed": 0,
+        "hunger": 100,
+        "happiness": 100,
+        "xp": 30,
+        "lastFed": 1795017511017,
+        "lastPlayed": 1795017530939,
         "lastCare": 0,
-        "lastDecay": 1795017493341
+        "lastDecay": 1795017530939
       },
       "loanPrincipal": 0,
       "loanDebt": 0,
@@ -110,7 +110,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1794805571112,
-      "updatedAt": 1795017493341,
+      "updatedAt": 1795017530939,
       "lastFish": 1795011015229,
       "lastCrime": 1794834726652,
       "lastMendigo": 1794887218121,
@@ -1499,6 +1499,6 @@
   },
   "settings": {},
   "stats": {
-    "commandsUsed": 669
+    "commandsUsed": 671
   }
 }
