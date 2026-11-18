@@ -5,7 +5,7 @@
       "name": "Manuel VG",
       "coins": 999999999,
       "bank": 1000150499,
-      "xp": 238,
+      "xp": 278,
       "level": 3,
       "lastDaily": 1795011637062,
       "dailyStreak": 1,
@@ -73,6 +73,15 @@
           "boughtAt": 1794950402957,
           "invested": 7349999,
           "totalEarned": 31865
+        },
+        "hotel": {
+          "level": 2,
+          "staff": 0,
+          "prestige": 0,
+          "lastCollect": 1795044582987,
+          "boughtAt": 1795044569708,
+          "invested": 429000,
+          "totalEarned": 41
         }
       },
       "insuranceUntil": 0,
@@ -110,7 +119,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1794805571112,
-      "updatedAt": 1795044527923,
+      "updatedAt": 1795044599156,
       "lastFish": 1795011015229,
       "lastCrime": 1794834726652,
       "lastMendigo": 1794887218121,
@@ -1647,6 +1656,6 @@
   },
   "settings": {},
   "stats": {
-    "commandsUsed": 879
+    "commandsUsed": 883
   }
 }
