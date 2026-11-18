@@ -37,7 +37,7 @@
     "byeMsg": "",
     "desc": "",
     "rules": "",
-    "welcome": false,
+    "welcome": true,
     "bye": false,
     "antilink": false,
     "muted": false,
@@ -48,7 +48,7 @@
     "market": [],
     "jid": "120363432310142560@g.us",
     "createdAt": 1794832157566,
-    "updatedAt": 1794832157566
+    "updatedAt": 1795017217808
   },
   "120363405079498012@g.us": {
     "warns": {},
