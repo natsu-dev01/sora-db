@@ -94,7 +94,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1794805571112,
-      "updatedAt": 1795010008193,
+      "updatedAt": 1795010048395,
       "lastFish": 1794835056483,
       "lastCrime": 1794834726652,
       "lastMendigo": 1794887218121,
@@ -581,9 +581,9 @@
     "211875769888919@lid": {
       "jid": "211875769888919@lid",
       "name": "El desconocido nose xd",
-      "coins": 75,
+      "coins": 133,
       "bank": 0,
-      "xp": 25,
+      "xp": 47,
       "level": 1,
       "lastDaily": 0,
       "dailyStreak": 0,
@@ -628,9 +628,9 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1794958949451,
-      "updatedAt": 1794968030088,
+      "updatedAt": 1795010062417,
       "lastMine": 1794959468575,
-      "lastWork": 1794959621374
+      "lastWork": 1795010062417
     },
     "57995580944547@lid": {
       "jid": "57995580944547@lid",
@@ -1127,6 +1127,6 @@
   },
   "settings": {},
   "stats": {
-    "commandsUsed": 535
+    "commandsUsed": 537
   }
 }
