@@ -89,7 +89,7 @@
       "lastTesoro": 1794887143139,
       "birthday": "",
       "pet": {
-        "name": "dorita",
+        "name": "Sora",
         "adoptedAt": 1795017408606,
         "hunger": 80,
         "happiness": 80,
@@ -97,7 +97,7 @@
         "lastFed": 0,
         "lastPlayed": 0,
         "lastCare": 0,
-        "lastDecay": 1795017408606
+        "lastDecay": 1795017493341
       },
       "loanPrincipal": 0,
       "loanDebt": 0,
@@ -110,7 +110,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1794805571112,
-      "updatedAt": 1795017417247,
+      "updatedAt": 1795017493341,
       "lastFish": 1795011015229,
       "lastCrime": 1794834726652,
       "lastMendigo": 1794887218121,
@@ -1499,6 +1499,6 @@
   },
   "settings": {},
   "stats": {
-    "commandsUsed": 668
+    "commandsUsed": 669
   }
 }
