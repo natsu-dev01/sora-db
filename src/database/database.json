@@ -230,9 +230,9 @@
     "217540747858162@lid": {
       "jid": "217540747858162@lid",
       "name": "🫧 𝑺𝒂𝒓𝒂𝒊 𝑰𝒏𝒐ñ𝒂𝒏 𝑪𝒉𝒖𝒒𝒖𝒊𝒍í𝒏🫧",
-      "coins": 1461,
+      "coins": 1563,
       "bank": 0,
-      "xp": 142,
+      "xp": 151,
       "level": 2,
       "lastDaily": 1795011548499,
       "dailyStreak": 1,
@@ -293,6 +293,15 @@
           "value": 100,
           "imageUrl": "https://nekos.best/api/v2/waifu/91de1fb4-28ea-430e-b2af-622856b912e4.png",
           "claimedAt": 1795021261734
+        },
+        {
+          "id": "1795023513055-76192",
+          "name": "Haruto",
+          "category": "Vocaloid",
+          "rarity": "Raro",
+          "value": 220,
+          "imageUrl": "https://nekos.best/api/v2/waifu/a16f8f5c-4d9e-4d02-a85e-cde000408b8d.png",
+          "claimedAt": 1795023520951
         }
       ],
       "stocks": {},
@@ -323,10 +332,10 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1794949691022,
-      "updatedAt": 1795023504058,
+      "updatedAt": 1795023524851,
       "lastFish": 1795021234534,
       "lastMine": 1795011507377,
-      "lastHunt": 1795011511684,
+      "lastHunt": 1795023524851,
       "lastWork": 1795023504058
     },
     "68509795106958@lid": {
@@ -1554,6 +1563,6 @@
   },
   "settings": {},
   "stats": {
-    "commandsUsed": 704
+    "commandsUsed": 708
   }
 }
