@@ -213,7 +213,7 @@
     "217540747858162@lid": {
       "jid": "217540747858162@lid",
       "name": "🫧 𝑺𝒂𝒓𝒂𝒊 𝑰𝒏𝒐ñ𝒂𝒏 𝑪𝒉𝒖𝒒𝒖𝒊𝒍í𝒏🫧",
-      "coins": 236,
+      "coins": 261,
       "bank": 0,
       "xp": 35,
       "level": 1,
@@ -234,6 +234,15 @@
           "value": 100,
           "imageUrl": "https://nekos.best/api/v2/waifu/b85be8ee-fd70-41e6-9092-b56de68cb03e.png",
           "claimedAt": 1794949729590
+        },
+        {
+          "id": "1795009886750-96332",
+          "name": "Daiki",
+          "category": "Fantasia",
+          "rarity": "Común",
+          "value": 100,
+          "imageUrl": "https://nekos.best/api/v2/waifu/5a244c24-f340-45e4-b638-b71ca0966bb8.png",
+          "claimedAt": 1795009915011
         }
       ],
       "stocks": {},
@@ -264,7 +273,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1794949691022,
-      "updatedAt": 1795009226809,
+      "updatedAt": 1795009915011,
       "lastFish": 1794951066828,
       "lastMine": 1794951074194,
       "lastHunt": 1794951085928,
@@ -1117,6 +1126,6 @@
   },
   "settings": {},
   "stats": {
-    "commandsUsed": 527
+    "commandsUsed": 530
   }
 }
