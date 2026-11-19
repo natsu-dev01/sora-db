@@ -268,7 +268,8 @@
       "missions": {
         "date": "2026-11-19",
         "progress": {
-          "work": 2
+          "work": 2,
+          "sticker": 1
         },
         "claimed": {}
       },
@@ -419,7 +420,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1794949691022,
-      "updatedAt": 1795097628921,
+      "updatedAt": 1795099580232,
       "lastFish": 1795045550170,
       "lastMine": 1795041002542,
       "lastHunt": 1795091775198,
@@ -2174,6 +2175,6 @@
   },
   "settings": {},
   "stats": {
-    "commandsUsed": 1102
+    "commandsUsed": 1103
   }
 }
