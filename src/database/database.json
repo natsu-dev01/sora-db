@@ -4,7 +4,7 @@
       "jid": "276995896258574@lid",
       "name": "Manuel VG",
       "coins": 1000002467,
-      "bank": 1000150500,
+      "bank": 1000225500,
       "xp": 324,
       "level": 4,
       "lastDaily": 1795011637062,
@@ -19,7 +19,7 @@
         "claimed": {}
       },
       "lastChest": 0,
-      "lastInterest": 1795010118423,
+      "lastInterest": 1795119502979,
       "inventory": [
         {
           "id": "booster",
@@ -128,7 +128,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1794805571112,
-      "updatedAt": 1795119490101,
+      "updatedAt": 1795119502979,
       "lastFish": 1795058586944,
       "lastCrime": 1794834726652,
       "lastMendigo": 1794887218121,
@@ -2267,6 +2267,6 @@
   },
   "settings": {},
   "stats": {
-    "commandsUsed": 1132
+    "commandsUsed": 1133
   }
 }
