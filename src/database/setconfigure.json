@@ -33,7 +33,14 @@
   },
   "120363432310142560@g.us": {
     "warns": {},
-    "bans": [],
+    "bans": [
+      {
+        "jid": "84908013805737@lid",
+        "reason": "llamada 📞 no se permitio",
+        "by": "276995896258574@lid",
+        "at": 1795110065062
+      }
+    ],
     "warnLimit": 3,
     "floodLimit": 8,
     "raidLimit": 5,
@@ -55,7 +62,7 @@
     "market": [],
     "jid": "120363432310142560@g.us",
     "createdAt": 1794832157566,
-    "updatedAt": 1795109900266
+    "updatedAt": 1795110065062
   },
   "120363405079498012@g.us": {
     "warns": {},
