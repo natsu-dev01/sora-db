@@ -1216,15 +1216,21 @@
     "257694330040468@lid": {
       "jid": "257694330040468@lid",
       "name": "Jeff",
-      "coins": 0,
+      "coins": 551,
       "bank": 0,
-      "xp": 0,
+      "xp": 19,
       "level": 1,
-      "lastDaily": 0,
-      "dailyStreak": 0,
-      "bestStreak": 0,
+      "lastDaily": 1795123405929,
+      "dailyStreak": 1,
+      "bestStreak": 1,
       "streakShields": 0,
-      "missions": null,
+      "missions": {
+        "date": "2026-11-19",
+        "progress": {
+          "daily": 1
+        },
+        "claimed": {}
+      },
       "lastChest": 0,
       "lastInterest": 0,
       "inventory": [],
@@ -1257,7 +1263,8 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795008503837,
-      "updatedAt": 1795008503837
+      "updatedAt": 1795123406159,
+      "lastHunt": 1795123399687
     },
     "250676605112502@lid": {
       "jid": "250676605112502@lid",
@@ -2322,6 +2329,6 @@
   },
   "settings": {},
   "stats": {
-    "commandsUsed": 1155
+    "commandsUsed": 1157
   }
 }
