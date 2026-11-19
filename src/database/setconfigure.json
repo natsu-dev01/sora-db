@@ -89,7 +89,26 @@
     "updatedAt": 1794969332773
   },
   "120363427092759705@g.us": {
+    "warns": {},
+    "welcomeMsg": "",
+    "byeMsg": "",
+    "desc": "",
+    "rules": "",
+    "welcome": false,
+    "bye": false,
+    "antilink": false,
+    "muted": false,
+    "auction": null,
+    "tournament": null,
+    "giveaway": null,
+    "prediction": null,
+    "market": [],
     "jid": "120363427092759705@g.us",
+    "createdAt": 1794972055048,
+    "updatedAt": 1794972055048
+  },
+  "120363411405241946@g.us": {
+    "jid": "120363411405241946@g.us",
     "welcome": false,
     "bye": false,
     "antilink": false,
@@ -104,7 +123,7 @@
     "giveaway": null,
     "prediction": null,
     "market": [],
-    "createdAt": 1794972055048,
-    "updatedAt": 1794972055048
+    "createdAt": 1795052596458,
+    "updatedAt": 1795052596458
   }
 }
