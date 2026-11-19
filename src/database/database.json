@@ -3,7 +3,7 @@
     "276995896258574@lid": {
       "jid": "276995896258574@lid",
       "name": "Manuel VG",
-      "coins": 999602467,
+      "coins": 999999999,
       "bank": 1000225500,
       "xp": 349,
       "level": 4,
@@ -137,7 +137,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1794805571112,
-      "updatedAt": 1795119635480,
+      "updatedAt": 1795119703048,
       "lastFish": 1795058586944,
       "lastCrime": 1794834726652,
       "lastMendigo": 1794887218121,
@@ -2276,6 +2276,6 @@
   },
   "settings": {},
   "stats": {
-    "commandsUsed": 1139
+    "commandsUsed": 1141
   }
 }
