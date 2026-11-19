@@ -257,9 +257,9 @@
     "217540747858162@lid": {
       "jid": "217540747858162@lid",
       "name": "🫧 𝑺𝒂𝒓𝒂𝒊 𝑰𝒏𝒐ñ𝒂𝒏 𝑪𝒉𝒖𝒒𝒖𝒊𝒍í𝒏🫧",
-      "coins": 2452,
+      "coins": 2560,
       "bank": 0,
-      "xp": 569,
+      "xp": 579,
       "level": 6,
       "lastDaily": 1795011548499,
       "dailyStreak": 1,
@@ -380,6 +380,15 @@
           "value": 100,
           "imageUrl": "https://nekos.best/api/v2/waifu/cad16204-a210-4502-976b-a6c9ffc25b1b.png",
           "claimedAt": 1795092189121
+        },
+        {
+          "id": "1795097615538-81477",
+          "name": "Itsuki",
+          "category": "Fantasia",
+          "rarity": "Común",
+          "value": 100,
+          "imageUrl": "https://nekos.best/api/v2/waifu/33b8a020-830c-40d8-8d5a-588c7bcfd676.png",
+          "claimedAt": 1795097628921
         }
       ],
       "stocks": {},
@@ -410,11 +419,11 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1794949691022,
-      "updatedAt": 1795092189121,
+      "updatedAt": 1795097628921,
       "lastFish": 1795045550170,
       "lastMine": 1795041002542,
       "lastHunt": 1795091775198,
-      "lastWork": 1795092172574
+      "lastWork": 1795097611065
     },
     "68509795106958@lid": {
       "jid": "68509795106958@lid",
@@ -2165,6 +2174,6 @@
   },
   "settings": {},
   "stats": {
-    "commandsUsed": 1088
+    "commandsUsed": 1091
   }
 }
