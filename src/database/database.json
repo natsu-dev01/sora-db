@@ -128,7 +128,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1794805571112,
-      "updatedAt": 1795092142292,
+      "updatedAt": 1795092244721,
       "lastFish": 1795058586944,
       "lastCrime": 1794834726652,
       "lastMendigo": 1794887218121,
@@ -257,7 +257,7 @@
     "217540747858162@lid": {
       "jid": "217540747858162@lid",
       "name": "🫧 𝑺𝒂𝒓𝒂𝒊 𝑰𝒏𝒐ñ𝒂𝒏 𝑪𝒉𝒖𝒒𝒖𝒊𝒍í𝒏🫧",
-      "coins": 2427,
+      "coins": 2452,
       "bank": 0,
       "xp": 569,
       "level": 6,
@@ -371,6 +371,15 @@
           "value": 100,
           "imageUrl": "https://nekos.best/api/v2/waifu/823f0b76-e8ef-498e-9d99-3a9b3e5bbe64.png",
           "claimedAt": 1795044919653
+        },
+        {
+          "id": "1795092176987-41086",
+          "name": "Sakura",
+          "category": "Original",
+          "rarity": "Común",
+          "value": 100,
+          "imageUrl": "https://nekos.best/api/v2/waifu/cad16204-a210-4502-976b-a6c9ffc25b1b.png",
+          "claimedAt": 1795092189121
         }
       ],
       "stocks": {},
@@ -401,7 +410,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1794949691022,
-      "updatedAt": 1795092172896,
+      "updatedAt": 1795092189121,
       "lastFish": 1795045550170,
       "lastMine": 1795041002542,
       "lastHunt": 1795091775198,
@@ -2156,6 +2165,6 @@
   },
   "settings": {},
   "stats": {
-    "commandsUsed": 1062
+    "commandsUsed": 1065
   }
 }
