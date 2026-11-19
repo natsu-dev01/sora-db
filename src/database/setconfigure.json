@@ -88,7 +88,7 @@
     "market": [],
     "jid": "120363405079498012@g.us",
     "createdAt": 1794949471686,
-    "updatedAt": 1795089806787
+    "updatedAt": 1795119421064
   },
   "120363409514027628@g.us": {
     "warns": {},
@@ -111,6 +111,10 @@
   },
   "120363427092759705@g.us": {
     "warns": {},
+    "bans": [],
+    "warnLimit": 3,
+    "floodLimit": 8,
+    "raidLimit": 5,
     "welcomeMsg": "",
     "byeMsg": "",
     "desc": "",
@@ -118,6 +122,9 @@
     "welcome": false,
     "bye": false,
     "antilink": false,
+    "antiCall": false,
+    "antiFlood": false,
+    "antiRaid": false,
     "muted": false,
     "auction": null,
     "tournament": null,
