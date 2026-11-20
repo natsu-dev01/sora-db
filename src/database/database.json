@@ -3,7 +3,7 @@
     "276995896258574@lid": {
       "jid": "276995896258574@lid",
       "name": "Manuel VG",
-      "coins": 999999999,
+      "coins": 1000000054,
       "bank": 1000225500,
       "xp": 369,
       "level": 4,
@@ -69,6 +69,15 @@
           "value": 100,
           "imageUrl": "https://nekos.best/api/v2/waifu/1aa4ecdd-4e54-42b9-8b07-b7b8ed950693.png",
           "claimedAt": 1795044948371
+        },
+        {
+          "id": "1795151536368-43600",
+          "name": "Emi",
+          "category": "Manga",
+          "rarity": "Raro",
+          "value": 220,
+          "imageUrl": "https://nekos.best/api/v2/waifu/b563077c-5f06-46cc-bf6b-7ae1722e5fd7.png",
+          "claimedAt": 1795151565528
         }
       ],
       "stocks": {},
@@ -137,7 +146,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1794805571112,
-      "updatedAt": 1795148020257,
+      "updatedAt": 1795151565528,
       "lastFish": 1795058586944,
       "lastCrime": 1794834726652,
       "lastMendigo": 1794887218121,
@@ -2540,6 +2549,6 @@
     "botTheme": "normal"
   },
   "stats": {
-    "commandsUsed": 1351
+    "commandsUsed": 1354
   }
 }
