@@ -266,7 +266,7 @@
     "217540747858162@lid": {
       "jid": "217540747858162@lid",
       "name": "🫧 𝑺𝒂𝒓𝒂𝒊 𝑰𝒏𝒐ñ𝒂𝒏 𝑪𝒉𝒖𝒒𝒖𝒊𝒍í𝒏🫧",
-      "coins": 140,
+      "coins": 195,
       "bank": 223,
       "xp": 794,
       "level": 8,
@@ -462,6 +462,15 @@
           "value": 220,
           "imageUrl": "https://nekos.best/api/v2/waifu/00b5a07a-a88c-4dab-8836-d3d821aa9626.png",
           "claimedAt": 1795149447161
+        },
+        {
+          "id": "1795149639348-43542",
+          "name": "Rei",
+          "category": "Juego",
+          "rarity": "Raro",
+          "value": 220,
+          "imageUrl": "https://nekos.best/api/v2/waifu/5c46bde7-7e1d-482b-84cb-b089e54c1c61.png",
+          "claimedAt": 1795149667737
         }
       ],
       "stocks": {},
@@ -492,7 +501,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1794949691022,
-      "updatedAt": 1795149627465,
+      "updatedAt": 1795149667737,
       "lastFish": 1795148309890,
       "lastMine": 1795149484619,
       "lastHunt": 1795149586294,
@@ -2533,6 +2542,6 @@
     "botTheme": "normal"
   },
   "stats": {
-    "commandsUsed": 1304
+    "commandsUsed": 1306
   }
 }
