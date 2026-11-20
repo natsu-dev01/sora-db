@@ -5,7 +5,7 @@
       "name": "Manuel VG",
       "coins": 999999999,
       "bank": 1000225500,
-      "xp": 349,
+      "xp": 369,
       "level": 4,
       "lastDaily": 1795011637062,
       "dailyStreak": 1,
@@ -137,7 +137,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1794805571112,
-      "updatedAt": 1795142999409,
+      "updatedAt": 1795143061274,
       "lastFish": 1795058586944,
       "lastCrime": 1794834726652,
       "lastMendigo": 1794887218121,
@@ -2470,6 +2470,6 @@
     "botTheme": "normal"
   },
   "stats": {
-    "commandsUsed": 1212
+    "commandsUsed": 1216
   }
 }
