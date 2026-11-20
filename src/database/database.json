@@ -2611,9 +2611,21 @@
   },
   "settings": {
     "botTheme": "normal",
-    "rwPending": {}
+    "rwPending": {},
+    "userLanguages": {
+      "57995580944547@lid": {
+        "lang": "es",
+        "mode": "auto",
+        "at": 1795192229024
+      },
+      "112009005772952@lid": {
+        "lang": "es",
+        "mode": "auto",
+        "at": 1795192229237
+      }
+    }
   },
   "stats": {
-    "commandsUsed": 1546
+    "commandsUsed": 1547
   }
 }
