@@ -275,8 +275,8 @@
     "217540747858162@lid": {
       "jid": "217540747858162@lid",
       "name": "🫧 𝑺𝒂𝒓𝒂𝒊 𝑰𝒏𝒐ñ𝒂𝒏 𝑪𝒉𝒖𝒒𝒖𝒊𝒍í𝒏🫧",
-      "coins": 318,
-      "bank": 2487,
+      "coins": 0,
+      "bank": 2805,
       "xp": 1043,
       "level": 11,
       "lastDaily": 1795145508408,
@@ -527,7 +527,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1794949691022,
-      "updatedAt": 1795153849915,
+      "updatedAt": 1795153857013,
       "lastFish": 1795153839867,
       "lastMine": 1795153845072,
       "lastHunt": 1795153849915,
@@ -2573,6 +2573,6 @@
     "rwPending": {}
   },
   "stats": {
-    "commandsUsed": 1403
+    "commandsUsed": 1404
   }
 }
