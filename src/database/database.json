@@ -146,7 +146,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1794805571112,
-      "updatedAt": 1795209690740,
+      "updatedAt": 1795209754778,
       "lastFish": 1795058586944,
       "lastCrime": 1794834726652,
       "lastMendigo": 1794887218121,
@@ -2667,7 +2667,7 @@
       "112009005772952@lid": {
         "lang": "es",
         "mode": "auto",
-        "at": 1795209691088
+        "at": 1795209755031
       },
       "61539063214327@lid": {
         "lang": "es",
@@ -2725,13 +2725,13 @@
         "at": 1795207519686
       },
       "276995896258574@lid": {
-        "lang": "tr",
+        "lang": "es",
         "mode": "manual",
-        "at": 1795209571249
+        "at": 1795209737898
       }
     }
   },
   "stats": {
-    "commandsUsed": 1628
+    "commandsUsed": 1632
   }
 }
