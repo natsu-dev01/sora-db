@@ -275,10 +275,10 @@
     "217540747858162@lid": {
       "jid": "217540747858162@lid",
       "name": "🫧 𝑺𝒂𝒓𝒂𝒊 𝑰𝒏𝒐ñ𝒂𝒏 𝑪𝒉𝒖𝒒𝒖𝒊𝒍í𝒏🫧",
-      "coins": 2898,
+      "coins": 563,
       "bank": 0,
-      "xp": 1062,
-      "level": 11,
+      "xp": 1113,
+      "level": 12,
       "lastDaily": 1795145508408,
       "dailyStreak": 2,
       "bestStreak": 2,
@@ -501,7 +501,17 @@
       ],
       "stocks": {},
       "farm": null,
-      "businesses": {},
+      "businesses": {
+        "limonada": {
+          "level": 1,
+          "staff": 0,
+          "prestige": 0,
+          "lastCollect": 1795154258390,
+          "boughtAt": 1795154258390,
+          "invested": 2500,
+          "totalEarned": 0
+        }
+      },
       "insuranceUntil": 0,
       "lastTrivia": 0,
       "lastMemoria": 0,
@@ -527,10 +537,10 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1794949691022,
-      "updatedAt": 1795154239009,
+      "updatedAt": 1795154306048,
       "lastFish": 1795154100521,
-      "lastMine": 1795153845072,
-      "lastHunt": 1795153849915,
+      "lastMine": 1795154275529,
+      "lastHunt": 1795154306048,
       "lastWork": 1795154089886,
       "lastCrime": 1795153578328,
       "lastSuerte": 1795153644500,
@@ -2570,9 +2580,21 @@
   },
   "settings": {
     "botTheme": "normal",
-    "rwPending": {}
+    "rwPending": {
+      "120363432310142560@g.us": {
+        "id": "1795154291811-50281",
+        "name": "Ren",
+        "category": "Anime",
+        "rarity": "Raro",
+        "rarityEmoji": "💙",
+        "value": 220,
+        "imageUrl": "https://nekos.best/api/v2/waifu/1fa0d5ed-c293-40d2-a5ec-2a98cbfdea20.png",
+        "claimedBy": null,
+        "expiresAt": 1795154893503
+      }
+    }
   },
   "stats": {
-    "commandsUsed": 1420
+    "commandsUsed": 1427
   }
 }
