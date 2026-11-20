@@ -266,7 +266,7 @@
     "217540747858162@lid": {
       "jid": "217540747858162@lid",
       "name": "🫧 𝑺𝒂𝒓𝒂𝒊 𝑰𝒏𝒐ñ𝒂𝒏 𝑪𝒉𝒖𝒒𝒖𝒊𝒍í𝒏🫧",
-      "coins": 730,
+      "coins": 785,
       "bank": 0,
       "xp": 758,
       "level": 8,
@@ -453,6 +453,15 @@
           "value": 100,
           "imageUrl": "https://nekos.best/api/v2/waifu/a9959b12-32fc-4c9f-9811-d75c14872fc1.png",
           "claimedAt": 1795148479400
+        },
+        {
+          "id": "1795149428873-66381",
+          "name": "Kaori",
+          "category": "Juego",
+          "rarity": "Raro",
+          "value": 220,
+          "imageUrl": "https://nekos.best/api/v2/waifu/00b5a07a-a88c-4dab-8836-d3d821aa9626.png",
+          "claimedAt": 1795149447161
         }
       ],
       "stocks": {},
@@ -483,7 +492,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1794949691022,
-      "updatedAt": 1795149403102,
+      "updatedAt": 1795149447161,
       "lastFish": 1795148309890,
       "lastMine": 1795148435965,
       "lastHunt": 1795148314833,
@@ -2524,6 +2533,6 @@
     "botTheme": "normal"
   },
   "stats": {
-    "commandsUsed": 1286
+    "commandsUsed": 1289
   }
 }
