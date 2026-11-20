@@ -275,7 +275,7 @@
     "217540747858162@lid": {
       "jid": "217540747858162@lid",
       "name": "🫧 𝑺𝒂𝒓𝒂𝒊 𝑰𝒏𝒐ñ𝒂𝒏 𝑪𝒉𝒖𝒒𝒖𝒊𝒍í𝒏🫧",
-      "coins": 135,
+      "coins": 247,
       "bank": 0,
       "xp": 918,
       "level": 10,
@@ -478,6 +478,15 @@
           "value": 220,
           "imageUrl": "https://nekos.best/api/v2/waifu/5c46bde7-7e1d-482b-84cb-b089e54c1c61.png",
           "claimedAt": 1795149667737
+        },
+        {
+          "id": "1795152056063-16583",
+          "name": "Aiko",
+          "category": "Manga",
+          "rarity": "Épico",
+          "value": 450,
+          "imageUrl": "https://nekos.best/api/v2/waifu/b50bc91f-5413-4269-9ce5-565331c4726d.png",
+          "claimedAt": 1795152295520
         }
       ],
       "stocks": {},
@@ -508,7 +517,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1794949691022,
-      "updatedAt": 1795151939371,
+      "updatedAt": 1795152295520,
       "lastFish": 1795150931256,
       "lastMine": 1795150898321,
       "lastHunt": 1795150761489,
@@ -2547,21 +2556,9 @@
   },
   "settings": {
     "botTheme": "normal",
-    "rwPending": {
-      "120363432310142560@g.us": {
-        "id": "1795152056063-16583",
-        "name": "Aiko",
-        "category": "Manga",
-        "rarity": "Épico",
-        "rarityEmoji": "💜",
-        "value": 450,
-        "imageUrl": "https://nekos.best/api/v2/waifu/b50bc91f-5413-4269-9ce5-565331c4726d.png",
-        "claimedBy": null,
-        "expiresAt": 1795152658130
-      }
-    }
+    "rwPending": {}
   },
   "stats": {
-    "commandsUsed": 1360
+    "commandsUsed": 1361
   }
 }
