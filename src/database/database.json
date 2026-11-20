@@ -709,9 +709,9 @@
     "24743474376954@lid": {
       "jid": "24743474376954@lid",
       "name": "Hola",
-      "coins": 127,
+      "coins": 769,
       "bank": 0,
-      "xp": 28,
+      "xp": 36,
       "level": 1,
       "lastDaily": 0,
       "dailyStreak": 0,
@@ -750,8 +750,9 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1794956759619,
-      "updatedAt": 1794962061541,
-      "lastWork": 1794962061541
+      "updatedAt": 1795135882454,
+      "lastWork": 1794962061541,
+      "lastSuerte": 1795135882454
     },
     "211875769888919@lid": {
       "jid": "211875769888919@lid",
@@ -2421,6 +2422,6 @@
   },
   "settings": {},
   "stats": {
-    "commandsUsed": 1175
+    "commandsUsed": 1176
   }
 }
