@@ -275,7 +275,7 @@
     "217540747858162@lid": {
       "jid": "217540747858162@lid",
       "name": "🫧 𝑺𝒂𝒓𝒂𝒊 𝑰𝒏𝒐ñ𝒂𝒏 𝑪𝒉𝒖𝒒𝒖𝒊𝒍í𝒏🫧",
-      "coins": 528,
+      "coins": 553,
       "bank": 0,
       "xp": 953,
       "level": 10,
@@ -487,6 +487,15 @@
           "value": 450,
           "imageUrl": "https://nekos.best/api/v2/waifu/b50bc91f-5413-4269-9ce5-565331c4726d.png",
           "claimedAt": 1795152295520
+        },
+        {
+          "id": "1795153168712-92575",
+          "name": "Mika",
+          "category": "Juego",
+          "rarity": "Común",
+          "value": 100,
+          "imageUrl": "https://nekos.best/api/v2/waifu/9918b64e-50c2-40c0-b42f-2603af32e57f.png",
+          "claimedAt": 1795153208361
         }
       ],
       "stocks": {},
@@ -517,7 +526,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1794949691022,
-      "updatedAt": 1795153025060,
+      "updatedAt": 1795153208361,
       "lastFish": 1795150931256,
       "lastMine": 1795153017730,
       "lastHunt": 1795153025060,
@@ -2556,21 +2565,9 @@
   },
   "settings": {
     "botTheme": "normal",
-    "rwPending": {
-      "120363432310142560@g.us": {
-        "id": "1795153168712-92575",
-        "name": "Mika",
-        "category": "Juego",
-        "rarity": "Común",
-        "rarityEmoji": "⚪",
-        "value": 100,
-        "imageUrl": "https://nekos.best/api/v2/waifu/9918b64e-50c2-40c0-b42f-2603af32e57f.png",
-        "claimedBy": null,
-        "expiresAt": 1795153770573
-      }
-    }
+    "rwPending": {}
   },
   "stats": {
-    "commandsUsed": 1382
+    "commandsUsed": 1385
   }
 }
