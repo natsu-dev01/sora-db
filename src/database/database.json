@@ -3,9 +3,9 @@
     "276995896258574@lid": {
       "jid": "276995896258574@lid",
       "name": "Manuel VG",
-      "coins": 1000000054,
+      "coins": 1000000230,
       "bank": 1000225500,
-      "xp": 369,
+      "xp": 389,
       "level": 4,
       "lastDaily": 1795011637062,
       "dailyStreak": 1,
@@ -146,14 +146,14 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1794805571112,
-      "updatedAt": 1795211718062,
-      "lastFish": 1795058586944,
+      "updatedAt": 1795212628661,
+      "lastFish": 1795212628661,
       "lastCrime": 1794834726652,
       "lastMendigo": 1794887218121,
       "lastHunt": 1794887342244,
       "lastMine": 1794930563434,
       "lastSalary": 1794952025068,
-      "lastWork": 1795011011656,
+      "lastWork": 1795212616350,
       "investment": {
         "amount": 1000,
         "risk": "medio",
@@ -2789,6 +2789,11 @@
         "lang": "es",
         "mode": "auto",
         "at": 1795211673464
+      },
+      "68509795106958@lid": {
+        "lang": "es",
+        "mode": "auto",
+        "at": 1795212642322
       }
     },
     "afk": {},
@@ -3496,6 +3501,6 @@
     ]
   },
   "stats": {
-    "commandsUsed": 1659
+    "commandsUsed": 1662
   }
 }
