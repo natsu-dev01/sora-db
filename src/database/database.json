@@ -146,7 +146,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1794805571112,
-      "updatedAt": 1795178171982,
+      "updatedAt": 1795178260897,
       "lastFish": 1795058586944,
       "lastCrime": 1794834726652,
       "lastMendigo": 1794887218121,
@@ -2608,6 +2608,6 @@
     "rwPending": {}
   },
   "stats": {
-    "commandsUsed": 1517
+    "commandsUsed": 1518
   }
 }
