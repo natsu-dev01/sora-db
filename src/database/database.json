@@ -533,7 +533,7 @@
       "lastMazmorra": 1795146581452,
       "lastPenales": 0,
       "lastTesoro": 0,
-      "birthday": "",
+      "birthday": "19/01",
       "pet": null,
       "loanPrincipal": 0,
       "loanDebt": 0,
@@ -546,7 +546,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1794949691022,
-      "updatedAt": 1795155618853,
+      "updatedAt": 1795155783803,
       "lastFish": 1795155563581,
       "lastMine": 1795155567384,
       "lastHunt": 1795155571849,
@@ -2592,6 +2592,6 @@
     "rwPending": {}
   },
   "stats": {
-    "commandsUsed": 1468
+    "commandsUsed": 1471
   }
 }
