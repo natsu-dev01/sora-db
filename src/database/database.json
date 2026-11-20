@@ -137,7 +137,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1794805571112,
-      "updatedAt": 1795137225013,
+      "updatedAt": 1795137267637,
       "lastFish": 1795058586944,
       "lastCrime": 1794834726652,
       "lastMendigo": 1794887218121,
@@ -2420,8 +2420,10 @@
       "updatedAt": 1795131841899
     }
   },
-  "settings": {},
+  "settings": {
+    "botTheme": "navidad"
+  },
   "stats": {
-    "commandsUsed": 1185
+    "commandsUsed": 1189
   }
 }
