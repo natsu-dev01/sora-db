@@ -146,7 +146,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1794805571112,
-      "updatedAt": 1795210052882,
+      "updatedAt": 1795210435574,
       "lastFish": 1795058586944,
       "lastCrime": 1794834726652,
       "lastMendigo": 1794887218121,
@@ -2667,7 +2667,7 @@
       "112009005772952@lid": {
         "lang": "es",
         "mode": "auto",
-        "at": 1795210037434
+        "at": 1795210436519
       },
       "61539063214327@lid": {
         "lang": "es",
@@ -2730,9 +2730,219 @@
         "at": 1795209737898
       }
     },
-    "afk": {}
+    "afk": {
+      "276995896258574@lid": {
+        "text": "AFK",
+        "at": 1795210431936
+      }
+    },
+    "moderationLog": [
+      {
+        "at": 1795210433531,
+        "chat": "120363405079498012@g.us",
+        "sender": "112009005772952@lid",
+        "action": "antiflood:delete",
+        "reason": "flood"
+      },
+      {
+        "at": 1795210433623,
+        "chat": "120363405079498012@g.us",
+        "sender": "112009005772952@lid",
+        "action": "antiflood:delete",
+        "reason": "flood"
+      },
+      {
+        "at": 1795210433623,
+        "chat": "120363405079498012@g.us",
+        "sender": "112009005772952@lid",
+        "action": "antiflood:delete",
+        "reason": "flood"
+      },
+      {
+        "at": 1795210433659,
+        "chat": "120363405079498012@g.us",
+        "sender": "112009005772952@lid",
+        "action": "antiflood:delete",
+        "reason": "flood"
+      },
+      {
+        "at": 1795210433949,
+        "chat": "120363405079498012@g.us",
+        "sender": "112009005772952@lid",
+        "action": "antiflood:delete",
+        "reason": "flood"
+      },
+      {
+        "at": 1795210434080,
+        "chat": "120363405079498012@g.us",
+        "sender": "112009005772952@lid",
+        "action": "antiflood:delete",
+        "reason": "flood"
+      },
+      {
+        "at": 1795210434361,
+        "chat": "120363405079498012@g.us",
+        "sender": "112009005772952@lid",
+        "action": "antiflood:delete",
+        "reason": "flood"
+      },
+      {
+        "at": 1795210434361,
+        "chat": "120363405079498012@g.us",
+        "sender": "112009005772952@lid",
+        "action": "antiflood:delete",
+        "reason": "flood"
+      },
+      {
+        "at": 1795210434836,
+        "chat": "120363405079498012@g.us",
+        "sender": "112009005772952@lid",
+        "action": "antiflood:delete",
+        "reason": "flood"
+      },
+      {
+        "at": 1795210434836,
+        "chat": "120363405079498012@g.us",
+        "sender": "112009005772952@lid",
+        "action": "antiflood:delete",
+        "reason": "flood"
+      },
+      {
+        "at": 1795210434836,
+        "chat": "120363405079498012@g.us",
+        "sender": "112009005772952@lid",
+        "action": "antiflood:delete",
+        "reason": "flood"
+      },
+      {
+        "at": 1795210435048,
+        "chat": "120363405079498012@g.us",
+        "sender": "112009005772952@lid",
+        "action": "antiflood:delete",
+        "reason": "flood"
+      },
+      {
+        "at": 1795210435048,
+        "chat": "120363405079498012@g.us",
+        "sender": "112009005772952@lid",
+        "action": "antiflood:delete",
+        "reason": "flood"
+      },
+      {
+        "at": 1795210435095,
+        "chat": "120363405079498012@g.us",
+        "sender": "112009005772952@lid",
+        "action": "antiflood:delete",
+        "reason": "flood"
+      },
+      {
+        "at": 1795210435473,
+        "chat": "120363405079498012@g.us",
+        "sender": "112009005772952@lid",
+        "action": "antiflood:delete",
+        "reason": "flood"
+      },
+      {
+        "at": 1795210435536,
+        "chat": "120363405079498012@g.us",
+        "sender": "112009005772952@lid",
+        "action": "antiflood:delete",
+        "reason": "flood"
+      },
+      {
+        "at": 1795210435716,
+        "chat": "120363405079498012@g.us",
+        "sender": "112009005772952@lid",
+        "action": "antiflood:delete",
+        "reason": "flood"
+      },
+      {
+        "at": 1795210435718,
+        "chat": "120363405079498012@g.us",
+        "sender": "112009005772952@lid",
+        "action": "antiflood:delete",
+        "reason": "flood"
+      },
+      {
+        "at": 1795210436001,
+        "chat": "120363405079498012@g.us",
+        "sender": "112009005772952@lid",
+        "action": "antiflood:delete",
+        "reason": "flood"
+      },
+      {
+        "at": 1795210436002,
+        "chat": "120363405079498012@g.us",
+        "sender": "112009005772952@lid",
+        "action": "antiflood:delete",
+        "reason": "flood"
+      },
+      {
+        "at": 1795210436003,
+        "chat": "120363405079498012@g.us",
+        "sender": "112009005772952@lid",
+        "action": "antiflood:delete",
+        "reason": "flood"
+      },
+      {
+        "at": 1795210436206,
+        "chat": "120363405079498012@g.us",
+        "sender": "112009005772952@lid",
+        "action": "antiflood:delete",
+        "reason": "flood"
+      },
+      {
+        "at": 1795210436207,
+        "chat": "120363405079498012@g.us",
+        "sender": "112009005772952@lid",
+        "action": "antiflood:delete",
+        "reason": "flood"
+      },
+      {
+        "at": 1795210436208,
+        "chat": "120363405079498012@g.us",
+        "sender": "112009005772952@lid",
+        "action": "antiflood:delete",
+        "reason": "flood"
+      },
+      {
+        "at": 1795210436210,
+        "chat": "120363405079498012@g.us",
+        "sender": "112009005772952@lid",
+        "action": "antiflood:delete",
+        "reason": "flood"
+      },
+      {
+        "at": 1795210436486,
+        "chat": "120363405079498012@g.us",
+        "sender": "112009005772952@lid",
+        "action": "antiflood:delete",
+        "reason": "flood"
+      },
+      {
+        "at": 1795210436667,
+        "chat": "120363405079498012@g.us",
+        "sender": "112009005772952@lid",
+        "action": "antiflood:delete",
+        "reason": "flood"
+      },
+      {
+        "at": 1795210436919,
+        "chat": "120363405079498012@g.us",
+        "sender": "112009005772952@lid",
+        "action": "antiflood:delete",
+        "reason": "flood"
+      },
+      {
+        "at": 1795210436951,
+        "chat": "120363405079498012@g.us",
+        "sender": "112009005772952@lid",
+        "action": "antiflood:delete",
+        "reason": "flood"
+      }
+    ]
   },
   "stats": {
-    "commandsUsed": 1644
+    "commandsUsed": 1646
   }
 }
