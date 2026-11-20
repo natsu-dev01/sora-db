@@ -266,9 +266,9 @@
     "217540747858162@lid": {
       "jid": "217540747858162@lid",
       "name": "🫧 𝑺𝒂𝒓𝒂𝒊 𝑰𝒏𝒐ñ𝒂𝒏 𝑪𝒉𝒖𝒒𝒖𝒊𝒍í𝒏🫧",
-      "coins": 2312,
-      "bank": 0,
-      "xp": 675,
+      "coins": 0,
+      "bank": 3338,
+      "xp": 697,
       "level": 7,
       "lastDaily": 1795145508408,
       "dailyStreak": 2,
@@ -428,7 +428,7 @@
       "lastTres": 0,
       "lastAdivina": 0,
       "lastMayor": 0,
-      "lastMazmorra": 0,
+      "lastMazmorra": 1795146581452,
       "lastPenales": 0,
       "lastTesoro": 0,
       "birthday": "",
@@ -444,7 +444,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1794949691022,
-      "updatedAt": 1795146544450,
+      "updatedAt": 1795146624129,
       "lastFish": 1795045550170,
       "lastMine": 1795145528604,
       "lastHunt": 1795146544449,
@@ -2485,6 +2485,6 @@
     "botTheme": "normal"
   },
   "stats": {
-    "commandsUsed": 1245
+    "commandsUsed": 1248
   }
 }
