@@ -2607,6 +2607,52 @@
       "registered": false,
       "createdAt": 1795142404340,
       "updatedAt": 1795142404340
+    },
+    "235360550391886@lid": {
+      "jid": "235360550391886@lid",
+      "name": "VICTOR ALEJANDRO XD",
+      "coins": 0,
+      "bank": 0,
+      "xp": 0,
+      "level": 1,
+      "lastDaily": 0,
+      "dailyStreak": 0,
+      "bestStreak": 0,
+      "streakShields": 0,
+      "missions": null,
+      "lastChest": 0,
+      "lastInterest": 0,
+      "inventory": [],
+      "characters": [],
+      "stocks": {},
+      "farm": null,
+      "businesses": {},
+      "insuranceUntil": 0,
+      "lastTrivia": 0,
+      "lastMemoria": 0,
+      "lastBingo": 0,
+      "lastRusa": 0,
+      "lastAhorcado": 0,
+      "lastTres": 0,
+      "lastAdivina": 0,
+      "lastMayor": 0,
+      "lastMazmorra": 0,
+      "lastPenales": 0,
+      "lastTesoro": 0,
+      "birthday": "",
+      "pet": null,
+      "loanPrincipal": 0,
+      "loanDebt": 0,
+      "loanDue": 0,
+      "premium": false,
+      "premiumSince": 0,
+      "premiumUntil": 0,
+      "creditCard": false,
+      "creditLimit": 0,
+      "creditDebt": 0,
+      "registered": false,
+      "createdAt": 1795209009059,
+      "updatedAt": 1795209009059
     }
   },
   "settings": {
@@ -2619,9 +2665,9 @@
         "at": 1795192229024
       },
       "112009005772952@lid": {
-        "lang": "en",
+        "lang": "es",
         "mode": "auto",
-        "at": 1795208956606
+        "at": 1795208981360
       },
       "276995896258574@lid": {
         "lang": "en",
@@ -2629,9 +2675,9 @@
         "at": 1795195816527
       },
       "61539063214327@lid": {
-        "lang": "en",
+        "lang": "es",
         "mode": "auto",
-        "at": 1795208458583
+        "at": 1795208994259
       },
       "217540747858162@lid": {
         "lang": "es",
@@ -2649,9 +2695,9 @@
         "at": 1795197928301
       },
       "187849068568626@lid": {
-        "lang": "en",
+        "lang": "pt",
         "mode": "auto",
-        "at": 1795207807167
+        "at": 1795208989213
       },
       "235360550391886@lid": {
         "lang": "es",
@@ -2686,6 +2732,6 @@
     }
   },
   "stats": {
-    "commandsUsed": 1608
+    "commandsUsed": 1612
   }
 }
