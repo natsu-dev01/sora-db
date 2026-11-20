@@ -275,7 +275,7 @@
     "217540747858162@lid": {
       "jid": "217540747858162@lid",
       "name": "🫧 𝑺𝒂𝒓𝒂𝒊 𝑰𝒏𝒐ñ𝒂𝒏 𝑪𝒉𝒖𝒒𝒖𝒊𝒍í𝒏🫧",
-      "coins": 1356,
+      "coins": 156,
       "bank": 0,
       "xp": 1224,
       "level": 13,
@@ -333,6 +333,11 @@
           "id": "anillo",
           "name": "Anillo",
           "boughtAt": 1795146734113
+        },
+        {
+          "id": "mascota",
+          "name": "Mascota",
+          "boughtAt": 1795156057677
         }
       ],
       "characters": [
@@ -546,7 +551,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1794949691022,
-      "updatedAt": 1795155876443,
+      "updatedAt": 1795156057677,
       "lastFish": 1795155563581,
       "lastMine": 1795155567384,
       "lastHunt": 1795155571849,
@@ -2592,6 +2597,6 @@
     "rwPending": {}
   },
   "stats": {
-    "commandsUsed": 1478
+    "commandsUsed": 1480
   }
 }
