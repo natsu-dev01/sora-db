@@ -188,11 +188,22 @@
     "92780537843749@lid": {
       "jid": "92780537843749@lid",
       "name": "-_-",
-      "coins": 1006,
+      "coins": 1021,
       "bank": 0,
-      "xp": 81,
+      "xp": 84,
       "level": 1,
       "lastDaily": 0,
+      "dailyStreak": 0,
+      "bestStreak": 0,
+      "streakShields": 0,
+      "missions": {
+        "date": "2026-11-20",
+        "progress": {
+          "coins": 1
+        },
+        "claimed": {}
+      },
+      "lastChest": 0,
       "lastInterest": 0,
       "inventory": [],
       "characters": [],
@@ -200,7 +211,7 @@
       "farm": null,
       "businesses": {},
       "insuranceUntil": 0,
-      "lastTrivia": 1794889070790,
+      "lastTrivia": 1795156131283,
       "lastMemoria": 0,
       "lastBingo": 0,
       "lastRusa": 0,
@@ -224,7 +235,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1794888074031,
-      "updatedAt": 1794889799605,
+      "updatedAt": 1795156132540,
       "lastHunt": 1794888102846,
       "lastCrime": 1794888187875,
       "lastWork": 1794888245293,
@@ -2597,6 +2608,6 @@
     "rwPending": {}
   },
   "stats": {
-    "commandsUsed": 1480
+    "commandsUsed": 1486
   }
 }
