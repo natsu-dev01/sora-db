@@ -266,7 +266,7 @@
     "217540747858162@lid": {
       "jid": "217540747858162@lid",
       "name": "🫧 𝑺𝒂𝒓𝒂𝒊 𝑰𝒏𝒐ñ𝒂𝒏 𝑪𝒉𝒖𝒒𝒖𝒊𝒍í𝒏🫧",
-      "coins": 510,
+      "coins": 535,
       "bank": 0,
       "xp": 748,
       "level": 8,
@@ -444,6 +444,15 @@
           "value": 100,
           "imageUrl": "https://nekos.best/api/v2/waifu/28e06462-3f15-49fb-a201-197c22271114.png",
           "claimedAt": 1795146401653
+        },
+        {
+          "id": "1795148458147-73217",
+          "name": "Akari",
+          "category": "Original",
+          "rarity": "Común",
+          "value": 100,
+          "imageUrl": "https://nekos.best/api/v2/waifu/a9959b12-32fc-4c9f-9811-d75c14872fc1.png",
+          "claimedAt": 1795148479400
         }
       ],
       "stocks": {},
@@ -474,7 +483,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1794949691022,
-      "updatedAt": 1795148435965,
+      "updatedAt": 1795148492140,
       "lastFish": 1795148309890,
       "lastMine": 1795148435965,
       "lastHunt": 1795148314833,
@@ -2515,6 +2524,6 @@
     "botTheme": "normal"
   },
   "stats": {
-    "commandsUsed": 1274
+    "commandsUsed": 1280
   }
 }
