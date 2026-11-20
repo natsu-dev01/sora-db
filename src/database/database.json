@@ -250,6 +250,11 @@
       "xp": 0,
       "level": 1,
       "lastDaily": 0,
+      "dailyStreak": 0,
+      "bestStreak": 0,
+      "streakShields": 0,
+      "missions": null,
+      "lastChest": 0,
       "lastInterest": 0,
       "inventory": [],
       "characters": [],
@@ -2608,6 +2613,6 @@
     "rwPending": {}
   },
   "stats": {
-    "commandsUsed": 1524
+    "commandsUsed": 1525
   }
 }
