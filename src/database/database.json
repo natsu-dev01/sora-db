@@ -2556,9 +2556,21 @@
   },
   "settings": {
     "botTheme": "normal",
-    "rwPending": {}
+    "rwPending": {
+      "120363432310142560@g.us": {
+        "id": "1795153168712-92575",
+        "name": "Mika",
+        "category": "Juego",
+        "rarity": "Común",
+        "rarityEmoji": "⚪",
+        "value": 100,
+        "imageUrl": "https://nekos.best/api/v2/waifu/9918b64e-50c2-40c0-b42f-2603af32e57f.png",
+        "claimedBy": null,
+        "expiresAt": 1795153770573
+      }
+    }
   },
   "stats": {
-    "commandsUsed": 1378
+    "commandsUsed": 1382
   }
 }
