@@ -275,9 +275,9 @@
     "217540747858162@lid": {
       "jid": "217540747858162@lid",
       "name": "🫧 𝑺𝒂𝒓𝒂𝒊 𝑰𝒏𝒐ñ𝒂𝒏 𝑪𝒉𝒖𝒒𝒖𝒊𝒍í𝒏🫧",
-      "coins": 563,
-      "bank": 0,
-      "xp": 1113,
+      "coins": 55,
+      "bank": 566,
+      "xp": 1121,
       "level": 12,
       "lastDaily": 1795145508408,
       "dailyStreak": 2,
@@ -497,6 +497,15 @@
           "value": 100,
           "imageUrl": "https://nekos.best/api/v2/waifu/9918b64e-50c2-40c0-b42f-2603af32e57f.png",
           "claimedAt": 1795153208361
+        },
+        {
+          "id": "1795154291811-50281",
+          "name": "Ren",
+          "category": "Anime",
+          "rarity": "Raro",
+          "value": 220,
+          "imageUrl": "https://nekos.best/api/v2/waifu/1fa0d5ed-c293-40d2-a5ec-2a98cbfdea20.png",
+          "claimedAt": 1795154370378
         }
       ],
       "stocks": {},
@@ -506,10 +515,10 @@
           "level": 1,
           "staff": 0,
           "prestige": 0,
-          "lastCollect": 1795154258390,
+          "lastCollect": 1795154349987,
           "boughtAt": 1795154258390,
           "invested": 2500,
-          "totalEarned": 0
+          "totalEarned": 3
         }
       },
       "insuranceUntil": 0,
@@ -537,7 +546,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1794949691022,
-      "updatedAt": 1795154306048,
+      "updatedAt": 1795154370378,
       "lastFish": 1795154100521,
       "lastMine": 1795154275529,
       "lastHunt": 1795154306048,
@@ -2580,21 +2589,9 @@
   },
   "settings": {
     "botTheme": "normal",
-    "rwPending": {
-      "120363432310142560@g.us": {
-        "id": "1795154291811-50281",
-        "name": "Ren",
-        "category": "Anime",
-        "rarity": "Raro",
-        "rarityEmoji": "💙",
-        "value": 220,
-        "imageUrl": "https://nekos.best/api/v2/waifu/1fa0d5ed-c293-40d2-a5ec-2a98cbfdea20.png",
-        "claimedBy": null,
-        "expiresAt": 1795154893503
-      }
-    }
+    "rwPending": {}
   },
   "stats": {
-    "commandsUsed": 1427
+    "commandsUsed": 1431
   }
 }
