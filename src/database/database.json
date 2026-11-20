@@ -2549,19 +2549,19 @@
     "botTheme": "normal",
     "rwPending": {
       "120363432310142560@g.us": {
-        "id": "1795151955929-53625",
-        "name": "Noa",
-        "category": "Vocaloid",
-        "rarity": "Común",
-        "rarityEmoji": "⚪",
-        "value": 100,
-        "imageUrl": "https://nekos.best/api/v2/waifu/510687da-1925-41ff-882a-54b18c79aa10.png",
+        "id": "1795152056063-16583",
+        "name": "Aiko",
+        "category": "Manga",
+        "rarity": "Épico",
+        "rarityEmoji": "💜",
+        "value": 450,
+        "imageUrl": "https://nekos.best/api/v2/waifu/b50bc91f-5413-4269-9ce5-565331c4726d.png",
         "claimedBy": null,
-        "expiresAt": 1795152560391
+        "expiresAt": 1795152658130
       }
     }
   },
   "stats": {
-    "commandsUsed": 1359
+    "commandsUsed": 1360
   }
 }
