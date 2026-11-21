@@ -3,9 +3,9 @@
     "276995896258574@lid": {
       "jid": "276995896258574@lid",
       "name": "Manuel VG",
-      "coins": 1006117019,
+      "coins": 1006110019,
       "bank": 1000300500,
-      "xp": 454,
+      "xp": 479,
       "level": 5,
       "lastDaily": 1795011637062,
       "dailyStreak": 1,
@@ -118,6 +118,15 @@
           "boughtAt": 1795229302018,
           "invested": 2500,
           "totalEarned": 0
+        },
+        "cafeteria": {
+          "level": 1,
+          "staff": 0,
+          "prestige": 0,
+          "lastCollect": 1795229338427,
+          "boughtAt": 1795229338427,
+          "invested": 7000,
+          "totalEarned": 0
         }
       },
       "insuranceUntil": 0,
@@ -136,13 +145,13 @@
       "pet": {
         "name": "Sora",
         "adoptedAt": 1795017408606,
-        "hunger": 97,
-        "happiness": 98,
+        "hunger": 0,
+        "happiness": 0,
         "xp": 30,
         "lastFed": 1795017511017,
         "lastPlayed": 1795017530939,
         "lastCare": 0,
-        "lastDecay": 1795020256779
+        "lastDecay": 1795229375943
       },
       "loanPrincipal": 0,
       "loanDebt": 0,
@@ -155,7 +164,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1794805571112,
-      "updatedAt": 1795229302018,
+      "updatedAt": 1795229375943,
       "lastFish": 1795212628661,
       "lastCrime": 1794834726652,
       "lastMendigo": 1794887218121,
@@ -3688,6 +3697,6 @@
     ]
   },
   "stats": {
-    "commandsUsed": 1761
+    "commandsUsed": 1764
   }
 }
