@@ -3,9 +3,9 @@
     "276995896258574@lid": {
       "jid": "276995896258574@lid",
       "name": "Manuel VG",
-      "coins": 999999999,
+      "coins": 1006117019,
       "bank": 1000300500,
-      "xp": 421,
+      "xp": 454,
       "level": 5,
       "lastDaily": 1795011637062,
       "dailyStreak": 1,
@@ -87,27 +87,36 @@
           "level": 4,
           "staff": 0,
           "prestige": 0,
-          "lastCollect": 1794951882416,
+          "lastCollect": 1795229267882,
           "boughtAt": 1794950402957,
           "invested": 7349999,
-          "totalEarned": 31865
+          "totalEarned": 5206265
         },
         "hotel": {
           "level": 2,
           "staff": 0,
           "prestige": 0,
-          "lastCollect": 1795044582987,
+          "lastCollect": 1795229267882,
           "boughtAt": 1795044569708,
           "invested": 429000,
-          "totalEarned": 41
+          "totalEarned": 443561
         },
         "banco": {
           "level": 1,
           "staff": 0,
           "prestige": 0,
-          "lastCollect": 1795119635480,
+          "lastCollect": 1795229267882,
           "boughtAt": 1795119635480,
           "invested": 400000,
+          "totalEarned": 501600
+        },
+        "limonada": {
+          "level": 1,
+          "staff": 0,
+          "prestige": 0,
+          "lastCollect": 1795229302018,
+          "boughtAt": 1795229302018,
+          "invested": 2500,
           "totalEarned": 0
         }
       },
@@ -146,7 +155,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1794805571112,
-      "updatedAt": 1795229241875,
+      "updatedAt": 1795229302018,
       "lastFish": 1795212628661,
       "lastCrime": 1794834726652,
       "lastMendigo": 1794887218121,
@@ -3679,6 +3688,6 @@
     ]
   },
   "stats": {
-    "commandsUsed": 1759
+    "commandsUsed": 1761
   }
 }
