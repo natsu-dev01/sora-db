@@ -3294,13 +3294,6 @@
     "afk": {},
     "moderationLog": [
       {
-        "at": 1795210580530,
-        "chat": "120363405079498012@g.us",
-        "sender": "112009005772952@lid",
-        "action": "antiflood:delete",
-        "reason": "flood"
-      },
-      {
         "at": 1795210580755,
         "chat": "120363405079498012@g.us",
         "sender": "112009005772952@lid",
@@ -3988,6 +3981,13 @@
       },
       {
         "at": 1795272289138,
+        "chat": "120363405079498012@g.us",
+        "sender": "61539063214327@lid",
+        "action": "antiflood:delete",
+        "reason": "flood"
+      },
+      {
+        "at": 1795272349143,
         "chat": "120363405079498012@g.us",
         "sender": "61539063214327@lid",
         "action": "antiflood:delete",
