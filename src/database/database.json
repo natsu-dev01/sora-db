@@ -174,7 +174,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1794805571112,
-      "updatedAt": 1795239311677,
+      "updatedAt": 1795240238906,
       "lastFish": 1795212628661,
       "lastCrime": 1794834726652,
       "lastMendigo": 1794887218121,
@@ -2912,6 +2912,52 @@
       "registered": false,
       "createdAt": 1795229814539,
       "updatedAt": 1795229814539
+    },
+    "79238556319802@lid": {
+      "jid": "79238556319802@lid",
+      "name": "D'smond",
+      "coins": 0,
+      "bank": 0,
+      "xp": 0,
+      "level": 1,
+      "lastDaily": 0,
+      "dailyStreak": 0,
+      "bestStreak": 0,
+      "streakShields": 0,
+      "missions": null,
+      "lastChest": 0,
+      "lastInterest": 0,
+      "inventory": [],
+      "characters": [],
+      "stocks": {},
+      "farm": null,
+      "businesses": {},
+      "insuranceUntil": 0,
+      "lastTrivia": 0,
+      "lastMemoria": 0,
+      "lastBingo": 0,
+      "lastRusa": 0,
+      "lastAhorcado": 0,
+      "lastTres": 0,
+      "lastAdivina": 0,
+      "lastMayor": 0,
+      "lastMazmorra": 0,
+      "lastPenales": 0,
+      "lastTesoro": 0,
+      "birthday": "",
+      "pet": null,
+      "loanPrincipal": 0,
+      "loanDebt": 0,
+      "loanDue": 0,
+      "premium": false,
+      "premiumSince": 0,
+      "premiumUntil": 0,
+      "creditCard": false,
+      "creditLimit": 0,
+      "creditDebt": 0,
+      "registered": false,
+      "createdAt": 1795240253203,
+      "updatedAt": 1795240253203
     }
   },
   "settings": {
@@ -3754,6 +3800,6 @@
     ]
   },
   "stats": {
-    "commandsUsed": 1820
+    "commandsUsed": 1824
   }
 }
