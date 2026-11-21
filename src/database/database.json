@@ -327,7 +327,13 @@
       "dailyStreak": 0,
       "bestStreak": 0,
       "streakShields": 0,
-      "missions": null,
+      "missions": {
+        "date": "2026-11-21",
+        "progress": {
+          "play": 1
+        },
+        "claimed": {}
+      },
       "lastChest": 0,
       "lastInterest": 0,
       "inventory": [],
@@ -360,13 +366,13 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795291965912,
-      "updatedAt": 1795291965912
+      "updatedAt": 1795291993009
     }
   },
   "settings": {
     "rwPending": {}
   },
   "stats": {
-    "commandsUsed": 79
+    "commandsUsed": 82
   }
 }
