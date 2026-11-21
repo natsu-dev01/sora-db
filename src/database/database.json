@@ -155,13 +155,13 @@
       "pet": {
         "name": "Sora",
         "adoptedAt": 1795017408606,
-        "hunger": 35,
-        "happiness": 30,
+        "hunger": 31,
+        "happiness": 27,
         "xp": 60,
         "lastFed": 1795229423646,
         "lastPlayed": 1795229438586,
         "lastCare": 0,
-        "lastDecay": 1795229438586
+        "lastDecay": 1795233416580
       },
       "loanPrincipal": 0,
       "loanDebt": 0,
@@ -174,7 +174,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1794805571112,
-      "updatedAt": 1795233407964,
+      "updatedAt": 1795233416580,
       "lastFish": 1795212628661,
       "lastCrime": 1794834726652,
       "lastMendigo": 1794887218121,
@@ -3754,6 +3754,6 @@
     ]
   },
   "stats": {
-    "commandsUsed": 1789
+    "commandsUsed": 1790
   }
 }
