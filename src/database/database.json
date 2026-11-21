@@ -3,7 +3,7 @@
     "276995896258574@lid": {
       "jid": "276995896258574@lid",
       "name": "Manuel VG",
-      "coins": 1000000286,
+      "coins": 1000000341,
       "bank": 999999999,
       "xp": 24,
       "level": 1,
@@ -22,7 +22,17 @@
       "lastChest": 0,
       "lastInterest": 0,
       "inventory": [],
-      "characters": [],
+      "characters": [
+        {
+          "id": "1795300682383-79376",
+          "name": "Mai",
+          "category": "Vocaloid",
+          "rarity": "Raro",
+          "value": 220,
+          "imageUrl": "https://nekos.best/api/v2/waifu/ab34230f-a1ba-42a5-a4f3-9e781a153895.png",
+          "claimedAt": 1795300810141
+        }
+      ],
       "stocks": {},
       "farm": null,
       "businesses": {},
@@ -51,7 +61,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287891296,
-      "updatedAt": 1795300682382,
+      "updatedAt": 1795300810141,
       "lastWork": 1795300070419
     },
     "217540747858162@lid": {
@@ -529,21 +539,9 @@
     }
   },
   "settings": {
-    "rwPending": {
-      "120363432310142560@g.us": {
-        "id": "1795300682383-79376",
-        "name": "Mai",
-        "category": "Vocaloid",
-        "rarity": "Raro",
-        "rarityEmoji": "💙",
-        "value": 220,
-        "imageUrl": "https://nekos.best/api/v2/waifu/ab34230f-a1ba-42a5-a4f3-9e781a153895.png",
-        "claimedBy": null,
-        "expiresAt": 1795301284732
-      }
-    }
+    "rwPending": {}
   },
   "stats": {
-    "commandsUsed": 136
+    "commandsUsed": 140
   }
 }
