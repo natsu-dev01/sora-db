@@ -586,15 +586,21 @@
     "187849068568626@lid": {
       "jid": "187849068568626@lid",
       "name": "✧･ﾟ:𝙶𝙰𝙱𝚁𝙸𝚇𝚇･ﾟ:✧",
-      "coins": 0,
+      "coins": 112,
       "bank": 0,
-      "xp": 0,
+      "xp": 30,
       "level": 1,
       "lastDaily": 0,
       "dailyStreak": 0,
       "bestStreak": 0,
       "streakShields": 0,
-      "missions": null,
+      "missions": {
+        "date": "2026-11-21",
+        "progress": {
+          "work": 1
+        },
+        "claimed": {}
+      },
       "lastChest": 0,
       "lastInterest": 0,
       "inventory": [],
@@ -627,13 +633,14 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795302781163,
-      "updatedAt": 1795302781164
+      "updatedAt": 1795302852560,
+      "lastWork": 1795302852178
     }
   },
   "settings": {
     "rwPending": {}
   },
   "stats": {
-    "commandsUsed": 145
+    "commandsUsed": 147
   }
 }
