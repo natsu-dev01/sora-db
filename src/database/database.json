@@ -174,7 +174,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1794805571112,
-      "updatedAt": 1795268150962,
+      "updatedAt": 1795268223645,
       "lastFish": 1795212628661,
       "lastCrime": 1794834726652,
       "lastMendigo": 1794887218121,
@@ -2427,7 +2427,13 @@
       "dailyStreak": 0,
       "bestStreak": 0,
       "streakShields": 0,
-      "missions": null,
+      "missions": {
+        "date": "2026-11-21",
+        "progress": {
+          "play": 2
+        },
+        "claimed": {}
+      },
       "lastChest": 0,
       "lastInterest": 0,
       "inventory": [],
@@ -2460,7 +2466,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795119397945,
-      "updatedAt": 1795119397946
+      "updatedAt": 1795268215077
     },
     "84361814749413@lid": {
       "jid": "84361814749413@lid",
@@ -3977,6 +3983,6 @@
     ]
   },
   "stats": {
-    "commandsUsed": 1900
+    "commandsUsed": 1906
   }
 }
