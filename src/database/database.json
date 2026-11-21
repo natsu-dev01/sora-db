@@ -586,9 +586,9 @@
     "187849068568626@lid": {
       "jid": "187849068568626@lid",
       "name": "✧･ﾟ:𝙶𝙰𝙱𝚁𝙸𝚇𝚇･ﾟ:✧",
-      "coins": 137,
+      "coins": 257,
       "bank": 0,
-      "xp": 30,
+      "xp": 45,
       "level": 1,
       "lastDaily": 0,
       "dailyStreak": 0,
@@ -643,14 +643,14 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795302781163,
-      "updatedAt": 1795303309225,
-      "lastWork": 1795302852178
+      "updatedAt": 1795303483030,
+      "lastWork": 1795303482481
     }
   },
   "settings": {
     "rwPending": {}
   },
   "stats": {
-    "commandsUsed": 160
+    "commandsUsed": 164
   }
 }
