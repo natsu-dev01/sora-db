@@ -67,7 +67,8 @@
         "date": "2026-11-21",
         "progress": {
           "work": 1,
-          "daily": 1
+          "daily": 1,
+          "play": 1
         },
         "claimed": {}
       },
@@ -113,7 +114,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287928507,
-      "updatedAt": 1795291024725,
+      "updatedAt": 1795291054142,
       "lastWork": 1795290102773,
       "lastHunt": 1795290872470,
       "lastMine": 1795290880023,
@@ -320,6 +321,6 @@
     "rwPending": {}
   },
   "stats": {
-    "commandsUsed": 69
+    "commandsUsed": 71
   }
 }
