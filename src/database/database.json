@@ -3104,7 +3104,7 @@
       "missions": {
         "date": "2026-11-21",
         "progress": {
-          "play": 1
+          "play": 2
         },
         "claimed": {}
       },
@@ -3140,7 +3140,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795268096898,
-      "updatedAt": 1795268113484
+      "updatedAt": 1795268582329
     }
   },
   "settings": {
@@ -3983,6 +3983,6 @@
     ]
   },
   "stats": {
-    "commandsUsed": 1910
+    "commandsUsed": 1912
   }
 }
