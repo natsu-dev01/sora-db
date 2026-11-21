@@ -175,7 +175,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1794805571112,
-      "updatedAt": 1795271507955,
+      "updatedAt": 1795272128839,
       "lastFish": 1795212628661,
       "lastCrime": 1794834726652,
       "lastMendigo": 1794887218121,
@@ -948,9 +948,9 @@
       "bestStreak": 0,
       "streakShields": 0,
       "missions": {
-        "date": "2026-11-18",
+        "date": "2026-11-21",
         "progress": {
-          "sticker": 3
+          "play": 1
         },
         "claimed": {}
       },
@@ -986,7 +986,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1794958949451,
-      "updatedAt": 1795058794879,
+      "updatedAt": 1795272062381,
       "lastMine": 1794959468575,
       "lastWork": 1795010062417,
       "lastFish": 1795058725572
@@ -3996,6 +3996,6 @@
     ]
   },
   "stats": {
-    "commandsUsed": 1944
+    "commandsUsed": 1947
   }
 }
