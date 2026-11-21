@@ -638,12 +638,12 @@
       "premium": false,
       "premiumSince": 0,
       "premiumUntil": 0,
-      "creditCard": false,
-      "creditLimit": 0,
+      "creditCard": true,
+      "creditLimit": 1547,
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795302781163,
-      "updatedAt": 1795303483030,
+      "updatedAt": 1795303554572,
       "lastWork": 1795303482481
     }
   },
@@ -651,6 +651,6 @@
     "rwPending": {}
   },
   "stats": {
-    "commandsUsed": 164
+    "commandsUsed": 165
   }
 }
