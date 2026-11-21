@@ -333,7 +333,8 @@
         "date": "2026-11-21",
         "progress": {
           "work": 2,
-          "daily": 1
+          "daily": 1,
+          "play": 1
         },
         "claimed": {}
       },
@@ -606,7 +607,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1794949691022,
-      "updatedAt": 1795268889028,
+      "updatedAt": 1795273079607,
       "lastFish": 1795268881342,
       "lastMine": 1795268889027,
       "lastHunt": 1795266077138,
