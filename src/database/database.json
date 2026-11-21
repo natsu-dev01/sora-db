@@ -55,7 +55,7 @@
     "217540747858162@lid": {
       "jid": "217540747858162@lid",
       "name": "🫧 𝑺𝒂𝒓𝒂𝒊 𝑰𝒏𝒐ñ𝒂𝒏 𝑪𝒉𝒖𝒒𝒖𝒊𝒍í𝒏🫧",
-      "coins": 0,
+      "coins": 25,
       "bank": 856,
       "xp": 96,
       "level": 1,
@@ -74,7 +74,17 @@
       "lastChest": 0,
       "lastInterest": 0,
       "inventory": [],
-      "characters": [],
+      "characters": [
+        {
+          "id": "1795290988847-76491",
+          "name": "Itsuki",
+          "category": "Fantasia",
+          "rarity": "Común",
+          "value": 100,
+          "imageUrl": "https://nekos.best/api/v2/waifu/cba4f65f-03a2-4e7b-abc7-4aacbf72be8b.png",
+          "claimedAt": 1795291024725
+        }
+      ],
       "stocks": {},
       "farm": null,
       "businesses": {},
@@ -103,7 +113,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287928507,
-      "updatedAt": 1795290895792,
+      "updatedAt": 1795291024725,
       "lastWork": 1795290102773,
       "lastHunt": 1795290872470,
       "lastMine": 1795290880023,
@@ -307,21 +317,9 @@
     }
   },
   "settings": {
-    "rwPending": {
-      "120363432310142560@g.us": {
-        "id": "1795288376925-89675",
-        "name": "Hiro",
-        "category": "Manga",
-        "rarity": "Raro",
-        "rarityEmoji": "💙",
-        "value": 220,
-        "imageUrl": "https://nekos.best/api/v2/waifu/4f0652ee-f592-421c-abdd-12909600bfda.png",
-        "claimedBy": null,
-        "expiresAt": 1795288979196
-      }
-    }
+    "rwPending": {}
   },
   "stats": {
-    "commandsUsed": 64
+    "commandsUsed": 69
   }
 }
