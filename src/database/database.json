@@ -638,9 +638,21 @@
     }
   },
   "settings": {
-    "rwPending": {}
+    "rwPending": {
+      "120363428169886332@g.us": {
+        "id": "1795303215858-26112",
+        "name": "Kanon",
+        "category": "Fantasia",
+        "rarity": "Común",
+        "rarityEmoji": "⚪",
+        "value": 100,
+        "imageUrl": "https://nekos.best/api/v2/waifu/7e48bfd0-5fbb-4e8e-a844-33e82b90ed75.png",
+        "claimedBy": null,
+        "expiresAt": 1795303816870
+      }
+    }
   },
   "stats": {
-    "commandsUsed": 153
+    "commandsUsed": 157
   }
 }
