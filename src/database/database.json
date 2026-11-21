@@ -164,7 +164,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1794805571112,
-      "updatedAt": 1795230787113,
+      "updatedAt": 1795231125055,
       "lastFish": 1795212628661,
       "lastCrime": 1794834726652,
       "lastMendigo": 1794887218121,
@@ -180,7 +180,8 @@
       },
       "lastBono": 1795062090712,
       "lastGirar": 1795062115500,
-      "lastDividendos": 1795062186634
+      "lastDividendos": 1795062186634,
+      "lastPokeQuiz": 1795231125055
     },
     "928616320@s.whatsapp.net": {
       "jid": "928616320@s.whatsapp.net",
@@ -3743,6 +3744,6 @@
     ]
   },
   "stats": {
-    "commandsUsed": 1773
+    "commandsUsed": 1774
   }
 }
