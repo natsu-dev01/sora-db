@@ -51,7 +51,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287891296,
-      "updatedAt": 1795300095258,
+      "updatedAt": 1795300134740,
       "lastWork": 1795300070419
     },
     "217540747858162@lid": {
@@ -477,9 +477,21 @@
     }
   },
   "settings": {
-    "rwPending": {}
+    "rwPending": {
+      "120363432310142560@g.us": {
+        "id": "1795300123603-71766",
+        "name": "Nao",
+        "category": "Vocaloid",
+        "rarity": "Raro",
+        "rarityEmoji": "💙",
+        "value": 220,
+        "imageUrl": "https://nekos.best/api/v2/waifu/d26b043c-a0e8-4f49-b729-6d3183fe0135.png",
+        "claimedBy": null,
+        "expiresAt": 1795300728631
+      }
+    }
   },
   "stats": {
-    "commandsUsed": 129
+    "commandsUsed": 132
   }
 }
