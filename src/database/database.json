@@ -597,7 +597,7 @@
       "missions": {
         "date": "2026-11-21",
         "progress": {
-          "work": 1
+          "work": 2
         },
         "claimed": {}
       },
@@ -633,7 +633,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795302781163,
-      "updatedAt": 1795302852560,
+      "updatedAt": 1795302873127,
       "lastWork": 1795302852178
     }
   },
@@ -641,6 +641,6 @@
     "rwPending": {}
   },
   "stats": {
-    "commandsUsed": 147
+    "commandsUsed": 149
   }
 }
