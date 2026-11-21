@@ -3341,20 +3341,6 @@
     "afk": {},
     "moderationLog": [
       {
-        "at": 1795210580755,
-        "chat": "120363405079498012@g.us",
-        "sender": "112009005772952@lid",
-        "action": "antiflood:delete",
-        "reason": "flood"
-      },
-      {
-        "at": 1795210581176,
-        "chat": "120363405079498012@g.us",
-        "sender": "112009005772952@lid",
-        "action": "antiflood:delete",
-        "reason": "flood"
-      },
-      {
         "at": 1795210581223,
         "chat": "120363405079498012@g.us",
         "sender": "112009005772952@lid",
@@ -4039,6 +4025,20 @@
         "sender": "61539063214327@lid",
         "action": "antiflood:delete",
         "reason": "flood"
+      },
+      {
+        "at": 1795283012671,
+        "chat": "120363432310142560@g.us",
+        "sender": "189954391023657@lid",
+        "action": "antilink:borrar",
+        "reason": "enlace no permitido"
+      },
+      {
+        "at": 1795283046101,
+        "chat": "120363432310142560@g.us",
+        "sender": "189954391023657@lid",
+        "action": "antilink:borrar",
+        "reason": "enlace no permitido"
       }
     ]
   },
