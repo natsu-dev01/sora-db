@@ -3,9 +3,9 @@
     "276995896258574@lid": {
       "jid": "276995896258574@lid",
       "name": "Manuel VG",
-      "coins": 1006093964,
+      "coins": 1006093844,
       "bank": 1000300500,
-      "xp": 503,
+      "xp": 507,
       "level": 6,
       "lastDaily": 1795011637062,
       "dailyStreak": 1,
@@ -155,13 +155,13 @@
       "pet": {
         "name": "Sora",
         "adoptedAt": 1795017408606,
-        "hunger": 31,
+        "hunger": 66,
         "happiness": 27,
-        "xp": 60,
-        "lastFed": 1795229423646,
+        "xp": 72,
+        "lastFed": 1795233435610,
         "lastPlayed": 1795229438586,
         "lastCare": 0,
-        "lastDecay": 1795233416580
+        "lastDecay": 1795233442421
       },
       "loanPrincipal": 0,
       "loanDebt": 0,
@@ -174,7 +174,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1794805571112,
-      "updatedAt": 1795233416580,
+      "updatedAt": 1795233442421,
       "lastFish": 1795212628661,
       "lastCrime": 1794834726652,
       "lastMendigo": 1794887218121,
@@ -3754,6 +3754,6 @@
     ]
   },
   "stats": {
-    "commandsUsed": 1790
+    "commandsUsed": 1793
   }
 }
