@@ -56,7 +56,7 @@
     "welcomeMsg": "",
     "byeMsg": "",
     "desc": "",
-    "rules": "no mandar link de otros grupos",
+    "rules": "no 🚫 hacer llamadas 📲 grupales sin permiso de los administradores",
     "welcome": true,
     "bye": false,
     "antilink": true,
@@ -73,7 +73,7 @@
     "market": [],
     "jid": "120363432310142560@g.us",
     "createdAt": 1794832157566,
-    "updatedAt": 1795283172313
+    "updatedAt": 1795292130178
   },
   "120363405079498012@g.us": {
     "warns": {},
