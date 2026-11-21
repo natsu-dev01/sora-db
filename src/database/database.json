@@ -2808,9 +2808,9 @@
         "at": 1795210505823
       },
       "61539063214327@lid": {
-        "lang": "es",
+        "lang": "en",
         "mode": "auto",
-        "at": 1795223411274
+        "at": 1795223925680
       },
       "217540747858162@lid": {
         "lang": "es",
@@ -2925,13 +2925,6 @@
     },
     "afk": {},
     "moderationLog": [
-      {
-        "at": 1795210579862,
-        "chat": "120363405079498012@g.us",
-        "sender": "112009005772952@lid",
-        "action": "antiflood:delete",
-        "reason": "flood"
-      },
       {
         "at": 1795210580261,
         "chat": "120363405079498012@g.us",
@@ -3624,10 +3617,17 @@
         "sender": "152648019910881@lid",
         "action": "antilink:borrar",
         "reason": "enlace no permitido"
+      },
+      {
+        "at": 1795223947693,
+        "chat": "120363432310142560@g.us",
+        "sender": "100073526571243@lid",
+        "action": "antilink:borrar",
+        "reason": "enlace no permitido"
       }
     ]
   },
   "stats": {
-    "commandsUsed": 1696
+    "commandsUsed": 1697
   }
 }
