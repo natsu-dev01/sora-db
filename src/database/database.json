@@ -320,7 +320,7 @@
     "217540747858162@lid": {
       "jid": "217540747858162@lid",
       "name": "🫧 𝑺𝒂𝒓𝒂𝒊 𝑰𝒏𝒐ñ𝒂𝒏 𝑪𝒉𝒖𝒒𝒖𝒊𝒍í𝒏🫧",
-      "coins": 1223,
+      "coins": 1248,
       "bank": 2109,
       "xp": 1453,
       "level": 15,
@@ -331,7 +331,7 @@
       "missions": {
         "date": "2026-11-21",
         "progress": {
-          "work": 1,
+          "work": 2,
           "daily": 1
         },
         "claimed": {}
@@ -556,6 +556,15 @@
           "value": 220,
           "imageUrl": "https://nekos.best/api/v2/waifu/1fa0d5ed-c293-40d2-a5ec-2a98cbfdea20.png",
           "claimedAt": 1795154370378
+        },
+        {
+          "id": "1795266173344-94654",
+          "name": "Riko",
+          "category": "Juego",
+          "rarity": "Común",
+          "value": 100,
+          "imageUrl": "https://nekos.best/api/v2/waifu/c60e0e97-5f9f-4aff-aa31-e1659026c148.png",
+          "claimedAt": 1795266195334
         }
       ],
       "stocks": {},
@@ -596,7 +605,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1794949691022,
-      "updatedAt": 1795266095056,
+      "updatedAt": 1795266195334,
       "lastFish": 1795265987824,
       "lastMine": 1795266022434,
       "lastHunt": 1795266077138,
@@ -3110,13 +3119,6 @@
     "afk": {},
     "moderationLog": [
       {
-        "at": 1795210580261,
-        "chat": "120363405079498012@g.us",
-        "sender": "112009005772952@lid",
-        "action": "antiflood:delete",
-        "reason": "flood"
-      },
-      {
         "at": 1795210580262,
         "chat": "120363405079498012@g.us",
         "sender": "112009005772952@lid",
@@ -3808,10 +3810,17 @@
         "sender": "100073526571243@lid",
         "action": "antilink:borrar",
         "reason": "enlace no permitido"
+      },
+      {
+        "at": 1795266158462,
+        "chat": "120363432310142560@g.us",
+        "sender": "217540747858162@lid",
+        "action": "antilink:borrar",
+        "reason": "enlace no permitido"
       }
     ]
   },
   "stats": {
-    "commandsUsed": 1870
+    "commandsUsed": 1875
   }
 }
