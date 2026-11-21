@@ -56,7 +56,7 @@
     "welcomeMsg": "",
     "byeMsg": "",
     "desc": "",
-    "rules": "",
+    "rules": "no mandar link de otros grupos",
     "welcome": true,
     "bye": false,
     "antilink": true,
@@ -73,7 +73,7 @@
     "market": [],
     "jid": "120363432310142560@g.us",
     "createdAt": 1794832157566,
-    "updatedAt": 1795148016385
+    "updatedAt": 1795283172313
   },
   "120363405079498012@g.us": {
     "warns": {},
