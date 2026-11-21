@@ -3,7 +3,7 @@
     "276995896258574@lid": {
       "jid": "276995896258574@lid",
       "name": "Manuel VG",
-      "coins": 1006110164,
+      "coins": 1006093964,
       "bank": 1000300500,
       "xp": 503,
       "level": 6,
@@ -31,6 +31,16 @@
           "name": "Poción de energía",
           "boughtAt": 1794887143140,
           "fromTesoro": true
+        },
+        {
+          "id": "corona",
+          "name": "Corona real",
+          "boughtAt": 1795233382778
+        },
+        {
+          "id": "mascota",
+          "name": "Mascota",
+          "boughtAt": 1795233407964
         }
       ],
       "characters": [
@@ -164,7 +174,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1794805571112,
-      "updatedAt": 1795233343793,
+      "updatedAt": 1795233407964,
       "lastFish": 1795212628661,
       "lastCrime": 1794834726652,
       "lastMendigo": 1794887218121,
@@ -3744,6 +3754,6 @@
     ]
   },
   "stats": {
-    "commandsUsed": 1787
+    "commandsUsed": 1789
   }
 }
