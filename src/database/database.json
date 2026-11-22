@@ -3,9 +3,9 @@
     "276995896258574@lid": {
       "jid": "276995896258574@lid",
       "name": "Manuel VG",
-      "coins": 1000000341,
+      "coins": 1000000569,
       "bank": 999999999,
-      "xp": 24,
+      "xp": 42,
       "level": 1,
       "lastDaily": 0,
       "dailyStreak": 0,
@@ -15,7 +15,7 @@
         "date": "2026-11-21",
         "progress": {
           "play": 2,
-          "work": 1
+          "work": 2
         },
         "claimed": {}
       },
@@ -61,8 +61,9 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287891296,
-      "updatedAt": 1795323352638,
-      "lastWork": 1795300070419
+      "updatedAt": 1795323475063,
+      "lastWork": 1795323462901,
+      "lastFish": 1795323458097
     },
     "217540747858162@lid": {
       "jid": "217540747858162@lid",
@@ -850,9 +851,21 @@
     }
   },
   "settings": {
-    "rwPending": {}
+    "rwPending": {
+      "120363405079498012@g.us": {
+        "id": "1795323455000-62704",
+        "name": "Noa",
+        "category": "Juego",
+        "rarity": "Común",
+        "rarityEmoji": "⚪",
+        "value": 100,
+        "imageUrl": "https://nekos.best/api/v2/waifu/ed921d5b-1abe-4bc2-b20b-f30e24e7a8ff.png",
+        "claimedBy": null,
+        "expiresAt": 1795324058514
+      }
+    }
   },
   "stats": {
-    "commandsUsed": 222
+    "commandsUsed": 230
   }
 }
