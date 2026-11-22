@@ -3,7 +3,7 @@
     "276995896258574@lid": {
       "jid": "276995896258574@lid",
       "name": "Manuel VG",
-      "coins": 1000000569,
+      "coins": 1000000594,
       "bank": 999999999,
       "xp": 42,
       "level": 1,
@@ -31,6 +31,15 @@
           "value": 220,
           "imageUrl": "https://nekos.best/api/v2/waifu/ab34230f-a1ba-42a5-a4f3-9e781a153895.png",
           "claimedAt": 1795300810141
+        },
+        {
+          "id": "1795323455000-62704",
+          "name": "Noa",
+          "category": "Juego",
+          "rarity": "Común",
+          "value": 100,
+          "imageUrl": "https://nekos.best/api/v2/waifu/ed921d5b-1abe-4bc2-b20b-f30e24e7a8ff.png",
+          "claimedAt": 1795323487012
         }
       ],
       "stocks": {},
@@ -61,7 +70,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287891296,
-      "updatedAt": 1795323475063,
+      "updatedAt": 1795323492888,
       "lastWork": 1795323462901,
       "lastFish": 1795323458097
     },
@@ -851,21 +860,9 @@
     }
   },
   "settings": {
-    "rwPending": {
-      "120363405079498012@g.us": {
-        "id": "1795323455000-62704",
-        "name": "Noa",
-        "category": "Juego",
-        "rarity": "Común",
-        "rarityEmoji": "⚪",
-        "value": 100,
-        "imageUrl": "https://nekos.best/api/v2/waifu/ed921d5b-1abe-4bc2-b20b-f30e24e7a8ff.png",
-        "claimedBy": null,
-        "expiresAt": 1795324058514
-      }
-    }
+    "rwPending": {}
   },
   "stats": {
-    "commandsUsed": 230
+    "commandsUsed": 231
   }
 }
