@@ -741,8 +741,8 @@
     "86758909866199@lid": {
       "jid": "86758909866199@lid",
       "name": "Alexander",
-      "coins": 301,
-      "bank": 816,
+      "coins": 0,
+      "bank": 1117,
       "xp": 113,
       "level": 2,
       "lastDaily": 1795305674466,
@@ -789,7 +789,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795305506035,
-      "updatedAt": 1795308979354,
+      "updatedAt": 1795308985523,
       "lastHunt": 1795305749375,
       "lastFish": 1795305764040,
       "lastCrime": 1795305766367,
@@ -847,6 +847,6 @@
     "rwPending": {}
   },
   "stats": {
-    "commandsUsed": 214
+    "commandsUsed": 215
   }
 }
