@@ -86,9 +86,9 @@
     "217540747858162@lid": {
       "jid": "217540747858162@lid",
       "name": "🫧 𝑺𝒂𝒓𝒂𝒊 𝑰𝒏𝒐ñ𝒂𝒏 𝑪𝒉𝒖𝒒𝒖𝒊𝒍í𝒏🫧",
-      "coins": 1233,
-      "bank": 1545,
-      "xp": 251,
+      "coins": 244,
+      "bank": 2294,
+      "xp": 230,
       "level": 3,
       "lastDaily": 1795442392566,
       "dailyStreak": 2,
@@ -171,14 +171,14 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287928507,
-      "updatedAt": 1795443118530,
-      "lastWork": 1795443107276,
-      "lastHunt": 1795443114061,
-      "lastMine": 1795443118530,
+      "updatedAt": 1795443115899,
+      "lastWork": 1795442729805,
+      "lastHunt": 1795443115899,
+      "lastMine": 1795292374675,
       "lastFish": 1795292365876,
       "lastBono": 1795292282122,
       "lastCrime": 1795437529163,
-      "lastFortuneCard": 1795442652988
+      "lastFortuneCard": 1795442651397
     },
     "211875769888919@lid": {
       "jid": "211875769888919@lid",
@@ -1234,11 +1234,12 @@
     "rwPending": {},
     "moderationLog": [
       {
-        "at": 1795443087791,
-        "chat": "120363432310142560@g.us",
-        "sender": "189954391023657@lid",
-        "action": "antilink:borrar",
-        "reason": "enlace no permitido"
+        "at": 1795446243580,
+        "chat": "120363405079498012@g.us",
+        "sender": "217540747858162@lid",
+        "action": "subbot:command",
+        "command": "bots",
+        "sub": ""
       }
     ]
   },
