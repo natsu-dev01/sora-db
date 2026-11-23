@@ -636,5 +636,33 @@
     "market": [],
     "createdAt": 1795466098757,
     "updatedAt": 1795466098757
+  },
+  "258845207660-1546629020@g.us": {
+    "jid": "258845207660-1546629020@g.us",
+    "welcome": false,
+    "bye": false,
+    "antilink": false,
+    "antiCall": false,
+    "antiFlood": false,
+    "antiRaid": false,
+    "filterWordsEnabled": false,
+    "filterWords": [],
+    "muted": false,
+    "warns": {},
+    "bans": [],
+    "warnLimit": 3,
+    "floodLimit": 8,
+    "raidLimit": 5,
+    "welcomeMsg": "",
+    "byeMsg": "",
+    "desc": "",
+    "rules": "",
+    "auction": null,
+    "tournament": null,
+    "giveaway": null,
+    "prediction": null,
+    "market": [],
+    "createdAt": 1795468694571,
+    "updatedAt": 1795468694571
   }
 }
