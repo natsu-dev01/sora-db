@@ -1181,7 +1181,7 @@
       "missions": {
         "date": "2026-11-23",
         "progress": {
-          "play": 1
+          "play": 2
         },
         "claimed": {}
       },
@@ -1217,7 +1217,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795440437055,
-      "updatedAt": 1795440465670
+      "updatedAt": 1795441661340
     }
   },
   "settings": {
