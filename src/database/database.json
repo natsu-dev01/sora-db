@@ -1841,10 +1841,18 @@
         "sender": "276995896258574@lid",
         "action": "owner:command",
         "command": "bots"
+      },
+      {
+        "at": 1795472936665,
+        "chat": "120363405079498012@g.us",
+        "sender": "24743474376954@lid",
+        "action": "owner:blocked",
+        "command": "bots",
+        "reason": "comando exclusivo del creador"
       }
     ]
   },
   "stats": {
-    "commandsUsed": 438
+    "commandsUsed": 439
   }
 }
