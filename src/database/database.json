@@ -991,7 +991,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795350410151,
-      "updatedAt": 1795450579625
+      "updatedAt": 1795450650508
     },
     "257694330040468@lid": {
       "jid": "257694330040468@lid",
@@ -1326,6 +1326,52 @@
       "registered": false,
       "createdAt": 1795450640517,
       "updatedAt": 1795450640517
+    },
+    "118743531266172@lid": {
+      "jid": "118743531266172@lid",
+      "name": "Blasimiko",
+      "coins": 0,
+      "bank": 0,
+      "xp": 0,
+      "level": 1,
+      "lastDaily": 0,
+      "dailyStreak": 0,
+      "bestStreak": 0,
+      "streakShields": 0,
+      "missions": null,
+      "lastChest": 0,
+      "lastInterest": 0,
+      "inventory": [],
+      "characters": [],
+      "stocks": {},
+      "farm": null,
+      "businesses": {},
+      "insuranceUntil": 0,
+      "lastTrivia": 0,
+      "lastMemoria": 0,
+      "lastBingo": 0,
+      "lastRusa": 0,
+      "lastAhorcado": 0,
+      "lastTres": 0,
+      "lastAdivina": 0,
+      "lastMayor": 0,
+      "lastMazmorra": 0,
+      "lastPenales": 0,
+      "lastTesoro": 0,
+      "birthday": "",
+      "pet": null,
+      "loanPrincipal": 0,
+      "loanDebt": 0,
+      "loanDue": 0,
+      "premium": false,
+      "premiumSince": 0,
+      "premiumUntil": 0,
+      "creditCard": false,
+      "creditLimit": 0,
+      "creditDebt": 0,
+      "registered": false,
+      "createdAt": 1795450652074,
+      "updatedAt": 1795450652074
     }
   },
   "settings": {
@@ -1350,6 +1396,6 @@
     ]
   },
   "stats": {
-    "commandsUsed": 391
+    "commandsUsed": 392
   }
 }
