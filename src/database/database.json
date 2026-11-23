@@ -1593,7 +1593,7 @@
       "missions": {
         "date": "2026-11-23",
         "progress": {
-          "play": 1
+          "play": 2
         },
         "claimed": {}
       },
@@ -1629,7 +1629,59 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795470711928,
-      "updatedAt": 1795470713990
+      "updatedAt": 1795470745955
+    },
+    "257492634333328@lid": {
+      "jid": "257492634333328@lid",
+      "name": "𝙏𝒉𝒆 𝙆𝒊𝒏𝒈 𝙈𝒆𝒍𝕒͢𝒛𝕒͢  𝙍𝒗",
+      "coins": 0,
+      "bank": 0,
+      "xp": 0,
+      "level": 1,
+      "lastDaily": 0,
+      "dailyStreak": 0,
+      "bestStreak": 0,
+      "streakShields": 0,
+      "missions": {
+        "date": "2026-11-23",
+        "progress": {
+          "play": 1
+        },
+        "claimed": {}
+      },
+      "lastChest": 0,
+      "lastInterest": 0,
+      "inventory": [],
+      "characters": [],
+      "stocks": {},
+      "farm": null,
+      "businesses": {},
+      "insuranceUntil": 0,
+      "lastTrivia": 0,
+      "lastMemoria": 0,
+      "lastBingo": 0,
+      "lastRusa": 0,
+      "lastAhorcado": 0,
+      "lastTres": 0,
+      "lastAdivina": 0,
+      "lastMayor": 0,
+      "lastMazmorra": 0,
+      "lastPenales": 0,
+      "lastTesoro": 0,
+      "birthday": "",
+      "pet": null,
+      "loanPrincipal": 0,
+      "loanDebt": 0,
+      "loanDue": 0,
+      "premium": false,
+      "premiumSince": 0,
+      "premiumUntil": 0,
+      "creditCard": false,
+      "creditLimit": 0,
+      "creditDebt": 0,
+      "registered": false,
+      "createdAt": 1795470765856,
+      "updatedAt": 1795470775424
     }
   },
   "settings": {
@@ -1718,6 +1770,6 @@
     ]
   },
   "stats": {
-    "commandsUsed": 426
+    "commandsUsed": 428
   }
 }
