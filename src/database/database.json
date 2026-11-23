@@ -86,9 +86,9 @@
     "217540747858162@lid": {
       "jid": "217540747858162@lid",
       "name": "🫧 𝑺𝒂𝒓𝒂𝒊 𝑰𝒏𝒐ñ𝒂𝒏 𝑪𝒉𝒖𝒒𝒖𝒊𝒍í𝒏🫧",
-      "coins": 244,
+      "coins": 346,
       "bank": 2294,
-      "xp": 230,
+      "xp": 258,
       "level": 3,
       "lastDaily": 1795442392566,
       "dailyStreak": 2,
@@ -171,8 +171,8 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287928507,
-      "updatedAt": 1795443115899,
-      "lastWork": 1795442729805,
+      "updatedAt": 1795451969544,
+      "lastWork": 1795451968586,
       "lastHunt": 1795443115899,
       "lastMine": 1795292374675,
       "lastFish": 1795292365876,
@@ -1467,7 +1467,19 @@
     }
   },
   "settings": {
-    "rwPending": {},
+    "rwPending": {
+      "120363432310142560@g.us": {
+        "id": "1795451973286-27448",
+        "name": "Miku",
+        "category": "Original",
+        "rarity": "Épico",
+        "rarityEmoji": "💜",
+        "value": 450,
+        "imageUrl": "https://nekos.best/api/v2/waifu/d73e8da2-3d0d-4768-b0aa-6ae60ef04dbf.png",
+        "claimedBy": null,
+        "expiresAt": 1795452574391
+      }
+    },
     "moderationLog": [
       {
         "at": 1795446243580,
@@ -1528,6 +1540,6 @@
     ]
   },
   "stats": {
-    "commandsUsed": 408
+    "commandsUsed": 410
   }
 }
