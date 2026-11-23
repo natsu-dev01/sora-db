@@ -202,7 +202,7 @@
       "missions": {
         "date": "2026-11-23",
         "progress": {
-          "play": 1
+          "play": 2
         },
         "claimed": {}
       },
@@ -238,7 +238,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795288380725,
-      "updatedAt": 1795416374087
+      "updatedAt": 1795416917581
     },
     "200055449485332@lid": {
       "jid": "200055449485332@lid",
