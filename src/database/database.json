@@ -79,7 +79,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287891296,
-      "updatedAt": 1795437193712,
+      "updatedAt": 1795437586339,
       "lastWork": 1795414551757,
       "lastFish": 1795323458097
     },
@@ -153,9 +153,9 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287928507,
-      "updatedAt": 1795437529163,
+      "updatedAt": 1795437546101,
       "lastWork": 1795437068142,
-      "lastHunt": 1795292368826,
+      "lastHunt": 1795437546101,
       "lastMine": 1795292374675,
       "lastFish": 1795292365876,
       "lastBono": 1795292282122,
@@ -1163,6 +1163,6 @@
     "rwPending": {}
   },
   "stats": {
-    "commandsUsed": 331
+    "commandsUsed": 335
   }
 }
