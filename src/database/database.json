@@ -991,7 +991,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795350410151,
-      "updatedAt": 1795450650508
+      "updatedAt": 1795450750040
     },
     "257694330040468@lid": {
       "jid": "257694330040468@lid",
@@ -1392,10 +1392,18 @@
         "action": "subbot:command",
         "command": "jadibot",
         "sub": "generar"
+      },
+      {
+        "at": 1795450781227,
+        "chat": "120363405079498012@g.us",
+        "sender": "250676605112502@lid",
+        "action": "subbot:command",
+        "command": "jadibot",
+        "sub": "generar"
       }
     ]
   },
   "stats": {
-    "commandsUsed": 393
+    "commandsUsed": 394
   }
 }
