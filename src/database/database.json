@@ -3,7 +3,7 @@
     "276995896258574@lid": {
       "jid": "276995896258574@lid",
       "name": "Manuel VG",
-      "coins": 1000000790,
+      "coins": 1000000845,
       "bank": 999999999,
       "xp": 64,
       "level": 1,
@@ -39,6 +39,15 @@
           "value": 100,
           "imageUrl": "https://nekos.best/api/v2/waifu/ed921d5b-1abe-4bc2-b20b-f30e24e7a8ff.png",
           "claimedAt": 1795323487012
+        },
+        {
+          "id": "1795436973837-73509",
+          "name": "Yui",
+          "category": "Anime",
+          "rarity": "Raro",
+          "value": 220,
+          "imageUrl": "https://nekos.best/api/v2/waifu/6fb2edec-47b6-457e-a411-0de43abb997a.png",
+          "claimedAt": 1795436983801
         }
       ],
       "stocks": {},
@@ -69,7 +78,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287891296,
-      "updatedAt": 1795415771749,
+      "updatedAt": 1795436995143,
       "lastWork": 1795414551757,
       "lastFish": 1795323458097
     },
@@ -1041,52 +1050,6 @@
       "createdAt": 1795414594371,
       "updatedAt": 1795414594371
     },
-    "120363412659417134@g.us": {
-      "jid": "120363412659417134@g.us",
-      "name": "",
-      "coins": 0,
-      "bank": 0,
-      "xp": 0,
-      "level": 1,
-      "lastDaily": 0,
-      "dailyStreak": 0,
-      "bestStreak": 0,
-      "streakShields": 0,
-      "missions": null,
-      "lastChest": 0,
-      "lastInterest": 0,
-      "inventory": [],
-      "characters": [],
-      "stocks": {},
-      "farm": null,
-      "businesses": {},
-      "insuranceUntil": 0,
-      "lastTrivia": 0,
-      "lastMemoria": 0,
-      "lastBingo": 0,
-      "lastRusa": 0,
-      "lastAhorcado": 0,
-      "lastTres": 0,
-      "lastAdivina": 0,
-      "lastMayor": 0,
-      "lastMazmorra": 0,
-      "lastPenales": 0,
-      "lastTesoro": 0,
-      "birthday": "",
-      "pet": null,
-      "loanPrincipal": 0,
-      "loanDebt": 0,
-      "loanDue": 0,
-      "premium": false,
-      "premiumSince": 0,
-      "premiumUntil": 0,
-      "creditCard": false,
-      "creditLimit": 0,
-      "creditDebt": 0,
-      "registered": false,
-      "createdAt": 1795414594457,
-      "updatedAt": 1795414594457
-    },
     "250586276618322@lid": {
       "jid": "250586276618322@lid",
       "name": "Mazurkiewicz",
@@ -1190,6 +1153,6 @@
     "rwPending": {}
   },
   "stats": {
-    "commandsUsed": 315
+    "commandsUsed": 318
   }
 }
