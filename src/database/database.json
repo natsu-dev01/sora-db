@@ -1895,10 +1895,24 @@
         "action": "owner:blocked",
         "command": "bots",
         "reason": "comando exclusivo del creador"
+      },
+      {
+        "at": 1795476744335,
+        "chat": "120363405079498012@g.us",
+        "sender": "237919881158851@lid",
+        "action": "antiflood:delete",
+        "reason": "flood"
+      },
+      {
+        "at": 1795476745594,
+        "chat": "120363405079498012@g.us",
+        "sender": "237919881158851@lid",
+        "action": "antiflood:delete",
+        "reason": "flood"
       }
     ]
   },
   "stats": {
-    "commandsUsed": 444
+    "commandsUsed": 445
   }
 }
