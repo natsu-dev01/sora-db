@@ -153,13 +153,13 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287928507,
-      "updatedAt": 1795437130967,
+      "updatedAt": 1795437529163,
       "lastWork": 1795437068142,
       "lastHunt": 1795292368826,
       "lastMine": 1795292374675,
       "lastFish": 1795292365876,
       "lastBono": 1795292282122,
-      "lastCrime": 1795437086711
+      "lastCrime": 1795437529163
     },
     "211875769888919@lid": {
       "jid": "211875769888919@lid",
@@ -1163,6 +1163,6 @@
     "rwPending": {}
   },
   "stats": {
-    "commandsUsed": 330
+    "commandsUsed": 331
   }
 }
