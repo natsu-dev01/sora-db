@@ -952,7 +952,13 @@
       "dailyStreak": 0,
       "bestStreak": 0,
       "streakShields": 0,
-      "missions": null,
+      "missions": {
+        "date": "2026-11-23",
+        "progress": {
+          "play": 1
+        },
+        "claimed": {}
+      },
       "lastChest": 0,
       "lastInterest": 0,
       "inventory": [],
@@ -985,7 +991,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795350410151,
-      "updatedAt": 1795350410151
+      "updatedAt": 1795450509228
     },
     "257694330040468@lid": {
       "jid": "257694330040468@lid",
@@ -1290,6 +1296,6 @@
     ]
   },
   "stats": {
-    "commandsUsed": 387
+    "commandsUsed": 388
   }
 }
