@@ -1516,10 +1516,18 @@
         "action": "subbot:command",
         "command": "jadibot",
         "sub": "generar"
+      },
+      {
+        "at": 1795451377322,
+        "chat": "120363405079498012@g.us",
+        "sender": "23094794178708@lid",
+        "action": "subbot:command",
+        "command": "jadibot",
+        "sub": "generar"
       }
     ]
   },
   "stats": {
-    "commandsUsed": 404
+    "commandsUsed": 405
   }
 }
