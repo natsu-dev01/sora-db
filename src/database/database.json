@@ -5,7 +5,7 @@
       "name": "Manuel VG",
       "coins": 1000000845,
       "bank": 999999999,
-      "xp": 67,
+      "xp": 70,
       "level": 1,
       "lastDaily": 0,
       "dailyStreak": 0,
@@ -79,7 +79,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287891296,
-      "updatedAt": 1795451308363,
+      "updatedAt": 1795451340149,
       "lastWork": 1795414551757,
       "lastFish": 1795323458097
     },
@@ -1520,6 +1520,6 @@
     ]
   },
   "stats": {
-    "commandsUsed": 403
+    "commandsUsed": 404
   }
 }
