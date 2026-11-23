@@ -79,14 +79,14 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287891296,
-      "updatedAt": 1795437642669,
+      "updatedAt": 1795437677570,
       "lastWork": 1795414551757,
       "lastFish": 1795323458097
     },
     "217540747858162@lid": {
       "jid": "217540747858162@lid",
       "name": "🫧 𝑺𝒂𝒓𝒂𝒊 𝑰𝒏𝒐ñ𝒂𝒏 𝑪𝒉𝒖𝒒𝒖𝒊𝒍í𝒏🫧",
-      "coins": 0,
+      "coins": 112,
       "bank": 1545,
       "xp": 157,
       "level": 2,
@@ -123,6 +123,15 @@
           "value": 450,
           "imageUrl": "https://nekos.best/api/v2/waifu/4719feb7-9841-41b6-8773-3ec0e78ac202.png",
           "claimedAt": 1795437061023
+        },
+        {
+          "id": "1795437686423-56095",
+          "name": "Souta",
+          "category": "Juego",
+          "rarity": "Épico",
+          "value": 450,
+          "imageUrl": "https://nekos.best/api/v2/waifu/934b4a77-2290-45a1-98ca-e777759deccf.png",
+          "claimedAt": 1795437696769
         }
       ],
       "stocks": {},
@@ -153,7 +162,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287928507,
-      "updatedAt": 1795437624754,
+      "updatedAt": 1795437696769,
       "lastWork": 1795437068142,
       "lastHunt": 1795437546101,
       "lastMine": 1795292374675,
@@ -1163,6 +1172,6 @@
     "rwPending": {}
   },
   "stats": {
-    "commandsUsed": 337
+    "commandsUsed": 340
   }
 }
