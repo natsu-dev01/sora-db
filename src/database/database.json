@@ -79,7 +79,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287891296,
-      "updatedAt": 1795450441223,
+      "updatedAt": 1795451175533,
       "lastWork": 1795414551757,
       "lastFish": 1795323458097
     },
@@ -1454,10 +1454,18 @@
         "action": "subbot:command",
         "command": "jadibot",
         "sub": "generar"
+      },
+      {
+        "at": 1795451175533,
+        "chat": "120363405079498012@g.us",
+        "sender": "276995896258574@lid",
+        "action": "subbot:command",
+        "command": "bots",
+        "sub": ""
       }
     ]
   },
   "stats": {
-    "commandsUsed": 398
+    "commandsUsed": 399
   }
 }
