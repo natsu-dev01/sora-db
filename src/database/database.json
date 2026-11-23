@@ -79,20 +79,20 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287891296,
-      "updatedAt": 1795442388175,
+      "updatedAt": 1795442448173,
       "lastWork": 1795414551757,
       "lastFish": 1795323458097
     },
     "217540747858162@lid": {
       "jid": "217540747858162@lid",
       "name": "🫧 𝑺𝒂𝒓𝒂𝒊 𝑰𝒏𝒐ñ𝒂𝒏 𝑪𝒉𝒖𝒒𝒖𝒊𝒍í𝒏🫧",
-      "coins": 302,
+      "coins": 600,
       "bank": 1545,
-      "xp": 177,
+      "xp": 187,
       "level": 2,
-      "lastDaily": 1795290846178,
-      "dailyStreak": 1,
-      "bestStreak": 1,
+      "lastDaily": 1795442392566,
+      "dailyStreak": 2,
+      "bestStreak": 2,
       "streakShields": 0,
       "missions": {
         "date": "2026-11-23",
@@ -162,7 +162,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287928507,
-      "updatedAt": 1795442382996,
+      "updatedAt": 1795442392566,
       "lastWork": 1795442382424,
       "lastHunt": 1795437546101,
       "lastMine": 1795292374675,
@@ -1221,9 +1221,21 @@
     }
   },
   "settings": {
-    "rwPending": {}
+    "rwPending": {
+      "120363432310142560@g.us": {
+        "id": "1795442427949-70879",
+        "name": "Haruto",
+        "category": "Vocaloid",
+        "rarity": "Común",
+        "rarityEmoji": "⚪",
+        "value": 100,
+        "imageUrl": "https://nekos.best/api/v2/waifu/831b6863-afb1-4075-865f-b41879ce70b3.png",
+        "claimedBy": null,
+        "expiresAt": 1795443029021
+      }
+    }
   },
   "stats": {
-    "commandsUsed": 362
+    "commandsUsed": 365
   }
 }
