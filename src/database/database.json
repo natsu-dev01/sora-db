@@ -79,7 +79,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287891296,
-      "updatedAt": 1795437586339,
+      "updatedAt": 1795437642669,
       "lastWork": 1795414551757,
       "lastFish": 1795323458097
     },
@@ -98,7 +98,7 @@
         "date": "2026-11-23",
         "progress": {
           "work": 1,
-          "play": 1
+          "play": 2
         },
         "claimed": {}
       },
@@ -153,7 +153,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287928507,
-      "updatedAt": 1795437546101,
+      "updatedAt": 1795437624754,
       "lastWork": 1795437068142,
       "lastHunt": 1795437546101,
       "lastMine": 1795292374675,
@@ -1163,6 +1163,6 @@
     "rwPending": {}
   },
   "stats": {
-    "commandsUsed": 335
+    "commandsUsed": 337
   }
 }
