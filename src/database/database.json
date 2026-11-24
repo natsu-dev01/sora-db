@@ -79,7 +79,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287891296,
-      "updatedAt": 1795525649531,
+      "updatedAt": 1795525853082,
       "lastWork": 1795496356954,
       "lastFish": 1795495994682
     },
@@ -2074,6 +2074,52 @@
       "registered": false,
       "createdAt": 1795496750368,
       "updatedAt": 1795496750368
+    },
+    "150062483169505@lid": {
+      "jid": "150062483169505@lid",
+      "name": "Sergio Dev",
+      "coins": 0,
+      "bank": 0,
+      "xp": 0,
+      "level": 1,
+      "lastDaily": 0,
+      "dailyStreak": 0,
+      "bestStreak": 0,
+      "streakShields": 0,
+      "missions": null,
+      "lastChest": 0,
+      "lastInterest": 0,
+      "inventory": [],
+      "characters": [],
+      "stocks": {},
+      "farm": null,
+      "businesses": {},
+      "insuranceUntil": 0,
+      "lastTrivia": 0,
+      "lastMemoria": 0,
+      "lastBingo": 0,
+      "lastRusa": 0,
+      "lastAhorcado": 0,
+      "lastTres": 0,
+      "lastAdivina": 0,
+      "lastMayor": 0,
+      "lastMazmorra": 0,
+      "lastPenales": 0,
+      "lastTesoro": 0,
+      "birthday": "",
+      "pet": null,
+      "loanPrincipal": 0,
+      "loanDebt": 0,
+      "loanDue": 0,
+      "premium": false,
+      "premiumSince": 0,
+      "premiumUntil": 0,
+      "creditCard": false,
+      "creditLimit": 0,
+      "creditDebt": 0,
+      "registered": false,
+      "createdAt": 1795525803037,
+      "updatedAt": 1795525803037
     }
   },
   "settings": {
@@ -2317,10 +2363,20 @@
         "sender": "189954391023657@lid",
         "action": "antilink:borrar",
         "reason": "enlace no permitido"
+      },
+      {
+        "at": 1795525838193,
+        "chat": "120363432027847888@g.us",
+        "sender": "276995896258574@lid",
+        "action": "owner:command",
+        "command": "setprefix"
       }
+    ],
+    "prefixes": [
+      "❗️"
     ]
   },
   "stats": {
-    "commandsUsed": 542
+    "commandsUsed": 545
   }
 }
