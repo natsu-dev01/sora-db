@@ -2140,6 +2140,14 @@
         "sender": "237919881158851@lid",
         "action": "antiflood:delete",
         "reason": "flood"
+      },
+      {
+        "at": 1795493379619,
+        "chat": "120363405079498012@g.us",
+        "sender": "217540747858162@lid",
+        "action": "owner:blocked",
+        "command": "bots",
+        "reason": "comando exclusivo del creador"
       }
     ]
   },
