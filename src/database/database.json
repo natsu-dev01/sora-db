@@ -79,7 +79,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287891296,
-      "updatedAt": 1795489449251,
+      "updatedAt": 1795493857696,
       "lastWork": 1795414551757,
       "lastFish": 1795323458097
     },
@@ -2148,10 +2148,25 @@
         "action": "owner:blocked",
         "command": "bots",
         "reason": "comando exclusivo del creador"
+      },
+      {
+        "at": 1795493857697,
+        "chat": "120363432310142560@g.us",
+        "sender": "276995896258574@lid",
+        "action": "subbot:command",
+        "command": "bots",
+        "sub": ""
+      },
+      {
+        "at": 1795493858891,
+        "chat": "120363432310142560@g.us",
+        "sender": "276995896258574@lid",
+        "action": "owner:command",
+        "command": "bots"
       }
     ]
   },
   "stats": {
-    "commandsUsed": 483
+    "commandsUsed": 484
   }
 }
