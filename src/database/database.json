@@ -86,9 +86,9 @@
     "217540747858162@lid": {
       "jid": "217540747858162@lid",
       "name": "🫧 𝑺𝒂𝒓𝒂𝒊 𝑰𝒏𝒐ñ𝒂𝒏 𝑪𝒉𝒖𝒒𝒖𝒊𝒍í𝒏🫧",
-      "coins": 1058,
+      "coins": 1188,
       "bank": 2294,
-      "xp": 340,
+      "xp": 351,
       "level": 4,
       "lastDaily": 1795442392566,
       "dailyStreak": 2,
@@ -159,6 +159,15 @@
           "value": 220,
           "imageUrl": "https://nekos.best/api/v2/waifu/86f840a5-520c-4115-b09c-4570ddd4c428.png",
           "claimedAt": 1795491884967
+        },
+        {
+          "id": "1795494362203-87593",
+          "name": "Hiro",
+          "category": "Vocaloid",
+          "rarity": "Raro",
+          "value": 220,
+          "imageUrl": "https://nekos.best/api/v2/waifu/5dd1354e-2bf0-4523-92ba-5309bd1d285e.png",
+          "claimedAt": 1795494393338
         }
       ],
       "stocks": {},
@@ -189,8 +198,8 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287928507,
-      "updatedAt": 1795493139585,
-      "lastWork": 1795491811672,
+      "updatedAt": 1795494393338,
+      "lastWork": 1795494369509,
       "lastHunt": 1795491829444,
       "lastMine": 1795491818699,
       "lastFish": 1795491836360,
@@ -1930,19 +1939,7 @@
     }
   },
   "settings": {
-    "rwPending": {
-      "120363432310142560@g.us": {
-        "id": "1795494362203-87593",
-        "name": "Hiro",
-        "category": "Vocaloid",
-        "rarity": "Raro",
-        "rarityEmoji": "💙",
-        "value": 220,
-        "imageUrl": "https://nekos.best/api/v2/waifu/5dd1354e-2bf0-4523-92ba-5309bd1d285e.png",
-        "claimedBy": null,
-        "expiresAt": 1795494963234
-      }
-    },
+    "rwPending": {},
     "moderationLog": [
       {
         "at": 1795446243580,
@@ -2179,6 +2176,6 @@
     ]
   },
   "stats": {
-    "commandsUsed": 495
+    "commandsUsed": 497
   }
 }
