@@ -1829,19 +1829,7 @@
     }
   },
   "settings": {
-    "rwPending": {
-      "120363367225579336@g.us": {
-        "id": "1795490225204-10407",
-        "name": "Daiki",
-        "category": "Manga",
-        "rarity": "Común",
-        "rarityEmoji": "⚪",
-        "value": 100,
-        "imageUrl": "https://nekos.best/api/v2/waifu/4881579d-bdc3-47e0-900c-114020c39d91.png",
-        "claimedBy": null,
-        "expiresAt": 1795490828317
-      }
-    },
+    "rwPending": {},
     "moderationLog": [
       {
         "at": 1795446243580,
