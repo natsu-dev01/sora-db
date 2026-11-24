@@ -79,7 +79,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287891296,
-      "updatedAt": 1795535273266,
+      "updatedAt": 1795535433021,
       "lastWork": 1795496356954,
       "lastFish": 1795495994682
     },
@@ -2458,11 +2458,18 @@
         "sender": "276995896258574@lid",
         "action": "owner:command",
         "command": "setstickersonido"
+      },
+      {
+        "at": 1795535433736,
+        "chat": "120363432778125737@g.us",
+        "sender": "276995896258574@lid",
+        "action": "owner:command",
+        "command": "setstickersonido"
       }
     ],
     "prefixes": null
   },
   "stats": {
-    "commandsUsed": 595
+    "commandsUsed": 596
   }
 }
