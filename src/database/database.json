@@ -97,7 +97,8 @@
       "missions": {
         "date": "2026-11-24",
         "progress": {
-          "work": 2
+          "work": 2,
+          "pay": 1
         },
         "claimed": {}
       },
@@ -197,7 +198,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287928507,
-      "updatedAt": 1795496570644,
+      "updatedAt": 1795496644866,
       "lastWork": 1795496519496,
       "lastHunt": 1795496545160,
       "lastMine": 1795496548847,
@@ -1981,6 +1982,52 @@
       "registered": false,
       "createdAt": 1795495942232,
       "updatedAt": 1795495942232
+    },
+    "154117133623525@lid": {
+      "jid": "154117133623525@lid",
+      "name": "",
+      "coins": 2032,
+      "bank": 0,
+      "xp": 0,
+      "level": 1,
+      "lastDaily": 0,
+      "dailyStreak": 0,
+      "bestStreak": 0,
+      "streakShields": 0,
+      "missions": null,
+      "lastChest": 0,
+      "lastInterest": 0,
+      "inventory": [],
+      "characters": [],
+      "stocks": {},
+      "farm": null,
+      "businesses": {},
+      "insuranceUntil": 0,
+      "lastTrivia": 0,
+      "lastMemoria": 0,
+      "lastBingo": 0,
+      "lastRusa": 0,
+      "lastAhorcado": 0,
+      "lastTres": 0,
+      "lastAdivina": 0,
+      "lastMayor": 0,
+      "lastMazmorra": 0,
+      "lastPenales": 0,
+      "lastTesoro": 0,
+      "birthday": "",
+      "pet": null,
+      "loanPrincipal": 0,
+      "loanDebt": 0,
+      "loanDue": 0,
+      "premium": false,
+      "premiumSince": 0,
+      "premiumUntil": 0,
+      "creditCard": false,
+      "creditLimit": 0,
+      "creditDebt": 0,
+      "registered": false,
+      "createdAt": 1795496643967,
+      "updatedAt": 1795496643967
     }
   },
   "settings": {
@@ -2217,10 +2264,17 @@
         "sender": "276995896258574@lid",
         "action": "owner:command",
         "command": "bots"
+      },
+      {
+        "at": 1795496604471,
+        "chat": "120363432310142560@g.us",
+        "sender": "189954391023657@lid",
+        "action": "antilink:borrar",
+        "reason": "enlace no permitido"
       }
     ]
   },
   "stats": {
-    "commandsUsed": 527
+    "commandsUsed": 528
   }
 }
