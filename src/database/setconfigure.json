@@ -88,7 +88,7 @@
     "welcome": true,
     "bye": false,
     "antilink": true,
-    "antiCall": false,
+    "antiCall": true,
     "antiFlood": false,
     "antiRaid": false,
     "filterWordsEnabled": false,
@@ -101,7 +101,7 @@
     "market": [],
     "jid": "120363405079498012@g.us",
     "createdAt": 1794949471686,
-    "updatedAt": 1795493933879
+    "updatedAt": 1795493958052
   },
   "120363409514027628@g.us": {
     "warns": {},
