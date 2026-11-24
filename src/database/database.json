@@ -79,7 +79,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287891296,
-      "updatedAt": 1795535104390,
+      "updatedAt": 1795535273266,
       "lastWork": 1795496356954,
       "lastFish": 1795495994682
     },
@@ -2451,11 +2451,18 @@
         "sender": "276995896258574@lid",
         "action": "owner:command",
         "command": "vercodigo"
+      },
+      {
+        "at": 1795535274795,
+        "chat": "120363432310142560@g.us",
+        "sender": "276995896258574@lid",
+        "action": "owner:command",
+        "command": "setstickersonido"
       }
     ],
     "prefixes": null
   },
   "stats": {
-    "commandsUsed": 594
+    "commandsUsed": 595
   }
 }
