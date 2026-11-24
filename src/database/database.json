@@ -1930,7 +1930,19 @@
     }
   },
   "settings": {
-    "rwPending": {},
+    "rwPending": {
+      "120363432310142560@g.us": {
+        "id": "1795494362203-87593",
+        "name": "Hiro",
+        "category": "Vocaloid",
+        "rarity": "Raro",
+        "rarityEmoji": "💙",
+        "value": 220,
+        "imageUrl": "https://nekos.best/api/v2/waifu/5dd1354e-2bf0-4523-92ba-5309bd1d285e.png",
+        "claimedBy": null,
+        "expiresAt": 1795494963234
+      }
+    },
     "moderationLog": [
       {
         "at": 1795446243580,
@@ -2167,6 +2179,6 @@
     ]
   },
   "stats": {
-    "commandsUsed": 494
+    "commandsUsed": 495
   }
 }
