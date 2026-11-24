@@ -2942,6 +2942,14 @@
         "action": "owner:blocked",
         "command": "jadibot",
         "reason": "comando exclusivo del creador"
+      },
+      {
+        "at": 1795562876976,
+        "chat": "120363405079498012@g.us",
+        "sender": "23094794178708@lid",
+        "action": "owner:blocked",
+        "command": "jadibot",
+        "reason": "comando exclusivo del creador"
       }
     ],
     "prefixes": null
