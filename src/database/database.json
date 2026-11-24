@@ -79,7 +79,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287891296,
-      "updatedAt": 1795526032355,
+      "updatedAt": 1795526227529,
       "lastWork": 1795496356954,
       "lastFish": 1795495994682
     },
@@ -2370,6 +2370,13 @@
         "sender": "276995896258574@lid",
         "action": "owner:command",
         "command": "setprefix"
+      },
+      {
+        "at": 1795526227970,
+        "chat": "120363432027847888@g.us",
+        "sender": "276995896258574@lid",
+        "action": "owner:command",
+        "command": "setprefix"
       }
     ],
     "prefixes": [
@@ -2377,6 +2384,6 @@
     ]
   },
   "stats": {
-    "commandsUsed": 547
+    "commandsUsed": 548
   }
 }
