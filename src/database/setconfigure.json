@@ -808,7 +808,7 @@
   "120363432027847888@g.us": {
     "warns": {},
     "bans": [],
-    "warnLimit": 3,
+    "warnLimit": 5,
     "floodLimit": 8,
     "raidLimit": 5,
     "welcomeMsg": "",
@@ -831,7 +831,7 @@
     "market": [],
     "jid": "120363432027847888@g.us",
     "createdAt": 1795525370998,
-    "updatedAt": 1795528802008,
+    "updatedAt": 1795536605770,
     "prefixes": [
       "❗"
     ]
