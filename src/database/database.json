@@ -3,7 +3,7 @@
     "276995896258574@lid": {
       "jid": "276995896258574@lid",
       "name": "Manuel VG",
-      "coins": 1000000155,
+      "coins": 1000000180,
       "bank": 2000075844,
       "xp": 88,
       "level": 1,
@@ -49,6 +49,15 @@
           "value": 220,
           "imageUrl": "https://nekos.best/api/v2/waifu/6fb2edec-47b6-457e-a411-0de43abb997a.png",
           "claimedAt": 1795436983801
+        },
+        {
+          "id": "1795647175129-35434",
+          "name": "Riku",
+          "category": "Anime",
+          "rarity": "Común",
+          "value": 100,
+          "imageUrl": "https://nekos.best/api/v2/waifu/e346060e-eab7-46a8-972e-f312b9bd3a01.png",
+          "claimedAt": 1795647187400
         }
       ],
       "stocks": {},
@@ -79,7 +88,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287891296,
-      "updatedAt": 1795647145760,
+      "updatedAt": 1795647187400,
       "lastWork": 1795496356954,
       "lastFish": 1795495994682
     },
@@ -4250,6 +4259,6 @@
     "prefixes": null
   },
   "stats": {
-    "commandsUsed": 950
+    "commandsUsed": 952
   }
 }
