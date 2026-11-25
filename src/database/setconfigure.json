@@ -93,7 +93,7 @@
     "antiRaid": false,
     "filterWordsEnabled": false,
     "filterWords": [],
-    "muted": false,
+    "muted": true,
     "auction": null,
     "tournament": null,
     "giveaway": null,
@@ -101,7 +101,7 @@
     "market": [],
     "jid": "120363405079498012@g.us",
     "createdAt": 1794949471686,
-    "updatedAt": 1795493958052
+    "updatedAt": 1795581325198
   },
   "120363409514027628@g.us": {
     "warns": {},
@@ -949,16 +949,6 @@
     "updatedAt": 1795578921604
   },
   "23124674363522@lid": {
-    "jid": "23124674363522@lid",
-    "welcome": false,
-    "bye": false,
-    "antilink": false,
-    "antiCall": false,
-    "antiFlood": false,
-    "antiRaid": false,
-    "filterWordsEnabled": false,
-    "filterWords": [],
-    "muted": false,
     "warns": {},
     "bans": [],
     "warnLimit": 3,
@@ -968,11 +958,21 @@
     "byeMsg": "",
     "desc": "",
     "rules": "",
+    "welcome": false,
+    "bye": false,
+    "antilink": false,
+    "antiCall": false,
+    "antiFlood": false,
+    "antiRaid": false,
+    "filterWordsEnabled": false,
+    "filterWords": [],
+    "muted": false,
     "auction": null,
     "tournament": null,
     "giveaway": null,
     "prediction": null,
     "market": [],
+    "jid": "23124674363522@lid",
     "createdAt": 1795579492738,
     "updatedAt": 1795579492738
   }
