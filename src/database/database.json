@@ -3552,6 +3552,13 @@
         "sender": "276995896258574@lid",
         "action": "owner:command",
         "command": "vercodigo"
+      },
+      {
+        "at": 1795613591324,
+        "chat": "120363432310142560@g.us",
+        "sender": "262629532692722@lid",
+        "action": "antilink:borrar",
+        "reason": "enlace no permitido"
       }
     ],
     "prefixes": null
