@@ -1555,16 +1555,16 @@
     "209483489906769@lid": {
       "jid": "209483489906769@lid",
       "name": "Alexander Milton",
-      "coins": 111,
+      "coins": 284,
       "bank": 0,
-      "xp": 17,
+      "xp": 42,
       "level": 1,
       "lastDaily": 0,
       "dailyStreak": 0,
       "bestStreak": 0,
       "streakShields": 0,
       "missions": {
-        "date": "2026-11-23",
+        "date": "2026-11-25",
         "progress": {
           "work": 1
         },
@@ -1602,8 +1602,8 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795469643760,
-      "updatedAt": 1795469645092,
-      "lastWork": 1795469643760
+      "updatedAt": 1795618329238,
+      "lastWork": 1795618327235
     },
     "3702966464644@lid": {
       "jid": "3702966464644@lid",
@@ -3707,6 +3707,6 @@
     "prefixes": null
   },
   "stats": {
-    "commandsUsed": 835
+    "commandsUsed": 837
   }
 }
