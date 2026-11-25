@@ -3059,6 +3059,14 @@
         "sender": "262629532692722@lid",
         "action": "antilink:borrar",
         "reason": "enlace no permitido"
+      },
+      {
+        "at": 1795565957932,
+        "chat": "120363405079498012@g.us",
+        "sender": "17077561725088@lid",
+        "action": "owner:blocked",
+        "command": "jadibot",
+        "reason": "comando exclusivo del creador"
       }
     ],
     "prefixes": null
