@@ -79,7 +79,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287891296,
-      "updatedAt": 1795614798788,
+      "updatedAt": 1795618613708,
       "lastWork": 1795496356954,
       "lastFish": 1795495994682
     },
@@ -3702,11 +3702,18 @@
         "action": "ban",
         "target": "116995680931857@lid",
         "reason": ""
+      },
+      {
+        "at": 1795618615790,
+        "chat": "120363405955445397@g.us",
+        "sender": "276995896258574@lid",
+        "action": "owner:command",
+        "command": "setprefix"
       }
     ],
     "prefixes": null
   },
   "stats": {
-    "commandsUsed": 842
+    "commandsUsed": 844
   }
 }
