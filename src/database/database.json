@@ -3580,6 +3580,20 @@
         "sender": "91900237369550@lid",
         "action": "antilink:borrar",
         "reason": "enlace no permitido"
+      },
+      {
+        "at": 1795613826393,
+        "chat": "120363405079498012@g.us",
+        "sender": "91900237369550@lid",
+        "action": "antilink:borrar",
+        "reason": "enlace no permitido"
+      },
+      {
+        "at": 1795613877515,
+        "chat": "120363432310142560@g.us",
+        "sender": "262629532692722@lid",
+        "action": "antilink:borrar",
+        "reason": "enlace no permitido"
       }
     ],
     "prefixes": null
