@@ -79,7 +79,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287891296,
-      "updatedAt": 1795573067217,
+      "updatedAt": 1795573307813,
       "lastWork": 1795496356954,
       "lastFish": 1795495994682
     },
@@ -3308,11 +3308,19 @@
         "action": "owner:blocked",
         "command": "jadibot",
         "reason": "comando exclusivo del creador"
+      },
+      {
+        "at": 1795573306661,
+        "chat": "120363405079498012@g.us",
+        "sender": "178310583701646@lid",
+        "action": "owner:blocked",
+        "command": "jadibot",
+        "reason": "comando exclusivo del creador"
       }
     ],
     "prefixes": null
   },
   "stats": {
-    "commandsUsed": 723
+    "commandsUsed": 724
   }
 }
