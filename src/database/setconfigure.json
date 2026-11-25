@@ -947,5 +947,33 @@
     "jid": "120363413662269170@g.us",
     "createdAt": 1795578921604,
     "updatedAt": 1795578921604
+  },
+  "23124674363522@lid": {
+    "jid": "23124674363522@lid",
+    "welcome": false,
+    "bye": false,
+    "antilink": false,
+    "antiCall": false,
+    "antiFlood": false,
+    "antiRaid": false,
+    "filterWordsEnabled": false,
+    "filterWords": [],
+    "muted": false,
+    "warns": {},
+    "bans": [],
+    "warnLimit": 3,
+    "floodLimit": 8,
+    "raidLimit": 5,
+    "welcomeMsg": "",
+    "byeMsg": "",
+    "desc": "",
+    "rules": "",
+    "auction": null,
+    "tournament": null,
+    "giveaway": null,
+    "prediction": null,
+    "market": [],
+    "createdAt": 1795579492738,
+    "updatedAt": 1795579492738
   }
 }
