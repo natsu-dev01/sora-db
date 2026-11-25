@@ -3777,6 +3777,13 @@
         "sender": "276995896258574@lid",
         "action": "owner:command",
         "command": "bots"
+      },
+      {
+        "at": 1795631611255,
+        "chat": "120363405079498012@g.us",
+        "sender": "186458103148618@lid",
+        "action": "antilink:borrar",
+        "reason": "enlace no permitido"
       }
     ],
     "prefixes": null
