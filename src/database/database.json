@@ -3138,6 +3138,14 @@
         "sender": "160696755028127@lid",
         "action": "antilink:borrar",
         "reason": "enlace no permitido"
+      },
+      {
+        "at": 1795571304570,
+        "chat": "120363405079498012@g.us",
+        "sender": "92780537843749@lid",
+        "action": "owner:blocked",
+        "command": "bots",
+        "reason": "comando exclusivo del creador"
       }
     ],
     "prefixes": null
