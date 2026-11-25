@@ -3648,11 +3648,19 @@
         "action": "owner:blocked",
         "command": "bots",
         "reason": "comando exclusivo del creador"
+      },
+      {
+        "at": 1795617487985,
+        "chat": "120363405079498012@g.us",
+        "sender": "57995580944547@lid",
+        "action": "ban",
+        "target": "116995680931857@lid",
+        "reason": ""
       }
     ],
     "prefixes": null
   },
   "stats": {
-    "commandsUsed": 823
+    "commandsUsed": 825
   }
 }
