@@ -1101,7 +1101,7 @@
     "rules": "",
     "welcome": false,
     "bye": false,
-    "antilink": false,
+    "antilink": true,
     "antiCall": true,
     "antiFlood": true,
     "antiRaid": false,
@@ -1115,7 +1115,7 @@
     "market": [],
     "jid": "120363411681667668@g.us",
     "createdAt": 1795653694051,
-    "updatedAt": 1795658496848,
+    "updatedAt": 1795658705063,
     "prefixes": [
       ".",
       "/",
