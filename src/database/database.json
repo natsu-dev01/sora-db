@@ -1627,7 +1627,7 @@
       "missions": {
         "date": "2026-11-26",
         "progress": {
-          "play": 1
+          "play": 2
         },
         "claimed": {}
       },
@@ -1663,7 +1663,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795470711928,
-      "updatedAt": 1795721544910
+      "updatedAt": 1795723224220
     },
     "257492634333328@lid": {
       "jid": "257492634333328@lid",
@@ -9324,6 +9324,6 @@
     "prefixes": null
   },
   "stats": {
-    "commandsUsed": 2091
+    "commandsUsed": 2092
   }
 }
