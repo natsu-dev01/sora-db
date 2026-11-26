@@ -88,7 +88,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287891296,
-      "updatedAt": 1795654221087,
+      "updatedAt": 1795654279168,
       "lastWork": 1795496356954,
       "lastFish": 1795495994682
     },
@@ -3667,30 +3667,6 @@
     "rwPending": {},
     "moderationLog": [
       {
-        "at": 1795557015217,
-        "chat": "120363428169886332@g.us",
-        "sender": "187849068568626@lid",
-        "action": "owner:blocked",
-        "command": "jadibot",
-        "reason": "comando exclusivo del creador"
-      },
-      {
-        "at": 1795557055167,
-        "chat": "120363428169886332@g.us",
-        "sender": "187849068568626@lid",
-        "action": "owner:blocked",
-        "command": "jadibot",
-        "reason": "comando exclusivo del creador"
-      },
-      {
-        "at": 1795562876976,
-        "chat": "120363405079498012@g.us",
-        "sender": "23094794178708@lid",
-        "action": "owner:blocked",
-        "command": "jadibot",
-        "reason": "comando exclusivo del creador"
-      },
-      {
         "at": 1795563677498,
         "chat": "120363405079498012@g.us",
         "sender": "37143531524102@lid",
@@ -4391,11 +4367,34 @@
         "sender": "276995896258574@lid",
         "action": "owner:command",
         "command": "setprefix"
+      },
+      {
+        "at": 1795654234598,
+        "chat": "120363411681667668@g.us",
+        "sender": "24743474376954@lid",
+        "action": "ban",
+        "target": "160696755028127@lid",
+        "reason": ""
+      },
+      {
+        "at": 1795654270366,
+        "chat": "120363411681667668@g.us",
+        "sender": "276995896258574@lid",
+        "action": "owner:command",
+        "command": "setprefix"
+      },
+      {
+        "at": 1795654279546,
+        "chat": "120363411681667668@g.us",
+        "sender": "276995896258574@lid",
+        "action": "ban",
+        "target": "160696755028127@lid",
+        "reason": ""
       }
     ],
     "prefixes": null
   },
   "stats": {
-    "commandsUsed": 995
+    "commandsUsed": 998
   }
 }
