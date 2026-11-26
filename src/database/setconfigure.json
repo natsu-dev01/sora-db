@@ -108,7 +108,7 @@
     "market": [],
     "jid": "120363405079498012@g.us",
     "createdAt": 1794949471686,
-    "updatedAt": 1795662938087,
+    "updatedAt": 1795665604896,
     "prefixes": [
       "❗"
     ],
@@ -116,7 +116,10 @@
       "tz": "America/Tegucigalpa",
       "open": "06:00",
       "close": "22:00",
-      "enabled": true
+      "enabled": true,
+      "lastApplied": {
+        "close": "2026-11-25"
+      }
     }
   },
   "120363409514027628@g.us": {
@@ -1121,7 +1124,7 @@
     "market": [],
     "jid": "120363411681667668@g.us",
     "createdAt": 1795653694051,
-    "updatedAt": 1795665407233,
+    "updatedAt": 1795665606141,
     "prefixes": [
       ".",
       "/",
@@ -1134,7 +1137,10 @@
       "tz": "America/Tegucigalpa",
       "open": "06:00",
       "close": "22:00",
-      "enabled": true
+      "enabled": true,
+      "lastApplied": {
+        "close": "2026-11-25"
+      }
     }
   }
 }
