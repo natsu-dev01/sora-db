@@ -3621,29 +3621,6 @@
     "rwPending": {},
     "moderationLog": [
       {
-        "at": 1795493379619,
-        "chat": "120363405079498012@g.us",
-        "sender": "217540747858162@lid",
-        "action": "owner:blocked",
-        "command": "bots",
-        "reason": "comando exclusivo del creador"
-      },
-      {
-        "at": 1795493857697,
-        "chat": "120363432310142560@g.us",
-        "sender": "276995896258574@lid",
-        "action": "subbot:command",
-        "command": "bots",
-        "sub": ""
-      },
-      {
-        "at": 1795493858891,
-        "chat": "120363432310142560@g.us",
-        "sender": "276995896258574@lid",
-        "action": "owner:command",
-        "command": "bots"
-      },
-      {
         "at": 1795496604471,
         "chat": "120363432310142560@g.us",
         "sender": "189954391023657@lid",
@@ -4345,6 +4322,27 @@
         "at": 1795650221640,
         "chat": "120363405079498012@g.us",
         "sender": "178310583701646@lid",
+        "action": "antilink:borrar",
+        "reason": "enlace no permitido"
+      },
+      {
+        "at": 1795651368130,
+        "chat": "120363405079498012@g.us",
+        "sender": "186458103148618@lid",
+        "action": "antilink:borrar",
+        "reason": "enlace no permitido"
+      },
+      {
+        "at": 1795651368503,
+        "chat": "120363405079498012@g.us",
+        "sender": "178310583701646@lid",
+        "action": "antilink:borrar",
+        "reason": "enlace no permitido"
+      },
+      {
+        "at": 1795651369311,
+        "chat": "120363405079498012@g.us",
+        "sender": "1602610008121@lid",
         "action": "antilink:borrar",
         "reason": "enlace no permitido"
       }
