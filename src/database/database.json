@@ -8560,6 +8560,52 @@
       "registered": false,
       "createdAt": 1795722100110,
       "updatedAt": 1795722100110
+    },
+    "138753934905438@lid": {
+      "jid": "138753934905438@lid",
+      "name": "Gabriel 🐒",
+      "coins": 0,
+      "bank": 0,
+      "xp": 0,
+      "level": 1,
+      "lastDaily": 0,
+      "dailyStreak": 0,
+      "bestStreak": 0,
+      "streakShields": 0,
+      "missions": null,
+      "lastChest": 0,
+      "lastInterest": 0,
+      "inventory": [],
+      "characters": [],
+      "stocks": {},
+      "farm": null,
+      "businesses": {},
+      "insuranceUntil": 0,
+      "lastTrivia": 0,
+      "lastMemoria": 0,
+      "lastBingo": 0,
+      "lastRusa": 0,
+      "lastAhorcado": 0,
+      "lastTres": 0,
+      "lastAdivina": 0,
+      "lastMayor": 0,
+      "lastMazmorra": 0,
+      "lastPenales": 0,
+      "lastTesoro": 0,
+      "birthday": "",
+      "pet": null,
+      "loanPrincipal": 0,
+      "loanDebt": 0,
+      "loanDue": 0,
+      "premium": false,
+      "premiumSince": 0,
+      "premiumUntil": 0,
+      "creditCard": false,
+      "creditLimit": 0,
+      "creditDebt": 0,
+      "registered": false,
+      "createdAt": 1795723180358,
+      "updatedAt": 1795723180358
     }
   },
   "settings": {
@@ -9278,6 +9324,6 @@
     "prefixes": null
   },
   "stats": {
-    "commandsUsed": 2090
+    "commandsUsed": 2091
   }
 }
