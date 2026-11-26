@@ -104,10 +104,9 @@
       "bestStreak": 2,
       "streakShields": 0,
       "missions": {
-        "date": "2026-11-24",
+        "date": "2026-11-26",
         "progress": {
-          "work": 2,
-          "pay": 1
+          "play": 1
         },
         "claimed": {}
       },
@@ -207,7 +206,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287928507,
-      "updatedAt": 1795496751553,
+      "updatedAt": 1795708358510,
       "lastWork": 1795496519496,
       "lastHunt": 1795496545160,
       "lastMine": 1795496548847,
@@ -8027,6 +8026,6 @@
     "prefixes": null
   },
   "stats": {
-    "commandsUsed": 1816
+    "commandsUsed": 1817
   }
 }
