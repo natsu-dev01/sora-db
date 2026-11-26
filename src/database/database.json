@@ -7588,20 +7588,6 @@
     "rwPending": {},
     "moderationLog": [
       {
-        "at": 1795631701911,
-        "chat": "120363405079498012@g.us",
-        "sender": "1602610008121@lid",
-        "action": "antilink:borrar",
-        "reason": "enlace no permitido"
-      },
-      {
-        "at": 1795631702399,
-        "chat": "120363405079498012@g.us",
-        "sender": "186458103148618@lid",
-        "action": "antilink:borrar",
-        "reason": "enlace no permitido"
-      },
-      {
         "at": 1795631710734,
         "chat": "120363405079498012@g.us",
         "sender": "186458103148618@lid",
@@ -8296,11 +8282,25 @@
         "sender": "237919881158851@lid",
         "action": "antiflood:delete",
         "reason": "flood"
+      },
+      {
+        "at": 1795711969913,
+        "chat": "120363405079498012@g.us",
+        "sender": "237919881158851@lid",
+        "action": "antiflood:delete",
+        "reason": "flood"
+      },
+      {
+        "at": 1795711970429,
+        "chat": "120363405079498012@g.us",
+        "sender": "237919881158851@lid",
+        "action": "antiflood:delete",
+        "reason": "flood"
       }
     ],
     "prefixes": null
   },
   "stats": {
-    "commandsUsed": 1864
+    "commandsUsed": 1865
   }
 }
