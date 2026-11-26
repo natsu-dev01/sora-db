@@ -7910,25 +7910,57 @@
       "registered": false,
       "createdAt": 1795714733181,
       "updatedAt": 1795714733181
+    },
+    "180960662409389@lid": {
+      "jid": "180960662409389@lid",
+      "name": "UwU",
+      "coins": 0,
+      "bank": 0,
+      "xp": 0,
+      "level": 1,
+      "lastDaily": 0,
+      "dailyStreak": 0,
+      "bestStreak": 0,
+      "streakShields": 0,
+      "missions": null,
+      "lastChest": 0,
+      "lastInterest": 0,
+      "inventory": [],
+      "characters": [],
+      "stocks": {},
+      "farm": null,
+      "businesses": {},
+      "insuranceUntil": 0,
+      "lastTrivia": 0,
+      "lastMemoria": 0,
+      "lastBingo": 0,
+      "lastRusa": 0,
+      "lastAhorcado": 0,
+      "lastTres": 0,
+      "lastAdivina": 0,
+      "lastMayor": 0,
+      "lastMazmorra": 0,
+      "lastPenales": 0,
+      "lastTesoro": 0,
+      "birthday": "",
+      "pet": null,
+      "loanPrincipal": 0,
+      "loanDebt": 0,
+      "loanDue": 0,
+      "premium": false,
+      "premiumSince": 0,
+      "premiumUntil": 0,
+      "creditCard": false,
+      "creditLimit": 0,
+      "creditDebt": 0,
+      "registered": false,
+      "createdAt": 1795715017368,
+      "updatedAt": 1795715017368
     }
   },
   "settings": {
     "rwPending": {},
     "moderationLog": [
-      {
-        "at": 1795631798413,
-        "chat": "120363405079498012@g.us",
-        "sender": "186458103148618@lid",
-        "action": "antilink:borrar",
-        "reason": "enlace no permitido"
-      },
-      {
-        "at": 1795631826240,
-        "chat": "120363405079498012@g.us",
-        "sender": "1602610008121@lid",
-        "action": "antilink:borrar",
-        "reason": "enlace no permitido"
-      },
       {
         "at": 1795631826929,
         "chat": "120363405079498012@g.us",
@@ -8625,11 +8657,25 @@
         "sender": "178310583701646@lid",
         "action": "antilink:borrar",
         "reason": "enlace no permitido"
+      },
+      {
+        "at": 1795714988171,
+        "chat": "120363405079498012@g.us",
+        "sender": "178310583701646@lid",
+        "action": "antilink:borrar",
+        "reason": "enlace no permitido"
+      },
+      {
+        "at": 1795714988648,
+        "chat": "120363405079498012@g.us",
+        "sender": "186458103148618@lid",
+        "action": "antilink:borrar",
+        "reason": "enlace no permitido"
       }
     ],
     "prefixes": null
   },
   "stats": {
-    "commandsUsed": 1921
+    "commandsUsed": 1922
   }
 }
