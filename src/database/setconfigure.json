@@ -1115,7 +1115,7 @@
     "market": [],
     "jid": "120363411681667668@g.us",
     "createdAt": 1795653694051,
-    "updatedAt": 1795658705063,
+    "updatedAt": 1795662844008,
     "prefixes": [
       ".",
       "/",
@@ -1123,6 +1123,12 @@
       "❗❤",
       "!",
       "#"
-    ]
+    ],
+    "hours": {
+      "tz": "America/Tegucigalpa",
+      "open": "06:00",
+      "close": "22:00",
+      "enabled": true
+    }
   }
 }
