@@ -108,10 +108,13 @@
     "market": [],
     "jid": "120363405079498012@g.us",
     "createdAt": 1794949471686,
-    "updatedAt": 1795633355583,
+    "updatedAt": 1795662927325,
     "prefixes": [
       "❗"
-    ]
+    ],
+    "hours": {
+      "tz": "America/Tegucigalpa"
+    }
   },
   "120363409514027628@g.us": {
     "warns": {},
