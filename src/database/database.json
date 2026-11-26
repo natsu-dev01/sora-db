@@ -106,7 +106,7 @@
       "missions": {
         "date": "2026-11-26",
         "progress": {
-          "play": 1
+          "play": 2
         },
         "claimed": {}
       },
@@ -206,7 +206,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287928507,
-      "updatedAt": 1795708358510,
+      "updatedAt": 1795734001628,
       "lastWork": 1795496519496,
       "lastHunt": 1795496545160,
       "lastMine": 1795496548847,
@@ -9975,6 +9975,6 @@
     "prefixes": null
   },
   "stats": {
-    "commandsUsed": 2277
+    "commandsUsed": 2279
   }
 }
