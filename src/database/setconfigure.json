@@ -1099,6 +1099,12 @@
         "reason": "",
         "by": "276995896258574@lid",
         "at": 1795654279546
+      },
+      {
+        "jid": "178310583701646@lid",
+        "reason": "",
+        "by": "276995896258574@lid",
+        "at": 1795714564850
       }
     ],
     "warnLimit": 3,
@@ -1124,7 +1130,7 @@
     "market": [],
     "jid": "120363411681667668@g.us",
     "createdAt": 1795653694051,
-    "updatedAt": 1795665606141,
+    "updatedAt": 1795714564850,
     "prefixes": [
       ".",
       "/",
@@ -1144,16 +1150,6 @@
     }
   },
   "208448386007049@lid": {
-    "jid": "208448386007049@lid",
-    "welcome": false,
-    "bye": false,
-    "antilink": false,
-    "antiCall": false,
-    "antiFlood": false,
-    "antiRaid": false,
-    "filterWordsEnabled": false,
-    "filterWords": [],
-    "muted": false,
     "warns": {},
     "bans": [],
     "warnLimit": 3,
@@ -1163,11 +1159,21 @@
     "byeMsg": "",
     "desc": "",
     "rules": "",
+    "welcome": false,
+    "bye": false,
+    "antilink": false,
+    "antiCall": false,
+    "antiFlood": false,
+    "antiRaid": false,
+    "filterWordsEnabled": false,
+    "filterWords": [],
+    "muted": false,
     "auction": null,
     "tournament": null,
     "giveaway": null,
     "prediction": null,
     "market": [],
+    "jid": "208448386007049@lid",
     "createdAt": 1795668168839,
     "updatedAt": 1795668168839
   }
