@@ -8566,35 +8566,6 @@
     "rwPending": {},
     "moderationLog": [
       {
-        "at": 1795654279546,
-        "chat": "120363411681667668@g.us",
-        "sender": "276995896258574@lid",
-        "action": "ban",
-        "target": "160696755028127@lid",
-        "reason": ""
-      },
-      {
-        "at": 1795654617437,
-        "chat": "120363405079498012@g.us",
-        "sender": "1602610008121@lid",
-        "action": "antilink:borrar",
-        "reason": "enlace no permitido"
-      },
-      {
-        "at": 1795654666623,
-        "chat": "120363405079498012@g.us",
-        "sender": "186458103148618@lid",
-        "action": "antilink:borrar",
-        "reason": "enlace no permitido"
-      },
-      {
-        "at": 1795654832490,
-        "chat": "120363405079498012@g.us",
-        "sender": "1602610008121@lid",
-        "action": "antilink:borrar",
-        "reason": "enlace no permitido"
-      },
-      {
         "at": 1795654888108,
         "chat": "120363405079498012@g.us",
         "sender": "186458103148618@lid",
@@ -9274,11 +9245,39 @@
         "sender": "160696755028127@lid",
         "action": "antilink:borrar",
         "reason": "enlace no permitido"
+      },
+      {
+        "at": 1795722695579,
+        "chat": "120363405079498012@g.us",
+        "sender": "16570688479314@lid",
+        "action": "antilink:borrar",
+        "reason": "enlace no permitido"
+      },
+      {
+        "at": 1795722696337,
+        "chat": "120363405079498012@g.us",
+        "sender": "186458103148618@lid",
+        "action": "antilink:borrar",
+        "reason": "enlace no permitido"
+      },
+      {
+        "at": 1795722697067,
+        "chat": "120363405079498012@g.us",
+        "sender": "178310583701646@lid",
+        "action": "antilink:borrar",
+        "reason": "enlace no permitido"
+      },
+      {
+        "at": 1795722697740,
+        "chat": "120363405079498012@g.us",
+        "sender": "23094794178708@lid",
+        "action": "antilink:borrar",
+        "reason": "enlace no permitido"
       }
     ],
     "prefixes": null
   },
   "stats": {
-    "commandsUsed": 2082
+    "commandsUsed": 2084
   }
 }
