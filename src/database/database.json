@@ -11540,18 +11540,57 @@
       "registered": false,
       "createdAt": 1795784166927,
       "updatedAt": 1795784166927
+    },
+    "261564213010497@lid": {
+      "jid": "261564213010497@lid",
+      "name": "Nixander",
+      "coins": 0,
+      "bank": 0,
+      "xp": 0,
+      "level": 1,
+      "lastDaily": 0,
+      "dailyStreak": 0,
+      "bestStreak": 0,
+      "streakShields": 0,
+      "missions": null,
+      "lastChest": 0,
+      "lastInterest": 0,
+      "inventory": [],
+      "characters": [],
+      "stocks": {},
+      "farm": null,
+      "businesses": {},
+      "insuranceUntil": 0,
+      "lastTrivia": 0,
+      "lastMemoria": 0,
+      "lastBingo": 0,
+      "lastRusa": 0,
+      "lastAhorcado": 0,
+      "lastTres": 0,
+      "lastAdivina": 0,
+      "lastMayor": 0,
+      "lastMazmorra": 0,
+      "lastPenales": 0,
+      "lastTesoro": 0,
+      "birthday": "",
+      "pet": null,
+      "loanPrincipal": 0,
+      "loanDebt": 0,
+      "loanDue": 0,
+      "premium": false,
+      "premiumSince": 0,
+      "premiumUntil": 0,
+      "creditCard": false,
+      "creditLimit": 0,
+      "creditDebt": 0,
+      "registered": false,
+      "createdAt": 1795784853434,
+      "updatedAt": 1795784853435
     }
   },
   "settings": {
     "rwPending": {},
     "moderationLog": [
-      {
-        "at": 1795714906668,
-        "chat": "120363405079498012@g.us",
-        "sender": "186458103148618@lid",
-        "action": "antilink:borrar",
-        "reason": "enlace no permitido"
-      },
       {
         "at": 1795714907198,
         "chat": "120363405079498012@g.us",
@@ -12260,11 +12299,18 @@
         "sender": "50092874719421@lid",
         "action": "antilink:borrar",
         "reason": "enlace no permitido"
+      },
+      {
+        "at": 1795784835612,
+        "chat": "120363405079498012@g.us",
+        "sender": "50092874719421@lid",
+        "action": "antilink:borrar",
+        "reason": "enlace no permitido"
       }
     ],
     "prefixes": null
   },
   "stats": {
-    "commandsUsed": 2708
+    "commandsUsed": 2712
   }
 }
