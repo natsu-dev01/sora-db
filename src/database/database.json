@@ -11402,18 +11402,57 @@
       "registered": false,
       "createdAt": 1795783638394,
       "updatedAt": 1795783638394
+    },
+    "223609301799011@lid": {
+      "jid": "223609301799011@lid",
+      "name": "𝖎𝖑𝖆𝖓🕸️",
+      "coins": 0,
+      "bank": 0,
+      "xp": 0,
+      "level": 1,
+      "lastDaily": 0,
+      "dailyStreak": 0,
+      "bestStreak": 0,
+      "streakShields": 0,
+      "missions": null,
+      "lastChest": 0,
+      "lastInterest": 0,
+      "inventory": [],
+      "characters": [],
+      "stocks": {},
+      "farm": null,
+      "businesses": {},
+      "insuranceUntil": 0,
+      "lastTrivia": 0,
+      "lastMemoria": 0,
+      "lastBingo": 0,
+      "lastRusa": 0,
+      "lastAhorcado": 0,
+      "lastTres": 0,
+      "lastAdivina": 0,
+      "lastMayor": 0,
+      "lastMazmorra": 0,
+      "lastPenales": 0,
+      "lastTesoro": 0,
+      "birthday": "",
+      "pet": null,
+      "loanPrincipal": 0,
+      "loanDebt": 0,
+      "loanDue": 0,
+      "premium": false,
+      "premiumSince": 0,
+      "premiumUntil": 0,
+      "creditCard": false,
+      "creditLimit": 0,
+      "creditDebt": 0,
+      "registered": false,
+      "createdAt": 1795783773069,
+      "updatedAt": 1795783773070
     }
   },
   "settings": {
     "rwPending": {},
     "moderationLog": [
-      {
-        "at": 1795711836862,
-        "chat": "120363405079498012@g.us",
-        "sender": "237919881158851@lid",
-        "action": "antiflood:delete",
-        "reason": "flood"
-      },
       {
         "at": 1795711969913,
         "chat": "120363405079498012@g.us",
@@ -12122,11 +12161,18 @@
         "sender": "276995896258574@lid",
         "action": "owner:command",
         "command": "bots"
+      },
+      {
+        "at": 1795783772961,
+        "chat": "120363405079498012@g.us",
+        "sender": "50092874719421@lid",
+        "action": "antilink:borrar",
+        "reason": "enlace no permitido"
       }
     ],
     "prefixes": null
   },
   "stats": {
-    "commandsUsed": 2692
+    "commandsUsed": 2694
   }
 }
