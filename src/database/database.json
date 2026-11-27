@@ -10676,6 +10676,72 @@
       "registered": false,
       "createdAt": 1795746979480,
       "updatedAt": 1795746979480
+    },
+    "57845391352008@lid": {
+      "jid": "57845391352008@lid",
+      "name": "Aldo",
+      "coins": 203,
+      "bank": 0,
+      "xp": 10,
+      "level": 1,
+      "lastDaily": 0,
+      "dailyStreak": 0,
+      "bestStreak": 0,
+      "streakShields": 0,
+      "missions": null,
+      "lastChest": 0,
+      "lastInterest": 0,
+      "inventory": [],
+      "characters": [
+        {
+          "id": "1795747147185-82048",
+          "name": "Kanon",
+          "category": "Anime",
+          "rarity": "Común",
+          "value": 100,
+          "imageUrl": "https://nekos.best/api/v2/waifu/e30c7b08-b4fd-48ae-a82e-e0074eeb036b.png",
+          "claimedAt": 1795747159415
+        },
+        {
+          "id": "1795747176763-72978",
+          "name": "Riko",
+          "category": "Anime",
+          "rarity": "Común",
+          "value": 100,
+          "imageUrl": "https://nekos.best/api/v2/waifu/e346060e-eab7-46a8-972e-f312b9bd3a01.png",
+          "claimedAt": 1795747203072
+        }
+      ],
+      "stocks": {},
+      "farm": null,
+      "businesses": {},
+      "insuranceUntil": 0,
+      "lastTrivia": 0,
+      "lastMemoria": 0,
+      "lastBingo": 0,
+      "lastRusa": 0,
+      "lastAhorcado": 0,
+      "lastTres": 0,
+      "lastAdivina": 0,
+      "lastMayor": 0,
+      "lastMazmorra": 0,
+      "lastPenales": 0,
+      "lastTesoro": 0,
+      "birthday": "",
+      "pet": null,
+      "loanPrincipal": 0,
+      "loanDebt": 0,
+      "loanDue": 0,
+      "premium": false,
+      "premiumSince": 0,
+      "premiumUntil": 0,
+      "creditCard": false,
+      "creditLimit": 0,
+      "creditDebt": 0,
+      "registered": false,
+      "createdAt": 1795747147184,
+      "updatedAt": 1795747203072,
+      "lastWork": 1795747183299
     }
   },
   "settings": {
@@ -11401,6 +11467,6 @@
     "prefixes": null
   },
   "stats": {
-    "commandsUsed": 2486
+    "commandsUsed": 2494
   }
 }
