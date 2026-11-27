@@ -3,9 +3,9 @@
     "276995896258574@lid": {
       "jid": "276995896258574@lid",
       "name": "Manuel VG",
-      "coins": 1000000343,
+      "coins": 1000000455,
       "bank": 2000075844,
-      "xp": 104,
+      "xp": 141,
       "level": 2,
       "lastDaily": 0,
       "dailyStreak": 0,
@@ -14,7 +14,7 @@
       "missions": {
         "date": "2026-11-27",
         "progress": {
-          "work": 1
+          "work": 2
         },
         "claimed": {}
       },
@@ -96,9 +96,10 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287891296,
-      "updatedAt": 1795818474148,
-      "lastWork": 1795772010153,
-      "lastFish": 1795495994682
+      "updatedAt": 1795818503992,
+      "lastWork": 1795818503219,
+      "lastFish": 1795495994682,
+      "lastMine": 1795818499375
     },
     "217540747858162@lid": {
       "jid": "217540747858162@lid",
@@ -17266,6 +17267,6 @@
     ]
   },
   "stats": {
-    "commandsUsed": 3511
+    "commandsUsed": 3513
   }
 }
