@@ -9483,7 +9483,7 @@
     },
     "147640171929702@lid": {
       "jid": "147640171929702@lid",
-      "name": "",
+      "name": "Ever Jerez",
       "coins": 0,
       "bank": 0,
       "xp": 0,
@@ -9525,7 +9525,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795742736554,
-      "updatedAt": 1795742736554
+      "updatedAt": 1795744162765
     },
     "22364616183963@lid": {
       "jid": "22364616183963@lid",
@@ -10757,6 +10757,6 @@
     "prefixes": null
   },
   "stats": {
-    "commandsUsed": 2362
+    "commandsUsed": 2363
   }
 }
