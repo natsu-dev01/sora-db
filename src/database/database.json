@@ -96,7 +96,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287891296,
-      "updatedAt": 1795772045767,
+      "updatedAt": 1795783633044,
       "lastWork": 1795772010153,
       "lastFish": 1795495994682
     },
@@ -11356,26 +11356,57 @@
       "registered": false,
       "createdAt": 1795783546769,
       "updatedAt": 1795783546769
+    },
+    "254571402244342@lid": {
+      "jid": "254571402244342@lid",
+      "name": "seba ramoss",
+      "coins": 0,
+      "bank": 0,
+      "xp": 0,
+      "level": 1,
+      "lastDaily": 0,
+      "dailyStreak": 0,
+      "bestStreak": 0,
+      "streakShields": 0,
+      "missions": null,
+      "lastChest": 0,
+      "lastInterest": 0,
+      "inventory": [],
+      "characters": [],
+      "stocks": {},
+      "farm": null,
+      "businesses": {},
+      "insuranceUntil": 0,
+      "lastTrivia": 0,
+      "lastMemoria": 0,
+      "lastBingo": 0,
+      "lastRusa": 0,
+      "lastAhorcado": 0,
+      "lastTres": 0,
+      "lastAdivina": 0,
+      "lastMayor": 0,
+      "lastMazmorra": 0,
+      "lastPenales": 0,
+      "lastTesoro": 0,
+      "birthday": "",
+      "pet": null,
+      "loanPrincipal": 0,
+      "loanDebt": 0,
+      "loanDue": 0,
+      "premium": false,
+      "premiumSince": 0,
+      "premiumUntil": 0,
+      "creditCard": false,
+      "creditLimit": 0,
+      "creditDebt": 0,
+      "registered": false,
+      "createdAt": 1795783638394,
+      "updatedAt": 1795783638394
     }
   },
   "settings": {
     "rwPending": {},
     "moderationLog": [
-      {
-        "at": 1795711532895,
-        "chat": "120363411681667668@g.us",
-        "sender": "178310583701646@lid",
-        "action": "owner:blocked",
-        "command": "jadibot",
-        "reason": "comando exclusivo del creador"
-      },
-      {
-        "at": 1795711836261,
-        "chat": "120363405079498012@g.us",
-        "sender": "237919881158851@lid",
-        "action": "antiflood:delete",
-        "reason": "flood"
-      },
       {
         "at": 1795711836862,
         "chat": "120363405079498012@g.us",
@@ -12076,11 +12107,26 @@
         "action": "owner:blocked",
         "command": "bots",
         "reason": "comando exclusivo del creador"
+      },
+      {
+        "at": 1795783633045,
+        "chat": "120363432310142560@g.us",
+        "sender": "276995896258574@lid",
+        "action": "subbot:command",
+        "command": "bots",
+        "sub": ""
+      },
+      {
+        "at": 1795783634902,
+        "chat": "120363432310142560@g.us",
+        "sender": "276995896258574@lid",
+        "action": "owner:command",
+        "command": "bots"
       }
     ],
     "prefixes": null
   },
   "stats": {
-    "commandsUsed": 2686
+    "commandsUsed": 2690
   }
 }
