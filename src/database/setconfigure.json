@@ -1140,6 +1140,7 @@
     "bye": false,
     "antilink": true,
     "antiCall": true,
+    "antiCallSet": false,
     "antiFlood": true,
     "antiRaid": false,
     "filterWordsEnabled": false,
