@@ -3,7 +3,7 @@
     "276995896258574@lid": {
       "jid": "276995896258574@lid",
       "name": "Manuel VG",
-      "coins": 1000000288,
+      "coins": 1000000343,
       "bank": 2000075844,
       "xp": 104,
       "level": 2,
@@ -57,6 +57,15 @@
           "value": 100,
           "imageUrl": "https://nekos.best/api/v2/waifu/e346060e-eab7-46a8-972e-f312b9bd3a01.png",
           "claimedAt": 1795647187400
+        },
+        {
+          "id": "1795772017637-18798",
+          "name": "Kaori",
+          "category": "Manga",
+          "rarity": "Raro",
+          "value": 220,
+          "imageUrl": "https://nekos.best/api/v2/waifu/f5fb4c34-1bc1-4c79-b3c2-8cc985895b40.png",
+          "claimedAt": 1795772045767
         }
       ],
       "stocks": {},
@@ -87,7 +96,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287891296,
-      "updatedAt": 1795772010886,
+      "updatedAt": 1795772045767,
       "lastWork": 1795772010153,
       "lastFish": 1795495994682
     },
@@ -11258,19 +11267,7 @@
     }
   },
   "settings": {
-    "rwPending": {
-      "120363432310142560@g.us": {
-        "id": "1795772017637-18798",
-        "name": "Kaori",
-        "category": "Manga",
-        "rarity": "Raro",
-        "rarityEmoji": "💙",
-        "value": 220,
-        "imageUrl": "https://nekos.best/api/v2/waifu/f5fb4c34-1bc1-4c79-b3c2-8cc985895b40.png",
-        "claimedBy": null,
-        "expiresAt": 1795772619290
-      }
-    },
+    "rwPending": {},
     "moderationLog": [
       {
         "at": 1795668786497,
@@ -11992,6 +11989,6 @@
     "prefixes": null
   },
   "stats": {
-    "commandsUsed": 2658
+    "commandsUsed": 2659
   }
 }
