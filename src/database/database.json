@@ -96,7 +96,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287891296,
-      "updatedAt": 1795796616956,
+      "updatedAt": 1795796783099,
       "lastWork": 1795772010153,
       "lastFish": 1795495994682
     },
@@ -3211,15 +3211,15 @@
       "loanPrincipal": 0,
       "loanDebt": 0,
       "loanDue": 0,
-      "premium": false,
-      "premiumSince": 0,
-      "premiumUntil": 0,
+      "premium": true,
+      "premiumSince": 1795796783101,
+      "premiumUntil": 1798388783101,
       "creditCard": false,
       "creditLimit": 0,
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795643199526,
-      "updatedAt": 1795643199527
+      "updatedAt": 1795796783102
     },
     "212554240508021@lid": {
       "jid": "212554240508021@lid",
@@ -12874,18 +12874,57 @@
       "registered": false,
       "createdAt": 1795796564756,
       "updatedAt": 1795796564756
+    },
+    "223506490982552@s.whatsapp.net": {
+      "jid": "223506490982552@s.whatsapp.net",
+      "name": "",
+      "coins": 0,
+      "bank": 0,
+      "xp": 0,
+      "level": 1,
+      "lastDaily": 0,
+      "dailyStreak": 0,
+      "bestStreak": 0,
+      "streakShields": 0,
+      "missions": null,
+      "lastChest": 0,
+      "lastInterest": 0,
+      "inventory": [],
+      "characters": [],
+      "stocks": {},
+      "farm": null,
+      "businesses": {},
+      "insuranceUntil": 0,
+      "lastTrivia": 0,
+      "lastMemoria": 0,
+      "lastBingo": 0,
+      "lastRusa": 0,
+      "lastAhorcado": 0,
+      "lastTres": 0,
+      "lastAdivina": 0,
+      "lastMayor": 0,
+      "lastMazmorra": 0,
+      "lastPenales": 0,
+      "lastTesoro": 0,
+      "birthday": "",
+      "pet": null,
+      "loanPrincipal": 0,
+      "loanDebt": 0,
+      "loanDue": 0,
+      "premium": true,
+      "premiumSince": 1795796783101,
+      "premiumUntil": 1798388783101,
+      "creditCard": false,
+      "creditLimit": 0,
+      "creditDebt": 0,
+      "registered": false,
+      "createdAt": 1795796783102,
+      "updatedAt": 1795796783103
     }
   },
   "settings": {
     "rwPending": {},
     "moderationLog": [
-      {
-        "at": 1795715269868,
-        "chat": "120363405079498012@g.us",
-        "sender": "186458103148618@lid",
-        "action": "antilink:borrar",
-        "reason": "enlace no permitido"
-      },
       {
         "at": 1795715270383,
         "chat": "120363405079498012@g.us",
@@ -13595,11 +13634,18 @@
         "action": "premium:blocked",
         "command": "menuvip",
         "reason": "comando exclusivo para usuarios VIP"
+      },
+      {
+        "at": 1795796783479,
+        "chat": "120363432310142560@g.us",
+        "sender": "276995896258574@lid",
+        "action": "owner:command",
+        "command": "setpremium"
       }
     ],
     "prefixes": null
   },
   "stats": {
-    "commandsUsed": 2934
+    "commandsUsed": 2935
   }
 }
