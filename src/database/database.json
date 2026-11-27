@@ -11258,7 +11258,19 @@
     }
   },
   "settings": {
-    "rwPending": {},
+    "rwPending": {
+      "120363432310142560@g.us": {
+        "id": "1795772017637-18798",
+        "name": "Kaori",
+        "category": "Manga",
+        "rarity": "Raro",
+        "rarityEmoji": "💙",
+        "value": 220,
+        "imageUrl": "https://nekos.best/api/v2/waifu/f5fb4c34-1bc1-4c79-b3c2-8cc985895b40.png",
+        "claimedBy": null,
+        "expiresAt": 1795772619290
+      }
+    },
     "moderationLog": [
       {
         "at": 1795668786497,
@@ -11980,6 +11992,6 @@
     "prefixes": null
   },
   "stats": {
-    "commandsUsed": 2657
+    "commandsUsed": 2658
   }
 }
