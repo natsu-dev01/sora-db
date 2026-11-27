@@ -10740,9 +10740,9 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795747147184,
-      "updatedAt": 1795747216830,
+      "updatedAt": 1795761454157,
       "lastWork": 1795747183299,
-      "lastRob": 1795747216829
+      "lastRob": 1795761454157
     },
     "25276721410162@lid": {
       "jid": "25276721410162@lid",
@@ -11981,6 +11981,6 @@
     "prefixes": null
   },
   "stats": {
-    "commandsUsed": 2654
+    "commandsUsed": 2655
   }
 }
