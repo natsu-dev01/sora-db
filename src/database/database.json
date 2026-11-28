@@ -20172,7 +20172,13 @@
       "dailyStreak": 0,
       "bestStreak": 0,
       "streakShields": 0,
-      "missions": null,
+      "missions": {
+        "date": "2026-11-28",
+        "progress": {
+          "play": 2
+        },
+        "claimed": {}
+      },
       "lastChest": 0,
       "lastInterest": 0,
       "inventory": [],
@@ -20205,7 +20211,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795893165703,
-      "updatedAt": 1795893165703
+      "updatedAt": 1795894291376
     },
     "120869741445329@lid": {
       "jid": "120869741445329@lid",
@@ -20252,25 +20258,57 @@
       "registered": false,
       "createdAt": 1795894203492,
       "updatedAt": 1795894203492
+    },
+    "45587521122367@lid": {
+      "jid": "45587521122367@lid",
+      "name": "ㅤ愛🃏五条 悟🐼 ꙰ ᭄✿",
+      "coins": 0,
+      "bank": 0,
+      "xp": 0,
+      "level": 1,
+      "lastDaily": 0,
+      "dailyStreak": 0,
+      "bestStreak": 0,
+      "streakShields": 0,
+      "missions": null,
+      "lastChest": 0,
+      "lastInterest": 0,
+      "inventory": [],
+      "characters": [],
+      "stocks": {},
+      "farm": null,
+      "businesses": {},
+      "insuranceUntil": 0,
+      "lastTrivia": 0,
+      "lastMemoria": 0,
+      "lastBingo": 0,
+      "lastRusa": 0,
+      "lastAhorcado": 0,
+      "lastTres": 0,
+      "lastAdivina": 0,
+      "lastMayor": 0,
+      "lastMazmorra": 0,
+      "lastPenales": 0,
+      "lastTesoro": 0,
+      "birthday": "",
+      "pet": null,
+      "loanPrincipal": 0,
+      "loanDebt": 0,
+      "loanDue": 0,
+      "premium": false,
+      "premiumSince": 0,
+      "premiumUntil": 0,
+      "creditCard": false,
+      "creditLimit": 0,
+      "creditDebt": 0,
+      "registered": false,
+      "createdAt": 1795894302664,
+      "updatedAt": 1795894302665
     }
   },
   "settings": {
     "rwPending": {},
     "moderationLog": [
-      {
-        "at": 1795730804210,
-        "chat": "120363432630962639@g.us",
-        "sender": "223506490982552@lid",
-        "action": "kick",
-        "target": "119374740508769@lid"
-      },
-      {
-        "at": 1795731005028,
-        "chat": "120363432630962639@g.us",
-        "sender": "223506490982552@lid",
-        "action": "kick",
-        "target": "236867479986383@lid"
-      },
       {
         "at": 1795731032613,
         "chat": "120363432630962639@g.us",
@@ -20978,6 +21016,20 @@
         "sender": "50092874719421@lid",
         "action": "antilink:borrar",
         "reason": "enlace no permitido"
+      },
+      {
+        "at": 1795894271137,
+        "chat": "120363411681667668@g.us",
+        "sender": "50092874719421@lid",
+        "action": "antilink:borrar",
+        "reason": "enlace no permitido"
+      },
+      {
+        "at": 1795894305072,
+        "chat": "120363405079498012@g.us",
+        "sender": "50092874719421@lid",
+        "action": "antilink:borrar",
+        "reason": "enlace no permitido"
       }
     ],
     "prefixes": null,
@@ -21016,6 +21068,6 @@
     "maintenance": false
   },
   "stats": {
-    "commandsUsed": 4654
+    "commandsUsed": 4658
   }
 }
