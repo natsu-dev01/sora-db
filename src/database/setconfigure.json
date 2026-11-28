@@ -66,6 +66,12 @@
         "reason": "",
         "by": "276995896258574@lid",
         "at": 1795791556398
+      },
+      {
+        "jid": "5382231576767@lid",
+        "reason": "",
+        "by": "276995896258574@lid",
+        "at": 1795899045975
       }
     ],
     "warnLimit": 5,
@@ -80,6 +86,7 @@
     "antilink": true,
     "antiCall": true,
     "antiCallSet": false,
+    "deleteGroupStatus": true,
     "antiFlood": false,
     "antiRaid": false,
     "filterWordsEnabled": false,
@@ -92,8 +99,7 @@
     "market": [],
     "jid": "120363432310142560@g.us",
     "createdAt": 1794832157566,
-    "updatedAt": 1795878804839,
-    "deleteGroupStatus": true
+    "updatedAt": 1795899045975
   },
   "120363405079498012@g.us": {
     "warns": {},
@@ -117,6 +123,7 @@
     "antilink": true,
     "antiCall": true,
     "antiCallSet": false,
+    "deleteGroupStatus": false,
     "antiFlood": true,
     "antiRaid": false,
     "filterWordsEnabled": false,
@@ -174,6 +181,7 @@
     "antilink": false,
     "antiCall": false,
     "antiCallSet": false,
+    "deleteGroupStatus": false,
     "antiFlood": false,
     "antiRaid": false,
     "filterWordsEnabled": false,
@@ -1105,6 +1113,7 @@
     "antilink": false,
     "antiCall": false,
     "antiCallSet": false,
+    "deleteGroupStatus": false,
     "antiFlood": false,
     "antiRaid": false,
     "filterWordsEnabled": false,
@@ -1147,6 +1156,7 @@
     "antilink": true,
     "antiCall": true,
     "antiCallSet": false,
+    "deleteGroupStatus": false,
     "antiFlood": true,
     "antiRaid": false,
     "filterWordsEnabled": false,
@@ -1251,6 +1261,7 @@
     "antilink": false,
     "antiCall": false,
     "antiCallSet": false,
+    "deleteGroupStatus": false,
     "antiFlood": false,
     "antiRaid": false,
     "filterWordsEnabled": false,
