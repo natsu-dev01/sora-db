@@ -12236,9 +12236,9 @@
     "121947207802958@lid": {
       "jid": "121947207802958@lid",
       "name": "𝐀𝐧𝐝𝐲",
-      "coins": 0,
+      "coins": 57,
       "bank": 0,
-      "xp": 0,
+      "xp": 23,
       "level": 1,
       "lastDaily": 0,
       "dailyStreak": 0,
@@ -12277,7 +12277,8 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795789220291,
-      "updatedAt": 1795789220292
+      "updatedAt": 1795879853786,
+      "lastWork": 1795879853786
     },
     "157123124138060@lid": {
       "jid": "157123124138060@lid",
@@ -18909,6 +18910,53 @@
       "registered": false,
       "createdAt": 1795879141586,
       "updatedAt": 1795879141586
+    },
+    "148172798205975@lid": {
+      "jid": "148172798205975@lid",
+      "name": "...",
+      "coins": 174,
+      "bank": 0,
+      "xp": 18,
+      "level": 1,
+      "lastDaily": 0,
+      "dailyStreak": 0,
+      "bestStreak": 0,
+      "streakShields": 0,
+      "missions": null,
+      "lastChest": 0,
+      "lastInterest": 0,
+      "inventory": [],
+      "characters": [],
+      "stocks": {},
+      "farm": null,
+      "businesses": {},
+      "insuranceUntil": 0,
+      "lastTrivia": 0,
+      "lastMemoria": 0,
+      "lastBingo": 0,
+      "lastRusa": 0,
+      "lastAhorcado": 0,
+      "lastTres": 0,
+      "lastAdivina": 0,
+      "lastMayor": 0,
+      "lastMazmorra": 0,
+      "lastPenales": 0,
+      "lastTesoro": 0,
+      "birthday": "",
+      "pet": null,
+      "loanPrincipal": 0,
+      "loanDebt": 0,
+      "loanDue": 0,
+      "premium": false,
+      "premiumSince": 0,
+      "premiumUntil": 0,
+      "creditCard": false,
+      "creditLimit": 0,
+      "creditDebt": 0,
+      "registered": false,
+      "createdAt": 1795879844624,
+      "updatedAt": 1795879844625,
+      "lastWork": 1795879844624
     }
   },
   "settings": {
@@ -19673,6 +19721,6 @@
     "maintenance": false
   },
   "stats": {
-    "commandsUsed": 4282
+    "commandsUsed": 4286
   }
 }
