@@ -12,9 +12,9 @@
       "bestStreak": 0,
       "streakShields": 0,
       "missions": {
-        "date": "2026-11-27",
+        "date": "2026-11-28",
         "progress": {
-          "work": 2
+          "play": 1
         },
         "claimed": {}
       },
@@ -96,7 +96,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287891296,
-      "updatedAt": 1795890712183,
+      "updatedAt": 1795890721887,
       "lastWork": 1795818503219,
       "lastFish": 1795495994682,
       "lastMine": 1795818499375,
