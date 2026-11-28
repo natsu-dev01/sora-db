@@ -20037,7 +20037,7 @@
       "missions": {
         "date": "2026-11-28",
         "progress": {
-          "play": 1
+          "play": 2
         },
         "claimed": {}
       },
@@ -20073,7 +20073,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795892457053,
-      "updatedAt": 1795895048797
+      "updatedAt": 1795895143326
     },
     "178044228649166@lid": {
       "jid": "178044228649166@lid",
@@ -20367,13 +20367,6 @@
   "settings": {
     "rwPending": {},
     "moderationLog": [
-      {
-        "at": 1795731780076,
-        "chat": "120363432630962639@g.us",
-        "sender": "168852814078049@lid",
-        "action": "kick",
-        "target": "55327802261670@lid"
-      },
       {
         "at": 1795731818239,
         "chat": "120363432630962639@g.us",
@@ -21088,6 +21081,13 @@
         "sender": "50092874719421@lid",
         "action": "antilink:borrar",
         "reason": "enlace no permitido"
+      },
+      {
+        "at": 1795895135219,
+        "chat": "120363411681667668@g.us",
+        "sender": "50092874719421@lid",
+        "action": "antilink:borrar",
+        "reason": "enlace no permitido"
       }
     ],
     "prefixes": null,
@@ -21126,6 +21126,6 @@
     "maintenance": false
   },
   "stats": {
-    "commandsUsed": 4692
+    "commandsUsed": 4694
   }
 }
