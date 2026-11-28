@@ -16707,7 +16707,7 @@
       "bestStreak": 0,
       "streakShields": 0,
       "missions": {
-        "date": "2026-11-27",
+        "date": "2026-11-28",
         "progress": {
           "pay": 1
         },
@@ -16745,7 +16745,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795822523702,
-      "updatedAt": 1795841833633
+      "updatedAt": 1795842048611
     },
     "148395482169586@lid": {
       "jid": "148395482169586@lid",
@@ -18178,13 +18178,6 @@
     "rwPending": {},
     "moderationLog": [
       {
-        "at": 1795716731862,
-        "chat": "120363405079498012@g.us",
-        "sender": "91900237369550@lid",
-        "action": "antiflood:delete",
-        "reason": "flood"
-      },
-      {
         "at": 1795716733173,
         "chat": "120363405079498012@g.us",
         "sender": "91900237369550@lid",
@@ -18895,6 +18888,14 @@
         "action": "owner:blocked",
         "command": "reiniciar",
         "reason": "comando exclusivo del creador"
+      },
+      {
+        "at": 1795842053236,
+        "chat": "120363432630962639@g.us",
+        "sender": "26114139369645@lid",
+        "action": "owner:blocked",
+        "command": "jadibot",
+        "reason": "comando exclusivo del creador"
       }
     ],
     "prefixes": null,
@@ -18933,6 +18934,6 @@
     "maintenance": false
   },
   "stats": {
-    "commandsUsed": 4129
+    "commandsUsed": 4133
   }
 }
