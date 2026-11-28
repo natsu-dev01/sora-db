@@ -20211,7 +20211,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795893165703,
-      "updatedAt": 1795894390119
+      "updatedAt": 1795894758869
     },
     "120869741445329@lid": {
       "jid": "120869741445329@lid",
@@ -20273,7 +20273,7 @@
       "missions": {
         "date": "2026-11-28",
         "progress": {
-          "play": 1
+          "play": 2
         },
         "claimed": {}
       },
@@ -20309,7 +20309,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795894302664,
-      "updatedAt": 1795894330267
+      "updatedAt": 1795894782148
     },
     "129721484488956@lid": {
       "jid": "129721484488956@lid",
@@ -20361,13 +20361,6 @@
   "settings": {
     "rwPending": {},
     "moderationLog": [
-      {
-        "at": 1795731531239,
-        "chat": "120363432630962639@g.us",
-        "sender": "119374740508769@lid",
-        "action": "kick",
-        "target": "168852814078049@lid"
-      },
       {
         "at": 1795731549602,
         "chat": "120363432630962639@g.us",
@@ -21082,6 +21075,13 @@
         "sender": "50092874719421@lid",
         "action": "antilink:borrar",
         "reason": "enlace no permitido"
+      },
+      {
+        "at": 1795894758486,
+        "chat": "120363405079498012@g.us",
+        "sender": "50092874719421@lid",
+        "action": "antilink:borrar",
+        "reason": "enlace no permitido"
       }
     ],
     "prefixes": null,
@@ -21120,6 +21120,6 @@
     "maintenance": false
   },
   "stats": {
-    "commandsUsed": 4673
+    "commandsUsed": 4676
   }
 }
