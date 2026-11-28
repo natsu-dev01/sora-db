@@ -17804,13 +17804,6 @@
     "rwPending": {},
     "moderationLog": [
       {
-        "at": 1795716012739,
-        "chat": "120363405079498012@g.us",
-        "sender": "23094794178708@lid",
-        "action": "antilink:borrar",
-        "reason": "enlace no permitido"
-      },
-      {
         "at": 1795716401378,
         "chat": "120363405079498012@g.us",
         "sender": "160696755028127@lid",
@@ -18520,6 +18513,13 @@
         "sender": "276995896258574@lid",
         "action": "owner:command",
         "command": "vercodigo"
+      },
+      {
+        "at": 1795829452587,
+        "chat": "120363411681667668@g.us",
+        "sender": "50092874719421@lid",
+        "action": "antilink:borrar",
+        "reason": "enlace no permitido"
       }
     ],
     "prefixes": null,
@@ -18558,6 +18558,6 @@
     "maintenance": false
   },
   "stats": {
-    "commandsUsed": 4020
+    "commandsUsed": 4021
   }
 }
