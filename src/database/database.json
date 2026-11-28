@@ -20079,7 +20079,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795892457053,
-      "updatedAt": 1795896052897
+      "updatedAt": 1795896609168
     },
     "178044228649166@lid": {
       "jid": "178044228649166@lid",
@@ -20466,19 +20466,109 @@
       "registered": false,
       "createdAt": 1795895906314,
       "updatedAt": 1795896416433
+    },
+    "3067344900154@lid": {
+      "jid": "3067344900154@lid",
+      "name": "cristhian",
+      "coins": 0,
+      "bank": 0,
+      "xp": 0,
+      "level": 1,
+      "lastDaily": 0,
+      "dailyStreak": 0,
+      "bestStreak": 0,
+      "streakShields": 0,
+      "missions": {
+        "date": "2026-11-28",
+        "progress": {
+          "play": 1
+        },
+        "claimed": {}
+      },
+      "lastChest": 0,
+      "lastInterest": 0,
+      "inventory": [],
+      "characters": [],
+      "stocks": {},
+      "farm": null,
+      "businesses": {},
+      "insuranceUntil": 0,
+      "lastTrivia": 0,
+      "lastMemoria": 0,
+      "lastBingo": 0,
+      "lastRusa": 0,
+      "lastAhorcado": 0,
+      "lastTres": 0,
+      "lastAdivina": 0,
+      "lastMayor": 0,
+      "lastMazmorra": 0,
+      "lastPenales": 0,
+      "lastTesoro": 0,
+      "birthday": "",
+      "pet": null,
+      "loanPrincipal": 0,
+      "loanDebt": 0,
+      "loanDue": 0,
+      "premium": false,
+      "premiumSince": 0,
+      "premiumUntil": 0,
+      "creditCard": false,
+      "creditLimit": 0,
+      "creditDebt": 0,
+      "registered": false,
+      "createdAt": 1795896596567,
+      "updatedAt": 1795896628947
+    },
+    "86466449432829@lid": {
+      "jid": "86466449432829@lid",
+      "name": "Thiago.",
+      "coins": 0,
+      "bank": 0,
+      "xp": 0,
+      "level": 1,
+      "lastDaily": 0,
+      "dailyStreak": 0,
+      "bestStreak": 0,
+      "streakShields": 0,
+      "missions": null,
+      "lastChest": 0,
+      "lastInterest": 0,
+      "inventory": [],
+      "characters": [],
+      "stocks": {},
+      "farm": null,
+      "businesses": {},
+      "insuranceUntil": 0,
+      "lastTrivia": 0,
+      "lastMemoria": 0,
+      "lastBingo": 0,
+      "lastRusa": 0,
+      "lastAhorcado": 0,
+      "lastTres": 0,
+      "lastAdivina": 0,
+      "lastMayor": 0,
+      "lastMazmorra": 0,
+      "lastPenales": 0,
+      "lastTesoro": 0,
+      "birthday": "",
+      "pet": null,
+      "loanPrincipal": 0,
+      "loanDebt": 0,
+      "loanDue": 0,
+      "premium": false,
+      "premiumSince": 0,
+      "premiumUntil": 0,
+      "creditCard": false,
+      "creditLimit": 0,
+      "creditDebt": 0,
+      "registered": false,
+      "createdAt": 1795896624778,
+      "updatedAt": 1795896624778
     }
   },
   "settings": {
     "rwPending": {},
     "moderationLog": [
-      {
-        "at": 1795778066370,
-        "chat": "120363432310142560@g.us",
-        "sender": "241996392333480@lid",
-        "action": "owner:blocked",
-        "command": "jadibot",
-        "reason": "comando exclusivo del creador"
-      },
       {
         "at": 1795779063281,
         "chat": "120363405079498012@g.us",
@@ -21190,6 +21280,14 @@
         "sender": "50092874719421@lid",
         "action": "antilink:borrar",
         "reason": "enlace no permitido"
+      },
+      {
+        "at": 1795896625094,
+        "chat": "120363432310142560@g.us",
+        "sender": "26101120249893@lid",
+        "action": "owner:blocked",
+        "command": "geturl",
+        "reason": "comando exclusivo del creador"
       }
     ],
     "prefixes": null,
@@ -21228,6 +21326,6 @@
     "maintenance": false
   },
   "stats": {
-    "commandsUsed": 4720
+    "commandsUsed": 4724
   }
 }
