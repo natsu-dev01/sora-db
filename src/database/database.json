@@ -20310,18 +20310,57 @@
       "registered": false,
       "createdAt": 1795894302664,
       "updatedAt": 1795894330267
+    },
+    "129721484488956@lid": {
+      "jid": "129721484488956@lid",
+      "name": "Ignacio Cabello😀",
+      "coins": 0,
+      "bank": 0,
+      "xp": 0,
+      "level": 1,
+      "lastDaily": 0,
+      "dailyStreak": 0,
+      "bestStreak": 0,
+      "streakShields": 0,
+      "missions": null,
+      "lastChest": 0,
+      "lastInterest": 0,
+      "inventory": [],
+      "characters": [],
+      "stocks": {},
+      "farm": null,
+      "businesses": {},
+      "insuranceUntil": 0,
+      "lastTrivia": 0,
+      "lastMemoria": 0,
+      "lastBingo": 0,
+      "lastRusa": 0,
+      "lastAhorcado": 0,
+      "lastTres": 0,
+      "lastAdivina": 0,
+      "lastMayor": 0,
+      "lastMazmorra": 0,
+      "lastPenales": 0,
+      "lastTesoro": 0,
+      "birthday": "",
+      "pet": null,
+      "loanPrincipal": 0,
+      "loanDebt": 0,
+      "loanDue": 0,
+      "premium": false,
+      "premiumSince": 0,
+      "premiumUntil": 0,
+      "creditCard": false,
+      "creditLimit": 0,
+      "creditDebt": 0,
+      "registered": false,
+      "createdAt": 1795894530232,
+      "updatedAt": 1795894530232
     }
   },
   "settings": {
     "rwPending": {},
     "moderationLog": [
-      {
-        "at": 1795731462019,
-        "chat": "120363432630962639@g.us",
-        "sender": "230238265049254@lid",
-        "action": "kick",
-        "target": "111889065443499@lid"
-      },
       {
         "at": 1795731475481,
         "chat": "120363432630962639@g.us",
@@ -21035,6 +21074,14 @@
         "action": "owner:blocked",
         "command": "jadibot",
         "reason": "comando exclusivo del creador"
+      },
+      {
+        "at": 1795894529886,
+        "chat": "120363411681667668@g.us",
+        "sender": "136438746222775@lid",
+        "action": "owner:blocked",
+        "command": "jadibot",
+        "reason": "comando exclusivo del creador"
       }
     ],
     "prefixes": null,
@@ -21073,6 +21120,6 @@
     "maintenance": false
   },
   "stats": {
-    "commandsUsed": 4665
+    "commandsUsed": 4666
   }
 }
