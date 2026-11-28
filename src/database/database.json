@@ -20270,7 +20270,13 @@
       "dailyStreak": 0,
       "bestStreak": 0,
       "streakShields": 0,
-      "missions": null,
+      "missions": {
+        "date": "2026-11-28",
+        "progress": {
+          "play": 1
+        },
+        "claimed": {}
+      },
       "lastChest": 0,
       "lastInterest": 0,
       "inventory": [],
@@ -20303,19 +20309,12 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795894302664,
-      "updatedAt": 1795894302665
+      "updatedAt": 1795894330267
     }
   },
   "settings": {
     "rwPending": {},
     "moderationLog": [
-      {
-        "at": 1795731032613,
-        "chat": "120363432630962639@g.us",
-        "sender": "119374740508769@lid",
-        "action": "kick",
-        "target": "168852814078049@lid"
-      },
       {
         "at": 1795731430714,
         "chat": "120363432630962639@g.us",
@@ -21030,6 +21029,13 @@
         "sender": "50092874719421@lid",
         "action": "antilink:borrar",
         "reason": "enlace no permitido"
+      },
+      {
+        "at": 1795894362637,
+        "chat": "120363411681667668@g.us",
+        "sender": "50092874719421@lid",
+        "action": "antilink:borrar",
+        "reason": "enlace no permitido"
       }
     ],
     "prefixes": null,
@@ -21068,6 +21074,6 @@
     "maintenance": false
   },
   "stats": {
-    "commandsUsed": 4658
+    "commandsUsed": 4663
   }
 }
