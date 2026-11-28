@@ -20223,7 +20223,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795893165703,
-      "updatedAt": 1795896383809
+      "updatedAt": 1795896426636
     },
     "120869741445329@lid": {
       "jid": "120869741445329@lid",
@@ -20426,7 +20426,13 @@
       "dailyStreak": 0,
       "bestStreak": 0,
       "streakShields": 0,
-      "missions": null,
+      "missions": {
+        "date": "2026-11-28",
+        "progress": {
+          "play": 1
+        },
+        "claimed": {}
+      },
       "lastChest": 0,
       "lastInterest": 0,
       "inventory": [],
@@ -20459,27 +20465,12 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795895906314,
-      "updatedAt": 1795895906314
+      "updatedAt": 1795896416433
     }
   },
   "settings": {
     "rwPending": {},
     "moderationLog": [
-      {
-        "at": 1795746845782,
-        "chat": "120363428169886332@g.us",
-        "sender": "235360550391886@lid",
-        "action": "owner:blocked",
-        "command": "jadibot",
-        "reason": "comando exclusivo del creador"
-      },
-      {
-        "at": 1795763190796,
-        "chat": "120363405079498012@g.us",
-        "sender": "114624674402308@lid",
-        "action": "antilink:borrar",
-        "reason": "enlace no permitido"
-      },
       {
         "at": 1795778066370,
         "chat": "120363432310142560@g.us",
@@ -21185,6 +21176,20 @@
         "sender": "50092874719421@lid",
         "action": "antilink:borrar",
         "reason": "enlace no permitido"
+      },
+      {
+        "at": 1795896399890,
+        "chat": "120363411681667668@g.us",
+        "sender": "50092874719421@lid",
+        "action": "antilink:borrar",
+        "reason": "enlace no permitido"
+      },
+      {
+        "at": 1795896415125,
+        "chat": "120363411681667668@g.us",
+        "sender": "50092874719421@lid",
+        "action": "antilink:borrar",
+        "reason": "enlace no permitido"
       }
     ],
     "prefixes": null,
@@ -21223,6 +21228,6 @@
     "maintenance": false
   },
   "stats": {
-    "commandsUsed": 4717
+    "commandsUsed": 4719
   }
 }
