@@ -26,6 +26,8 @@
     "bye": false,
     "antilink": false,
     "antiCall": false,
+    "antiCallSet": false,
+    "deleteGroupStatus": false,
     "antiFlood": false,
     "antiRaid": false,
     "filterWordsEnabled": false,
@@ -72,6 +74,42 @@
         "reason": "",
         "by": "276995896258574@lid",
         "at": 1795899045975
+      },
+      {
+        "jid": "88571469897790@lid",
+        "reason": "no se permite jadibots por eso esta baneado",
+        "by": "276995896258574@lid",
+        "at": 1795928629750
+      },
+      {
+        "jid": "126367249223898@lid",
+        "reason": "baneado no se permite jadibots",
+        "by": "276995896258574@lid",
+        "at": 1795928926161
+      },
+      {
+        "jid": "96134638915661@lid",
+        "reason": "Jadibots no se permite",
+        "by": "276995896258574@lid",
+        "at": 1796056116398
+      },
+      {
+        "jid": "150985985024009@lid",
+        "reason": "Jadibots no se permite",
+        "by": "276995896258574@lid",
+        "at": 1796056168097
+      },
+      {
+        "jid": "46704330059872@lid",
+        "reason": "jadibost no esta permitido",
+        "by": "276995896258574@lid",
+        "at": 1796056268351
+      },
+      {
+        "jid": "106288059002940@lid",
+        "reason": "jadibot",
+        "by": "276995896258574@lid",
+        "at": 1796056531700
       }
     ],
     "warnLimit": 5,
@@ -99,7 +137,7 @@
     "market": [],
     "jid": "120363432310142560@g.us",
     "createdAt": 1794832157566,
-    "updatedAt": 1795899045975
+    "updatedAt": 1796056531700
   },
   "120363405079498012@g.us": {
     "warns": {},
@@ -136,7 +174,7 @@
     "market": [],
     "jid": "120363405079498012@g.us",
     "createdAt": 1794949471686,
-    "updatedAt": 1795899191418,
+    "updatedAt": 1796057263382,
     "hours": {
       "tz": "America/Tegucigalpa",
       "open": "06:00",
@@ -239,6 +277,7 @@
     "antilink": false,
     "antiCall": false,
     "antiCallSet": false,
+    "deleteGroupStatus": false,
     "antiFlood": false,
     "antiRaid": false,
     "filterWordsEnabled": false,
@@ -376,6 +415,8 @@
     "bye": false,
     "antilink": false,
     "antiCall": false,
+    "antiCallSet": false,
+    "deleteGroupStatus": false,
     "antiFlood": false,
     "antiRaid": false,
     "filterWordsEnabled": false,
@@ -489,6 +530,8 @@
     "bye": false,
     "antilink": false,
     "antiCall": false,
+    "antiCallSet": false,
+    "deleteGroupStatus": false,
     "antiFlood": false,
     "antiRaid": false,
     "filterWordsEnabled": false,
@@ -1028,6 +1071,7 @@
     "antilink": false,
     "antiCall": false,
     "antiCallSet": false,
+    "deleteGroupStatus": false,
     "antiFlood": false,
     "antiRaid": false,
     "filterWordsEnabled": false,
@@ -1129,7 +1173,7 @@
     "market": [],
     "jid": "120363432630962639@g.us",
     "createdAt": 1795649114820,
-    "updatedAt": 1795649114820
+    "updatedAt": 1796068874533
   },
   "120363411681667668@g.us": {
     "warns": {},
@@ -1235,6 +1279,7 @@
     "antilink": false,
     "antiCall": false,
     "antiCallSet": false,
+    "deleteGroupStatus": false,
     "antiFlood": false,
     "antiRaid": false,
     "filterWordsEnabled": false,
