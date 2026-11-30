@@ -96,7 +96,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287891296,
-      "updatedAt": 1796081237754,
+      "updatedAt": 1796081299145,
       "lastWork": 1795818503219,
       "lastFish": 1795495994682,
       "lastMine": 1795818499375,
@@ -25194,28 +25194,6 @@
     "rwPending": {},
     "moderationLog": [
       {
-        "at": 1795894529886,
-        "chat": "120363411681667668@g.us",
-        "sender": "136438746222775@lid",
-        "action": "owner:blocked",
-        "command": "jadibot",
-        "reason": "comando exclusivo del creador"
-      },
-      {
-        "at": 1795894725046,
-        "chat": "120363411681667668@g.us",
-        "sender": "50092874719421@lid",
-        "action": "antilink:borrar",
-        "reason": "enlace no permitido"
-      },
-      {
-        "at": 1795894758486,
-        "chat": "120363405079498012@g.us",
-        "sender": "50092874719421@lid",
-        "action": "antilink:borrar",
-        "reason": "enlace no permitido"
-      },
-      {
         "at": 1795894915936,
         "chat": "120363405079498012@g.us",
         "sender": "50092874719421@lid",
@@ -25937,6 +25915,27 @@
         "action": "owner:blocked",
         "command": "delchat",
         "reason": "comando exclusivo del creador"
+      },
+      {
+        "at": 1796081281241,
+        "chat": "120363405079498012@g.us",
+        "sender": "276995896258574@lid",
+        "action": "owner:command",
+        "command": "delchat"
+      },
+      {
+        "at": 1796081293036,
+        "chat": "120363405079498012@g.us",
+        "sender": "276995896258574@lid",
+        "action": "owner:command",
+        "command": "delchat"
+      },
+      {
+        "at": 1796081301238,
+        "chat": "120363405079498012@g.us",
+        "sender": "276995896258574@lid",
+        "action": "owner:command",
+        "command": "delchat"
       }
     ],
     "prefixes": null,
@@ -25985,6 +25984,6 @@
     "maintenance": false
   },
   "stats": {
-    "commandsUsed": 5988
+    "commandsUsed": 5992
   }
 }
