@@ -96,7 +96,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287891296,
-      "updatedAt": 1796081299145,
+      "updatedAt": 1796081612708,
       "lastWork": 1795818503219,
       "lastFish": 1795495994682,
       "lastMine": 1795818499375,
@@ -25234,41 +25234,57 @@
       "registered": false,
       "createdAt": 1796081426197,
       "updatedAt": 1796081426198
+    },
+    "198844671385781@lid": {
+      "jid": "198844671385781@lid",
+      "name": "Moisés Alejandro",
+      "coins": 0,
+      "bank": 0,
+      "xp": 0,
+      "level": 1,
+      "lastDaily": 0,
+      "dailyStreak": 0,
+      "bestStreak": 0,
+      "streakShields": 0,
+      "missions": null,
+      "lastChest": 0,
+      "lastInterest": 0,
+      "inventory": [],
+      "characters": [],
+      "stocks": {},
+      "farm": null,
+      "businesses": {},
+      "insuranceUntil": 0,
+      "lastTrivia": 0,
+      "lastMemoria": 0,
+      "lastBingo": 0,
+      "lastRusa": 0,
+      "lastAhorcado": 0,
+      "lastTres": 0,
+      "lastAdivina": 0,
+      "lastMayor": 0,
+      "lastMazmorra": 0,
+      "lastPenales": 0,
+      "lastTesoro": 0,
+      "birthday": "",
+      "pet": null,
+      "loanPrincipal": 0,
+      "loanDebt": 0,
+      "loanDue": 0,
+      "premium": false,
+      "premiumSince": 0,
+      "premiumUntil": 0,
+      "creditCard": false,
+      "creditLimit": 0,
+      "creditDebt": 0,
+      "registered": false,
+      "createdAt": 1796081612631,
+      "updatedAt": 1796081612632
     }
   },
   "settings": {
     "rwPending": {},
     "moderationLog": [
-      {
-        "at": 1795895981957,
-        "chat": "120363411681667668@g.us",
-        "sender": "136438746222775@lid",
-        "action": "owner:blocked",
-        "command": "jadibot",
-        "reason": "comando exclusivo del creador"
-      },
-      {
-        "at": 1795896016204,
-        "chat": "120363411681667668@g.us",
-        "sender": "50092874719421@lid",
-        "action": "antilink:borrar",
-        "reason": "enlace no permitido"
-      },
-      {
-        "at": 1795896154503,
-        "chat": "120363411681667668@g.us",
-        "sender": "232255372931149@lid",
-        "action": "owner:blocked",
-        "command": "jadibot",
-        "reason": "comando exclusivo del creador"
-      },
-      {
-        "at": 1795896370580,
-        "chat": "120363411681667668@g.us",
-        "sender": "50092874719421@lid",
-        "action": "antilink:borrar",
-        "reason": "enlace no permitido"
-      },
       {
         "at": 1795896399890,
         "chat": "120363411681667668@g.us",
@@ -25981,6 +25997,33 @@
         "sender": "257668342087831@lid",
         "action": "antilink:borrar",
         "reason": "enlace no permitido"
+      },
+      {
+        "at": 1796081593578,
+        "chat": "120363405079498012@g.us",
+        "sender": "50092874719421@lid",
+        "action": "antilink:borrar",
+        "reason": "enlace no permitido"
+      },
+      {
+        "at": 1796081595950,
+        "chat": "120363405079498012@g.us",
+        "sender": "257668342087831@lid",
+        "action": "antilink:borrar",
+        "reason": "enlace no permitido"
+      },
+      {
+        "at": 1796081612709,
+        "chat": "120363405079498012@g.us",
+        "sender": "276995896258574@lid",
+        "action": "bot:leave"
+      },
+      {
+        "at": 1796081614268,
+        "chat": "120363405079498012@g.us",
+        "sender": "276995896258574@lid",
+        "action": "owner:command",
+        "command": "salir"
       }
     ],
     "prefixes": null,
@@ -26029,6 +26072,6 @@
     "maintenance": false
   },
   "stats": {
-    "commandsUsed": 5997
+    "commandsUsed": 6000
   }
 }
