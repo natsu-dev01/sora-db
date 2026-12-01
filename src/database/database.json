@@ -3,9 +3,9 @@
     "276995896258574@lid": {
       "jid": "276995896258574@lid",
       "name": "Manuel VG",
-      "coins": 1000001382,
+      "coins": 1000001782,
       "bank": 2000150844,
-      "xp": 154,
+      "xp": 157,
       "level": 2,
       "lastDaily": 0,
       "dailyStreak": 0,
@@ -96,11 +96,12 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287891296,
-      "updatedAt": 1796097293111,
+      "updatedAt": 1796097322732,
       "lastWork": 1795818503219,
       "lastFish": 1795495994682,
       "lastMine": 1795818499375,
-      "lastFortuneCard": 1795818688864
+      "lastFortuneCard": 1795818688864,
+      "lastBono": 1796097322732
     },
     "217540747858162@lid": {
       "jid": "217540747858162@lid",
@@ -26678,13 +26679,6 @@
     },
     "moderationLog": [
       {
-        "at": 1795897667393,
-        "chat": "120363411681667668@g.us",
-        "sender": "50092874719421@lid",
-        "action": "antilink:borrar",
-        "reason": "enlace no permitido"
-      },
-      {
         "at": 1795898017171,
         "chat": "120363411681667668@g.us",
         "sender": "50092874719421@lid",
@@ -27419,6 +27413,13 @@
         "sender": "119374740508769@lid",
         "action": "kick",
         "target": "244307084755085@lid"
+      },
+      {
+        "at": 1796097305464,
+        "chat": "120363432630962639@g.us",
+        "sender": "223506490982552@lid",
+        "action": "kick",
+        "target": "17644228997207@lid"
       }
     ],
     "prefixes": null,
@@ -27467,6 +27468,6 @@
     "maintenance": false
   },
   "stats": {
-    "commandsUsed": 6327
+    "commandsUsed": 6329
   }
 }
