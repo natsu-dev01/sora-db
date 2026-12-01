@@ -26845,6 +26845,52 @@
       "registered": false,
       "createdAt": 1796128307086,
       "updatedAt": 1796128307086
+    },
+    "13305942921432@lid": {
+      "jid": "13305942921432@lid",
+      "name": "Daniel Vallecillo",
+      "coins": 0,
+      "bank": 0,
+      "xp": 0,
+      "level": 1,
+      "lastDaily": 0,
+      "dailyStreak": 0,
+      "bestStreak": 0,
+      "streakShields": 0,
+      "missions": null,
+      "lastChest": 0,
+      "lastInterest": 0,
+      "inventory": [],
+      "characters": [],
+      "stocks": {},
+      "farm": null,
+      "businesses": {},
+      "insuranceUntil": 0,
+      "lastTrivia": 0,
+      "lastMemoria": 0,
+      "lastBingo": 0,
+      "lastRusa": 0,
+      "lastAhorcado": 0,
+      "lastTres": 0,
+      "lastAdivina": 0,
+      "lastMayor": 0,
+      "lastMazmorra": 0,
+      "lastPenales": 0,
+      "lastTesoro": 0,
+      "birthday": "",
+      "pet": null,
+      "loanPrincipal": 0,
+      "loanDebt": 0,
+      "loanDue": 0,
+      "premium": false,
+      "premiumSince": 0,
+      "premiumUntil": 0,
+      "creditCard": false,
+      "creditLimit": 0,
+      "creditDebt": 0,
+      "registered": false,
+      "createdAt": 1796131336159,
+      "updatedAt": 1796131336159
     }
   },
   "settings": {
@@ -27652,6 +27698,6 @@
     "maintenance": false
   },
   "stats": {
-    "commandsUsed": 6420
+    "commandsUsed": 6421
   }
 }
