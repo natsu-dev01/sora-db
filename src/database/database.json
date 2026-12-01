@@ -28363,6 +28363,52 @@
       "registered": false,
       "createdAt": 1796165390997,
       "updatedAt": 1796165390997
+    },
+    "16815585529864@lid": {
+      "jid": "16815585529864@lid",
+      "name": "Ari kujou",
+      "coins": 0,
+      "bank": 0,
+      "xp": 0,
+      "level": 1,
+      "lastDaily": 0,
+      "dailyStreak": 0,
+      "bestStreak": 0,
+      "streakShields": 0,
+      "missions": null,
+      "lastChest": 0,
+      "lastInterest": 0,
+      "inventory": [],
+      "characters": [],
+      "stocks": {},
+      "farm": null,
+      "businesses": {},
+      "insuranceUntil": 0,
+      "lastTrivia": 0,
+      "lastMemoria": 0,
+      "lastBingo": 0,
+      "lastRusa": 0,
+      "lastAhorcado": 0,
+      "lastTres": 0,
+      "lastAdivina": 0,
+      "lastMayor": 0,
+      "lastMazmorra": 0,
+      "lastPenales": 0,
+      "lastTesoro": 0,
+      "birthday": "",
+      "pet": null,
+      "loanPrincipal": 0,
+      "loanDebt": 0,
+      "loanDue": 0,
+      "premium": false,
+      "premiumSince": 0,
+      "premiumUntil": 0,
+      "creditCard": false,
+      "creditLimit": 0,
+      "creditDebt": 0,
+      "registered": false,
+      "createdAt": 1796165853034,
+      "updatedAt": 1796165853035
     }
   },
   "settings": {
@@ -28380,13 +28426,6 @@
       }
     },
     "moderationLog": [
-      {
-        "at": 1795974761081,
-        "chat": "120363411681667668@g.us",
-        "sender": "164893156229329@lid",
-        "action": "antilink:borrar",
-        "reason": "enlace no permitido"
-      },
       {
         "at": 1796055691610,
         "chat": "120363432630962639@g.us",
@@ -29125,6 +29164,14 @@
         "command": "expulsar",
         "target": "119374740508769@lid",
         "reason": "administrador del grupo"
+      },
+      {
+        "at": 1796165853037,
+        "chat": "120363432310142560@g.us",
+        "sender": "16815585529864@lid",
+        "action": "subbot:command",
+        "command": "jadibot",
+        "sub": "generar"
       }
     ],
     "prefixes": null,
@@ -29183,6 +29230,6 @@
     "maintenance": false
   },
   "stats": {
-    "commandsUsed": 6875
+    "commandsUsed": 6876
   }
 }
