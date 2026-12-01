@@ -996,6 +996,8 @@
     "bye": false,
     "antilink": false,
     "antiCall": false,
+    "antiCallSet": false,
+    "deleteGroupStatus": false,
     "antiFlood": false,
     "antiRaid": false,
     "filterWordsEnabled": false,
@@ -1175,7 +1177,7 @@
     "antiRaid": false,
     "filterWordsEnabled": false,
     "filterWords": [],
-    "muted": false,
+    "muted": true,
     "auction": null,
     "tournament": null,
     "giveaway": null,
@@ -1183,7 +1185,7 @@
     "market": [],
     "jid": "120363432630962639@g.us",
     "createdAt": 1795649114820,
-    "updatedAt": 1796068874533
+    "updatedAt": 1796095832294
   },
   "120363411681667668@g.us": {
     "warns": {},
