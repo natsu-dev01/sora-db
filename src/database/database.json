@@ -96,7 +96,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287891296,
-      "updatedAt": 1796166566898,
+      "updatedAt": 1796166645649,
       "lastWork": 1795818503219,
       "lastFish": 1795495994682,
       "lastMine": 1795818499375,
@@ -28473,29 +28473,6 @@
     },
     "moderationLog": [
       {
-        "at": 1796056210727,
-        "chat": "120363432310142560@g.us",
-        "sender": "276995896258574@lid",
-        "action": "subbot:command",
-        "command": "jadibot",
-        "sub": "generar"
-      },
-      {
-        "at": 1796056217564,
-        "chat": "120363432310142560@g.us",
-        "sender": "276995896258574@lid",
-        "action": "owner:command",
-        "command": "jadibot"
-      },
-      {
-        "at": 1796056268351,
-        "chat": "120363432310142560@g.us",
-        "sender": "276995896258574@lid",
-        "action": "ban",
-        "target": "46704330059872@lid",
-        "reason": "jadibost no esta permitido"
-      },
-      {
         "at": 1796056485360,
         "chat": "120363432310142560@g.us",
         "sender": "276995896258574@lid",
@@ -29220,6 +29197,30 @@
         "action": "subbot:command",
         "command": "jadibot",
         "sub": "57"
+      },
+      {
+        "at": 1796166581574,
+        "chat": "120363432310142560@g.us",
+        "sender": "40523737890846@lid",
+        "action": "subbot:command",
+        "command": "jadibot",
+        "sub": "57"
+      },
+      {
+        "at": 1796166615568,
+        "chat": "120363432310142560@g.us",
+        "sender": "40523737890846@lid",
+        "action": "subbot:command",
+        "command": "jadibot",
+        "sub": "573227702342"
+      },
+      {
+        "at": 1796166645649,
+        "chat": "120363432310142560@g.us",
+        "sender": "276995896258574@lid",
+        "action": "subbot:command",
+        "command": "bots",
+        "sub": ""
       }
     ],
     "prefixes": null,
@@ -29278,6 +29279,6 @@
     "maintenance": false
   },
   "stats": {
-    "commandsUsed": 6898
+    "commandsUsed": 6901
   }
 }
