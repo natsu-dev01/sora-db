@@ -25835,7 +25835,19 @@
     }
   },
   "settings": {
-    "rwPending": {},
+    "rwPending": {
+      "120363432630962639@g.us": {
+        "id": "1796088934059-99403",
+        "name": "Itsuki",
+        "category": "Manga",
+        "rarity": "Común",
+        "rarityEmoji": "⚪",
+        "value": 100,
+        "imageUrl": "https://nekos.best/api/v2/waifu/136904c0-108b-4993-b83b-6016f33c5301.png",
+        "claimedBy": null,
+        "expiresAt": 1796089535272
+      }
+    },
     "moderationLog": [
       {
         "at": 1795896415125,
@@ -26625,6 +26637,6 @@
     "maintenance": false
   },
   "stats": {
-    "commandsUsed": 6083
+    "commandsUsed": 6086
   }
 }
