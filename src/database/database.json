@@ -26753,6 +26753,52 @@
       "registered": false,
       "createdAt": 1796097706550,
       "updatedAt": 1796097706550
+    },
+    "256496050913403@lid": {
+      "jid": "256496050913403@lid",
+      "name": "Eduardoo",
+      "coins": 0,
+      "bank": 0,
+      "xp": 0,
+      "level": 1,
+      "lastDaily": 0,
+      "dailyStreak": 0,
+      "bestStreak": 0,
+      "streakShields": 0,
+      "missions": null,
+      "lastChest": 0,
+      "lastInterest": 0,
+      "inventory": [],
+      "characters": [],
+      "stocks": {},
+      "farm": null,
+      "businesses": {},
+      "insuranceUntil": 0,
+      "lastTrivia": 0,
+      "lastMemoria": 0,
+      "lastBingo": 0,
+      "lastRusa": 0,
+      "lastAhorcado": 0,
+      "lastTres": 0,
+      "lastAdivina": 0,
+      "lastMayor": 0,
+      "lastMazmorra": 0,
+      "lastPenales": 0,
+      "lastTesoro": 0,
+      "birthday": "",
+      "pet": null,
+      "loanPrincipal": 0,
+      "loanDebt": 0,
+      "loanDue": 0,
+      "premium": false,
+      "premiumSince": 0,
+      "premiumUntil": 0,
+      "creditCard": false,
+      "creditLimit": 0,
+      "creditDebt": 0,
+      "registered": false,
+      "createdAt": 1796098935460,
+      "updatedAt": 1796098935461
     }
   },
   "settings": {
@@ -26770,28 +26816,6 @@
       }
     },
     "moderationLog": [
-      {
-        "at": 1795898212344,
-        "chat": "120363411681667668@g.us",
-        "sender": "50092874719421@lid",
-        "action": "antilink:borrar",
-        "reason": "enlace no permitido"
-      },
-      {
-        "at": 1795899045976,
-        "chat": "120363432310142560@g.us",
-        "sender": "276995896258574@lid",
-        "action": "ban",
-        "target": "5382231576767@lid",
-        "reason": ""
-      },
-      {
-        "at": 1795901290276,
-        "chat": "120363411681667668@g.us",
-        "sender": "164893156229329@lid",
-        "action": "antilink:borrar",
-        "reason": "enlace no permitido"
-      },
       {
         "at": 1795901299724,
         "chat": "120363411681667668@g.us",
@@ -27512,6 +27536,27 @@
         "sender": "223506490982552@lid",
         "action": "kick",
         "target": "145363705065490@lid"
+      },
+      {
+        "at": 1796098896078,
+        "chat": "120363432630962639@g.us",
+        "sender": "223506490982552@lid",
+        "action": "kick",
+        "target": "85174251429917@lid"
+      },
+      {
+        "at": 1796098905404,
+        "chat": "120363432630962639@g.us",
+        "sender": "223506490982552@lid",
+        "action": "kick",
+        "target": "129373105574055@lid"
+      },
+      {
+        "at": 1796098931475,
+        "chat": "120363432630962639@g.us",
+        "sender": "223506490982552@lid",
+        "action": "kick",
+        "target": "169080564793555@lid"
       }
     ],
     "prefixes": null,
@@ -27560,6 +27605,6 @@
     "maintenance": false
   },
   "stats": {
-    "commandsUsed": 6371
+    "commandsUsed": 6375
   }
 }
