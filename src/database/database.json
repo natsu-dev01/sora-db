@@ -96,7 +96,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287891296,
-      "updatedAt": 1796172062857,
+      "updatedAt": 1796172352017,
       "lastWork": 1795818503219,
       "lastFish": 1795495994682,
       "lastMine": 1795818499375,
@@ -28841,14 +28841,6 @@
     },
     "moderationLog": [
       {
-        "at": 1796057115269,
-        "chat": "120363432630962639@g.us",
-        "sender": "167998065221824@lid",
-        "action": "premium:blocked",
-        "command": "menuvip",
-        "reason": "comando exclusivo para usuarios VIP"
-      },
-      {
         "at": 1796059662346,
         "chat": "120363405079498012@g.us",
         "sender": "50092874719421@lid",
@@ -29590,10 +29582,27 @@
         "action": "subbot:command",
         "command": "bots",
         "sub": ""
+      },
+      {
+        "at": 1796172401785,
+        "chat": "5212225138390@s.whatsapp.net",
+        "action": "call:block:private",
+        "target": "5212225138390@s.whatsapp.net",
+        "reason": "antillamadas-privado"
       }
     ],
     "prefixes": null,
     "blockedCallers": [
+      {
+        "jid": "79844146733114@lid",
+        "at": 1796172401784,
+        "motivo": "llamada-privado"
+      },
+      {
+        "jid": "5212225138390@s.whatsapp.net",
+        "at": 1796172401784,
+        "motivo": "llamada-privado"
+      },
       {
         "jid": "113198510432261@lid",
         "at": 1796153575539,
@@ -29648,6 +29657,6 @@
     "maintenance": false
   },
   "stats": {
-    "commandsUsed": 7008
+    "commandsUsed": 7010
   }
 }
