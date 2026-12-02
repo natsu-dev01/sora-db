@@ -28933,13 +28933,6 @@
     },
     "moderationLog": [
       {
-        "at": 1796059663190,
-        "chat": "120363405079498012@g.us",
-        "sender": "50092874719421@lid",
-        "action": "antiflood:delete",
-        "reason": "flood"
-      },
-      {
         "at": 1796059665025,
         "chat": "120363405079498012@g.us",
         "sender": "50092874719421@lid",
@@ -29679,6 +29672,13 @@
         "at": 1796173451770,
         "chat": "120363409779923127@g.us",
         "sender": "184782981984337@lid",
+        "action": "antilink:expulsar",
+        "reason": "enlace no permitido"
+      },
+      {
+        "at": 1796173682764,
+        "chat": "120363409779923127@g.us",
+        "sender": "27845078339738@lid",
         "action": "antilink:expulsar",
         "reason": "enlace no permitido"
       }
