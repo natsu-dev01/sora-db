@@ -29011,7 +29011,7 @@
     "82816314400926@lid": {
       "jid": "82816314400926@lid",
       "name": "Joa",
-      "coins": 228,
+      "coins": 218,
       "bank": 0,
       "xp": 0,
       "level": 1,
@@ -29052,7 +29052,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1796174678760,
-      "updatedAt": 1796174952433,
+      "updatedAt": 1796174981575,
       "lastCrime": 1796174952432
     }
   },
@@ -29888,6 +29888,6 @@
     "maintenance": false
   },
   "stats": {
-    "commandsUsed": 7069
+    "commandsUsed": 7070
   }
 }
