@@ -29164,13 +29164,6 @@
     },
     "moderationLog": [
       {
-        "at": 1796059683366,
-        "chat": "120363405079498012@g.us",
-        "sender": "50092874719421@lid",
-        "action": "antiflood:delete",
-        "reason": "flood"
-      },
-      {
         "at": 1796060990273,
         "chat": "120363432630962639@g.us",
         "sender": "223506490982552@lid",
@@ -29914,10 +29907,27 @@
         "command": "expulsar",
         "target": "71400257757430@lid",
         "reason": "un participante no verificado"
+      },
+      {
+        "at": 1796255225816,
+        "chat": "5219851335005@s.whatsapp.net",
+        "action": "call:block:private",
+        "target": "5219851335005@s.whatsapp.net",
+        "reason": "antillamadas-privado"
       }
     ],
     "prefixes": null,
     "blockedCallers": [
+      {
+        "jid": "146553696206850@lid",
+        "at": 1796255225816,
+        "motivo": "llamada-privado"
+      },
+      {
+        "jid": "5219851335005@s.whatsapp.net",
+        "at": 1796255225815,
+        "motivo": "llamada-privado"
+      },
       {
         "jid": "125443260858546@lid",
         "at": 1796253907487,
