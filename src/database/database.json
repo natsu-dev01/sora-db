@@ -2,7 +2,7 @@
   "users": {
     "276995896258574@lid": {
       "jid": "276995896258574@lid",
-      "name": "Manuel VG",
+      "name": "denji",
       "coins": 1000002032,
       "bank": 2000150844,
       "xp": 165,
@@ -96,7 +96,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287891296,
-      "updatedAt": 1796354623733,
+      "updatedAt": 1796354683517,
       "lastWork": 1795818503219,
       "lastFish": 1795495994682,
       "lastMine": 1795818499375,
@@ -31004,27 +31004,6 @@
     },
     "moderationLog": [
       {
-        "at": 1796064039107,
-        "chat": "120363411681667668@g.us",
-        "sender": "78405433319434@lid",
-        "action": "antilink:borrar",
-        "reason": "enlace no permitido"
-      },
-      {
-        "at": 1796064040030,
-        "chat": "120363411681667668@g.us",
-        "sender": "78405433319434@lid",
-        "action": "antilink:borrar",
-        "reason": "enlace no permitido"
-      },
-      {
-        "at": 1796064040725,
-        "chat": "120363411681667668@g.us",
-        "sender": "78405433319434@lid",
-        "action": "antilink:borrar",
-        "reason": "enlace no permitido"
-      },
-      {
         "at": 1796064041253,
         "chat": "120363411681667668@g.us",
         "sender": "78405433319434@lid",
@@ -31760,6 +31739,27 @@
         "action": "subbot:command",
         "command": "bots",
         "sub": ""
+      },
+      {
+        "at": 1796354655890,
+        "chat": "120363432310142560@g.us",
+        "sender": "276995896258574@lid",
+        "action": "owner:command",
+        "command": "setname"
+      },
+      {
+        "at": 1796354666897,
+        "chat": "120363432310142560@g.us",
+        "sender": "276995896258574@lid",
+        "action": "owner:command",
+        "command": "setname"
+      },
+      {
+        "at": 1796354683871,
+        "chat": "120363432310142560@g.us",
+        "sender": "276995896258574@lid",
+        "action": "owner:command",
+        "command": "setname"
       }
     ],
     "prefixes": null,
@@ -31853,6 +31853,6 @@
     "maintenance": false
   },
   "stats": {
-    "commandsUsed": 7413
+    "commandsUsed": 7416
   }
 }
