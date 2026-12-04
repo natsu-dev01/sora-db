@@ -826,6 +826,8 @@
     "bye": false,
     "antilink": false,
     "antiCall": false,
+    "antiCallSet": false,
+    "deleteGroupStatus": false,
     "antiFlood": false,
     "antiRaid": false,
     "filterWordsEnabled": false,
@@ -1189,7 +1191,9 @@
     "updatedAt": 1795634270942
   },
   "120363432630962639@g.us": {
-    "warns": {},
+    "warns": {
+      "7843214266451@lid": 1
+    },
     "bans": [],
     "warnLimit": 3,
     "floodLimit": 8,
@@ -1216,7 +1220,7 @@
     "market": [],
     "jid": "120363432630962639@g.us",
     "createdAt": 1795649114820,
-    "updatedAt": 1796397396083
+    "updatedAt": 1796399042168
   },
   "120363411681667668@g.us": {
     "warns": {},
