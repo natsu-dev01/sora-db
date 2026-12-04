@@ -30490,9 +30490,9 @@
     "246514345631747@lid": {
       "jid": "246514345631747@lid",
       "name": "Julián:)",
-      "coins": 0,
+      "coins": 175,
       "bank": 0,
-      "xp": 0,
+      "xp": 15,
       "level": 1,
       "lastDaily": 0,
       "dailyStreak": 0,
@@ -30531,7 +30531,8 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1796348645452,
-      "updatedAt": 1796348645452
+      "updatedAt": 1796356648552,
+      "lastWork": 1796356648552
     },
     "151664489173038@lid": {
       "jid": "151664489173038@lid",
@@ -32139,6 +32140,6 @@
     "maintenance": false
   },
   "stats": {
-    "commandsUsed": 7451
+    "commandsUsed": 7452
   }
 }
