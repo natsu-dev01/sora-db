@@ -96,7 +96,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287891296,
-      "updatedAt": 1796351654826,
+      "updatedAt": 1796352638461,
       "lastWork": 1795818503219,
       "lastFish": 1795495994682,
       "lastMine": 1795818499375,
@@ -3193,7 +3193,7 @@
     "223506490982552@lid": {
       "jid": "223506490982552@lid",
       "name": "denji",
-      "coins": 56,
+      "coins": 5056,
       "bank": 0,
       "xp": 18,
       "level": 1,
@@ -3234,7 +3234,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795643199526,
-      "updatedAt": 1795879889242,
+      "updatedAt": 1796352638462,
       "lastWork": 1795879889242
     },
     "212554240508021@lid": {
@@ -31665,6 +31665,6 @@
     "maintenance": false
   },
   "stats": {
-    "commandsUsed": 7374
+    "commandsUsed": 7375
   }
 }
