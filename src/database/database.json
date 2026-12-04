@@ -96,7 +96,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287891296,
-      "updatedAt": 1796360268340,
+      "updatedAt": 1796360442635,
       "lastWork": 1795818503219,
       "lastFish": 1795495994682,
       "lastMine": 1795818499375,
@@ -31178,52 +31178,6 @@
       "createdAt": 1796356077803,
       "updatedAt": 1796356077803
     },
-    "120363432310142560@g.us": {
-      "jid": "120363432310142560@g.us",
-      "name": "",
-      "coins": 0,
-      "bank": 0,
-      "xp": 0,
-      "level": 1,
-      "lastDaily": 0,
-      "dailyStreak": 0,
-      "bestStreak": 0,
-      "streakShields": 0,
-      "missions": null,
-      "lastChest": 0,
-      "lastInterest": 0,
-      "inventory": [],
-      "characters": [],
-      "stocks": {},
-      "farm": null,
-      "businesses": {},
-      "insuranceUntil": 0,
-      "lastTrivia": 0,
-      "lastMemoria": 0,
-      "lastBingo": 0,
-      "lastRusa": 0,
-      "lastAhorcado": 0,
-      "lastTres": 0,
-      "lastAdivina": 0,
-      "lastMayor": 0,
-      "lastMazmorra": 0,
-      "lastPenales": 0,
-      "lastTesoro": 0,
-      "birthday": "",
-      "pet": null,
-      "loanPrincipal": 0,
-      "loanDebt": 0,
-      "loanDue": 0,
-      "premium": false,
-      "premiumSince": 0,
-      "premiumUntil": 0,
-      "creditCard": false,
-      "creditLimit": 0,
-      "creditDebt": 0,
-      "registered": false,
-      "createdAt": 1796356250391,
-      "updatedAt": 1796356250391
-    },
     "208465247084736@lid": {
       "jid": "208465247084736@lid",
       "name": "♧𝕸𝖊𝖓𝖉𝖔𝖟𝖆♤👹",
@@ -31378,13 +31332,6 @@
       }
     },
     "moderationLog": [
-      {
-        "at": 1796067996159,
-        "chat": "120363405079498012@g.us",
-        "sender": "257668342087831@lid",
-        "action": "antilink:borrar",
-        "reason": "enlace no permitido"
-      },
       {
         "at": 1796071172803,
         "chat": "120363405079498012@g.us",
@@ -32140,6 +32087,14 @@
         "sender": "276995896258574@lid",
         "action": "owner:command",
         "command": "reiniciar"
+      },
+      {
+        "at": 1796360442636,
+        "chat": "120363432310142560@g.us",
+        "sender": "276995896258574@lid",
+        "action": "subbot:command",
+        "command": "bots",
+        "sub": ""
       }
     ],
     "prefixes": null,
@@ -32233,6 +32188,6 @@
     "maintenance": false
   },
   "stats": {
-    "commandsUsed": 7522
+    "commandsUsed": 7524
   }
 }
