@@ -32529,6 +32529,17 @@
         "imageUrl": "https://nekos.best/api/v2/waifu/136904c0-108b-4993-b83b-6016f33c5301.png",
         "claimedBy": null,
         "expiresAt": 1796089535272
+      },
+      "120363413928885686@g.us": {
+        "id": "1796417710405-54049",
+        "name": "Aiko",
+        "category": "Anime",
+        "rarity": "Raro",
+        "rarityEmoji": "💙",
+        "value": 220,
+        "imageUrl": "https://nekos.best/api/v2/waifu/ca00247c-6e53-4837-894e-987bb61574e7.png",
+        "claimedBy": null,
+        "expiresAt": 1796418311648
       }
     },
     "moderationLog": [
@@ -33415,6 +33426,6 @@
     "maintenance": false
   },
   "stats": {
-    "commandsUsed": 7884
+    "commandsUsed": 7886
   }
 }
