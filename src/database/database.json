@@ -30124,7 +30124,13 @@
       "dailyStreak": 0,
       "bestStreak": 0,
       "streakShields": 0,
-      "missions": null,
+      "missions": {
+        "date": "2026-12-03",
+        "progress": {
+          "pay": 1
+        },
+        "claimed": {}
+      },
       "lastChest": 0,
       "lastInterest": 0,
       "inventory": [],
@@ -30157,7 +30163,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1796343199440,
-      "updatedAt": 1796343199440
+      "updatedAt": 1796356530069
     },
     "18426097623169@lid": {
       "jid": "18426097623169@lid",
@@ -31280,20 +31286,6 @@
     },
     "moderationLog": [
       {
-        "at": 1796064042723,
-        "chat": "120363411681667668@g.us",
-        "sender": "78405433319434@lid",
-        "action": "antilink:borrar",
-        "reason": "enlace no permitido"
-      },
-      {
-        "at": 1796064043286,
-        "chat": "120363411681667668@g.us",
-        "sender": "78405433319434@lid",
-        "action": "antilink:borrar",
-        "reason": "enlace no permitido"
-      },
-      {
         "at": 1796064111692,
         "chat": "120363405079498012@g.us",
         "sender": "42825706160257@lid",
@@ -32038,6 +32030,22 @@
         "action": "subbot:command",
         "command": "bots",
         "sub": "agregar"
+      },
+      {
+        "at": 1796356512852,
+        "chat": "120363415032484565@g.us",
+        "sender": "26122712555680@lid",
+        "action": "subbot:command",
+        "command": "bots",
+        "sub": "agregar"
+      },
+      {
+        "at": 1796356544454,
+        "chat": "120363415032484565@g.us",
+        "sender": "26122712555680@lid",
+        "action": "subbot:command",
+        "command": "bots",
+        "sub": "agregar"
       }
     ],
     "prefixes": null,
@@ -32131,6 +32139,6 @@
     "maintenance": false
   },
   "stats": {
-    "commandsUsed": 7448
+    "commandsUsed": 7451
   }
 }
