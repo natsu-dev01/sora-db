@@ -10774,7 +10774,7 @@
     },
     "25276721410162@lid": {
       "jid": "25276721410162@lid",
-      "name": "",
+      "name": "Sora",
       "coins": 0,
       "bank": 0,
       "xp": 0,
@@ -10816,7 +10816,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795747216829,
-      "updatedAt": 1795747216829
+      "updatedAt": 1796413793223
     },
     "232392174346286@lid": {
       "jid": "232392174346286@lid",
@@ -32898,6 +32898,6 @@
     "maintenance": false
   },
   "stats": {
-    "commandsUsed": 7774
+    "commandsUsed": 7776
   }
 }
