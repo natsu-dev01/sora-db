@@ -30940,6 +30940,52 @@
       "registered": false,
       "createdAt": 1796354280072,
       "updatedAt": 1796354280072
+    },
+    "201073943961786@lid": {
+      "jid": "201073943961786@lid",
+      "name": "ᴅᴇɴᴊɪ bot모",
+      "coins": 0,
+      "bank": 0,
+      "xp": 0,
+      "level": 1,
+      "lastDaily": 0,
+      "dailyStreak": 0,
+      "bestStreak": 0,
+      "streakShields": 0,
+      "missions": null,
+      "lastChest": 0,
+      "lastInterest": 0,
+      "inventory": [],
+      "characters": [],
+      "stocks": {},
+      "farm": null,
+      "businesses": {},
+      "insuranceUntil": 0,
+      "lastTrivia": 0,
+      "lastMemoria": 0,
+      "lastBingo": 0,
+      "lastRusa": 0,
+      "lastAhorcado": 0,
+      "lastTres": 0,
+      "lastAdivina": 0,
+      "lastMayor": 0,
+      "lastMazmorra": 0,
+      "lastPenales": 0,
+      "lastTesoro": 0,
+      "birthday": "",
+      "pet": null,
+      "loanPrincipal": 0,
+      "loanDebt": 0,
+      "loanDue": 0,
+      "premium": false,
+      "premiumSince": 0,
+      "premiumUntil": 0,
+      "creditCard": false,
+      "creditLimit": 0,
+      "creditDebt": 0,
+      "registered": false,
+      "createdAt": 1796354476212,
+      "updatedAt": 1796354476212
     }
   },
   "settings": {
@@ -30957,13 +31003,6 @@
       }
     },
     "moderationLog": [
-      {
-        "at": 1796064037196,
-        "chat": "120363411681667668@g.us",
-        "sender": "78405433319434@lid",
-        "action": "antilink:borrar",
-        "reason": "enlace no permitido"
-      },
       {
         "at": 1796064037976,
         "chat": "120363411681667668@g.us",
@@ -31712,6 +31751,14 @@
         "action": "subbot:command",
         "command": "bots",
         "sub": ""
+      },
+      {
+        "at": 1796354476213,
+        "chat": "120363432310142560@g.us",
+        "sender": "201073943961786@lid",
+        "action": "subbot:command",
+        "command": "jadibot",
+        "sub": "generar"
       }
     ],
     "prefixes": null,
@@ -31805,6 +31852,6 @@
     "maintenance": false
   },
   "stats": {
-    "commandsUsed": 7409
+    "commandsUsed": 7410
   }
 }
