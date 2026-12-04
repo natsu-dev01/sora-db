@@ -1240,8 +1240,8 @@
     "welcome": false,
     "bye": false,
     "antilink": false,
-    "antiCall": false,
-    "antiCallSet": false,
+    "antiCall": true,
+    "antiCallSet": true,
     "deleteGroupStatus": false,
     "antiFlood": false,
     "antiRaid": false,
@@ -1255,7 +1255,7 @@
     "market": [],
     "jid": "120363432630962639@g.us",
     "createdAt": 1795649114820,
-    "updatedAt": 1796420937159
+    "updatedAt": 1796426654661
   },
   "120363411681667668@g.us": {
     "warns": {},
@@ -2984,8 +2984,8 @@
     "welcome": false,
     "bye": false,
     "antilink": true,
-    "antiCall": false,
-    "antiCallSet": false,
+    "antiCall": true,
+    "antiCallSet": true,
     "deleteGroupStatus": false,
     "antiFlood": false,
     "antiRaid": false,
@@ -2999,7 +2999,7 @@
     "market": [],
     "jid": "120363415032484565@g.us",
     "createdAt": 1796354628645,
-    "updatedAt": 1796414938051
+    "updatedAt": 1796426637280
   },
   "120363434471161521@g.us": {
     "jid": "120363434471161521@g.us",
