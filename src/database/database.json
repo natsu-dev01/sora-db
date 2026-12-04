@@ -96,7 +96,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287891296,
-      "updatedAt": 1796404000153,
+      "updatedAt": 1796404068906,
       "lastWork": 1795818503219,
       "lastFish": 1795495994682,
       "lastMine": 1795818499375,
@@ -31843,33 +31843,6 @@
     },
     "moderationLog": [
       {
-        "at": 1796081488128,
-        "chat": "120363405079498012@g.us",
-        "sender": "257668342087831@lid",
-        "action": "antilink:borrar",
-        "reason": "enlace no permitido"
-      },
-      {
-        "at": 1796081593578,
-        "chat": "120363405079498012@g.us",
-        "sender": "50092874719421@lid",
-        "action": "antilink:borrar",
-        "reason": "enlace no permitido"
-      },
-      {
-        "at": 1796081595950,
-        "chat": "120363405079498012@g.us",
-        "sender": "257668342087831@lid",
-        "action": "antilink:borrar",
-        "reason": "enlace no permitido"
-      },
-      {
-        "at": 1796081612709,
-        "chat": "120363405079498012@g.us",
-        "sender": "276995896258574@lid",
-        "action": "bot:leave"
-      },
-      {
         "at": 1796081614268,
         "chat": "120363405079498012@g.us",
         "sender": "276995896258574@lid",
@@ -32619,6 +32592,35 @@
         "action": "ban",
         "target": "62857534296096@lid",
         "reason": ""
+      },
+      {
+        "at": 1796404008611,
+        "chat": "120363432310142560@g.us",
+        "sender": "276995896258574@lid",
+        "action": "ban",
+        "target": "75673129476238@lid",
+        "reason": ""
+      },
+      {
+        "at": 1796404023923,
+        "chat": "120363432310142560@g.us",
+        "sender": "276995896258574@lid",
+        "action": "owner:command",
+        "command": "delchat"
+      },
+      {
+        "at": 1796404035299,
+        "chat": "120363432310142560@g.us",
+        "sender": "276995896258574@lid",
+        "action": "owner:command",
+        "command": "delchat"
+      },
+      {
+        "at": 1796404049673,
+        "chat": "120363432310142560@g.us",
+        "sender": "276995896258574@lid",
+        "action": "owner:command",
+        "command": "delchat"
       }
     ],
     "prefixes": null,
@@ -32712,6 +32714,6 @@
     "maintenance": false
   },
   "stats": {
-    "commandsUsed": 7691
+    "commandsUsed": 7698
   }
 }
