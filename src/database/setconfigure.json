@@ -150,6 +150,16 @@
         "reason": "",
         "by": "276995896258574@lid",
         "at": 1796349615531
+      },
+      {
+        "jid": "94652606763240@lid",
+        "aliases": [
+          "94652606763240@lid",
+          "50581549664@s.whatsapp.net"
+        ],
+        "reason": "",
+        "by": "276995896258574@lid",
+        "at": 1796403991967
       }
     ],
     "warnLimit": 5,
@@ -177,7 +187,7 @@
     "market": [],
     "jid": "120363432310142560@g.us",
     "createdAt": 1794832157566,
-    "updatedAt": 1796349615532
+    "updatedAt": 1796403991967
   },
   "120363405079498012@g.us": {
     "warns": {},
@@ -601,6 +611,8 @@
     "bye": false,
     "antilink": false,
     "antiCall": false,
+    "antiCallSet": false,
+    "deleteGroupStatus": false,
     "antiFlood": false,
     "antiRaid": false,
     "filterWordsEnabled": false,
