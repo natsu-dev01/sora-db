@@ -96,7 +96,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287891296,
-      "updatedAt": 1796481704203,
+      "updatedAt": 1796481749804,
       "lastWork": 1795818503219,
       "lastFish": 1795495994682,
       "lastMine": 1795818499375,
@@ -34238,6 +34238,52 @@
       "registered": false,
       "createdAt": 1796481441538,
       "updatedAt": 1796481441539
+    },
+    "120363432310142560@g.us": {
+      "jid": "120363432310142560@g.us",
+      "name": "",
+      "coins": 0,
+      "bank": 0,
+      "xp": 0,
+      "level": 1,
+      "lastDaily": 0,
+      "dailyStreak": 0,
+      "bestStreak": 0,
+      "streakShields": 0,
+      "missions": null,
+      "lastChest": 0,
+      "lastInterest": 0,
+      "inventory": [],
+      "characters": [],
+      "stocks": {},
+      "farm": null,
+      "businesses": {},
+      "insuranceUntil": 0,
+      "lastTrivia": 0,
+      "lastMemoria": 0,
+      "lastBingo": 0,
+      "lastRusa": 0,
+      "lastAhorcado": 0,
+      "lastTres": 0,
+      "lastAdivina": 0,
+      "lastMayor": 0,
+      "lastMazmorra": 0,
+      "lastPenales": 0,
+      "lastTesoro": 0,
+      "birthday": "",
+      "pet": null,
+      "loanPrincipal": 0,
+      "loanDebt": 0,
+      "loanDue": 0,
+      "premium": false,
+      "premiumSince": 0,
+      "premiumUntil": 0,
+      "creditCard": false,
+      "creditLimit": 0,
+      "creditDebt": 0,
+      "registered": false,
+      "createdAt": 1796481723872,
+      "updatedAt": 1796481723872
     }
   },
   "settings": {
@@ -34277,15 +34323,6 @@
       }
     },
     "moderationLog": [
-      {
-        "at": 1796414938051,
-        "chat": "120363415032484565@g.us",
-        "sender": "119374740508769@lid",
-        "action": "warn",
-        "target": "145028445958355@lid",
-        "count": 3,
-        "reason": ""
-      },
       {
         "at": 1796415620830,
         "chat": "120363415032484565@g.us",
@@ -35062,6 +35099,14 @@
         "action": "subbot:command",
         "command": "bots",
         "sub": ""
+      },
+      {
+        "at": 1796481749804,
+        "chat": "120363432310142560@g.us",
+        "sender": "276995896258574@lid",
+        "action": "subbot:command",
+        "command": "bots",
+        "sub": ""
       }
     ],
     "prefixes": null,
@@ -35176,6 +35221,6 @@
     "ownerAiEnabled": false
   },
   "stats": {
-    "commandsUsed": 8488
+    "commandsUsed": 8491
   }
 }
