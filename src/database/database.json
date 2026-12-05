@@ -34600,14 +34600,6 @@
     },
     "moderationLog": [
       {
-        "at": 1796429791848,
-        "chat": "120363432310142560@g.us",
-        "sender": "276995896258574@lid",
-        "action": "subbot:command",
-        "command": "bots",
-        "sub": ""
-      },
-      {
         "at": 1796429825329,
         "chat": "120363432310142560@g.us",
         "sender": "276995896258574@lid",
@@ -35392,6 +35384,14 @@
         "action": "subbot:command",
         "command": "bots",
         "sub": ""
+      },
+      {
+        "at": 1796492767884,
+        "chat": "120363432310142560@g.us",
+        "sender": "47533174849775@lid",
+        "action": "premium:blocked",
+        "command": "menuvip",
+        "reason": "comando exclusivo para usuarios VIP"
       }
     ],
     "prefixes": null,
