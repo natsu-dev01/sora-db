@@ -35389,6 +35389,52 @@
       "registered": false,
       "createdAt": 1796511491804,
       "updatedAt": 1796511491804
+    },
+    "4300034015244@lid": {
+      "jid": "4300034015244@lid",
+      "name": "J - REAL 😎😮‍💨",
+      "coins": 0,
+      "bank": 0,
+      "xp": 0,
+      "level": 1,
+      "lastDaily": 0,
+      "dailyStreak": 0,
+      "bestStreak": 0,
+      "streakShields": 0,
+      "missions": null,
+      "lastChest": 0,
+      "lastInterest": 0,
+      "inventory": [],
+      "characters": [],
+      "stocks": {},
+      "farm": null,
+      "businesses": {},
+      "insuranceUntil": 0,
+      "lastTrivia": 0,
+      "lastMemoria": 0,
+      "lastBingo": 0,
+      "lastRusa": 0,
+      "lastAhorcado": 0,
+      "lastTres": 0,
+      "lastAdivina": 0,
+      "lastMayor": 0,
+      "lastMazmorra": 0,
+      "lastPenales": 0,
+      "lastTesoro": 0,
+      "birthday": "",
+      "pet": null,
+      "loanPrincipal": 0,
+      "loanDebt": 0,
+      "loanDue": 0,
+      "premium": false,
+      "premiumSince": 0,
+      "premiumUntil": 0,
+      "creditCard": false,
+      "creditLimit": 0,
+      "creditDebt": 0,
+      "registered": false,
+      "createdAt": 1796511514190,
+      "updatedAt": 1796511514190
     }
   },
   "settings": {
@@ -35428,14 +35474,6 @@
       }
     },
     "moderationLog": [
-      {
-        "at": 1796430338612,
-        "chat": "120363432310142560@g.us",
-        "sender": "158261374382123@lid",
-        "action": "subbot:command",
-        "command": "bots",
-        "sub": "agregar"
-      },
       {
         "at": 1796430338963,
         "chat": "120363432310142560@g.us",
@@ -36224,6 +36262,15 @@
         "action": "subbot:command",
         "command": "jadibot",
         "sub": "generar"
+      },
+      {
+        "at": 1796511518355,
+        "chat": "120363310730030093@g.us",
+        "sender": "33672677842994@lid",
+        "action": "protect:blocked",
+        "command": "expulsar",
+        "target": "135154584576058@lid",
+        "reason": "el bot"
       }
     ],
     "prefixes": null,
@@ -36338,6 +36385,6 @@
     "ownerAiEnabled": false
   },
   "stats": {
-    "commandsUsed": 8820
+    "commandsUsed": 8821
   }
 }
