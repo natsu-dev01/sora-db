@@ -24,7 +24,7 @@
     "rules": "",
     "welcome": true,
     "bye": false,
-    "antilink": false,
+    "antilink": true,
     "antiCall": false,
     "antiCallSet": false,
     "deleteGroupStatus": false,
@@ -40,7 +40,7 @@
     "market": [],
     "jid": "120363413374922544@g.us",
     "createdAt": 1794831825254,
-    "updatedAt": 1796358893105
+    "updatedAt": 1796435683457
   },
   "120363432310142560@g.us": {
     "warns": {},
