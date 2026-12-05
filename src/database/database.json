@@ -96,7 +96,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287891296,
-      "updatedAt": 1796430112519,
+      "updatedAt": 1796430175547,
       "lastWork": 1795818503219,
       "lastFish": 1795495994682,
       "lastMine": 1795818499375,
@@ -33031,6 +33031,52 @@
       "registered": false,
       "createdAt": 1796428130143,
       "updatedAt": 1796428130143
+    },
+    "233930024345808@lid": {
+      "jid": "233930024345808@lid",
+      "name": "Dominic",
+      "coins": 0,
+      "bank": 0,
+      "xp": 0,
+      "level": 1,
+      "lastDaily": 0,
+      "dailyStreak": 0,
+      "bestStreak": 0,
+      "streakShields": 0,
+      "missions": null,
+      "lastChest": 0,
+      "lastInterest": 0,
+      "inventory": [],
+      "characters": [],
+      "stocks": {},
+      "farm": null,
+      "businesses": {},
+      "insuranceUntil": 0,
+      "lastTrivia": 0,
+      "lastMemoria": 0,
+      "lastBingo": 0,
+      "lastRusa": 0,
+      "lastAhorcado": 0,
+      "lastTres": 0,
+      "lastAdivina": 0,
+      "lastMayor": 0,
+      "lastMazmorra": 0,
+      "lastPenales": 0,
+      "lastTesoro": 0,
+      "birthday": "",
+      "pet": null,
+      "loanPrincipal": 0,
+      "loanDebt": 0,
+      "loanDue": 0,
+      "premium": false,
+      "premiumSince": 0,
+      "premiumUntil": 0,
+      "creditCard": false,
+      "creditLimit": 0,
+      "creditDebt": 0,
+      "registered": false,
+      "createdAt": 1796430133003,
+      "updatedAt": 1796430133003
     }
   },
   "settings": {
@@ -33048,32 +33094,6 @@
       }
     },
     "moderationLog": [
-      {
-        "at": 1796161390092,
-        "chat": "120363432310142560@g.us",
-        "sender": "276995896258574@lid",
-        "action": "ban",
-        "target": "235790047178817@lid",
-        "reason": "jadibot"
-      },
-      {
-        "at": 1796161880535,
-        "chat": "120363432310142560@g.us",
-        "sender": "276995896258574@lid",
-        "action": "protect:blocked",
-        "command": "borrar",
-        "target": "25276721410162@lid",
-        "reason": "el bot"
-      },
-      {
-        "at": 1796161993569,
-        "chat": "120363432310142560@g.us",
-        "sender": "276995896258574@lid",
-        "action": "protect:blocked",
-        "command": "borrar",
-        "target": "25276721410162@lid",
-        "reason": "el bot"
-      },
       {
         "at": 1796162013556,
         "chat": "120363432310142560@g.us",
@@ -33838,6 +33858,30 @@
         "action": "subbot:command",
         "command": "jadibot",
         "sub": "generar"
+      },
+      {
+        "at": 1796430132296,
+        "chat": "120363432310142560@g.us",
+        "sender": "276995896258574@lid",
+        "action": "subbot:command",
+        "command": "bots",
+        "sub": ""
+      },
+      {
+        "at": 1796430133003,
+        "chat": "120363432310142560@g.us",
+        "sender": "233930024345808@lid",
+        "action": "subbot:command",
+        "command": "jadibot",
+        "sub": "generar"
+      },
+      {
+        "at": 1796430175547,
+        "chat": "120363432310142560@g.us",
+        "sender": "276995896258574@lid",
+        "action": "subbot:command",
+        "command": "bots",
+        "sub": ""
       }
     ],
     "prefixes": null,
@@ -33931,6 +33975,6 @@
     "maintenance": false
   },
   "stats": {
-    "commandsUsed": 8089
+    "commandsUsed": 8093
   }
 }
