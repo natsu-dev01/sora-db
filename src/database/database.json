@@ -33229,16 +33229,20 @@
         "imageUrl": "https://nekos.best/api/v2/waifu/136904c0-108b-4993-b83b-6016f33c5301.png",
         "claimedBy": null,
         "expiresAt": 1796089535272
+      },
+      "120363413074630118@g.us": {
+        "id": "1796431435837-28181",
+        "name": "Takumi",
+        "category": "Original",
+        "rarity": "Común",
+        "rarityEmoji": "⚪",
+        "value": 100,
+        "imageUrl": "https://nekos.best/api/v2/waifu/35a2a359-dcfa-4373-8fbb-26ecd7213a7d.png",
+        "claimedBy": null,
+        "expiresAt": 1796432036371
       }
     },
     "moderationLog": [
-      {
-        "at": 1796253907487,
-        "chat": "125443260858546@lid",
-        "action": "call:block:private",
-        "target": "125443260858546@lid",
-        "reason": "antillamadas-privado"
-      },
       {
         "at": 1796254720669,
         "chat": "120363432630962639@g.us",
@@ -34020,6 +34024,14 @@
         "action": "subbot:command",
         "command": "bots",
         "sub": ""
+      },
+      {
+        "at": 1796431447664,
+        "chat": "120363405079498012@g.us",
+        "sender": "78181927239900@lid",
+        "action": "subbot:command",
+        "command": "jadibot",
+        "sub": "generar"
       }
     ],
     "prefixes": null,
@@ -34113,6 +34125,6 @@
     "maintenance": false
   },
   "stats": {
-    "commandsUsed": 8142
+    "commandsUsed": 8146
   }
 }
