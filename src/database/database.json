@@ -35204,6 +35204,52 @@
       "registered": false,
       "createdAt": 1796510312229,
       "updatedAt": 1796510312229
+    },
+    "50092874719421@lid": {
+      "jid": "50092874719421@lid",
+      "name": "鬒ؚۣؖ    © KIM .   ۜ   ㉫ۖ",
+      "coins": 0,
+      "bank": 0,
+      "xp": 0,
+      "level": 1,
+      "lastDaily": 0,
+      "dailyStreak": 0,
+      "bestStreak": 0,
+      "streakShields": 0,
+      "missions": null,
+      "lastChest": 0,
+      "lastInterest": 0,
+      "inventory": [],
+      "characters": [],
+      "stocks": {},
+      "farm": null,
+      "businesses": {},
+      "insuranceUntil": 0,
+      "lastTrivia": 0,
+      "lastMemoria": 0,
+      "lastBingo": 0,
+      "lastRusa": 0,
+      "lastAhorcado": 0,
+      "lastTres": 0,
+      "lastAdivina": 0,
+      "lastMayor": 0,
+      "lastMazmorra": 0,
+      "lastPenales": 0,
+      "lastTesoro": 0,
+      "birthday": "",
+      "pet": null,
+      "loanPrincipal": 0,
+      "loanDebt": 0,
+      "loanDue": 0,
+      "premium": false,
+      "premiumSince": 0,
+      "premiumUntil": 0,
+      "creditCard": false,
+      "creditLimit": 0,
+      "creditDebt": 0,
+      "registered": false,
+      "createdAt": 1796510968411,
+      "updatedAt": 1796510968412
     }
   },
   "settings": {
@@ -35243,14 +35289,6 @@
       }
     },
     "moderationLog": [
-      {
-        "at": 1796430304295,
-        "chat": "120363432310142560@g.us",
-        "sender": "158261374382123@lid",
-        "action": "subbot:command",
-        "command": "bots",
-        "sub": ""
-      },
       {
         "at": 1796430338612,
         "chat": "120363432310142560@g.us",
@@ -36039,6 +36077,14 @@
         "action": "subbot:command",
         "command": "bots",
         "sub": ""
+      },
+      {
+        "at": 1796510968413,
+        "chat": "120363432310142560@g.us",
+        "sender": "50092874719421@lid",
+        "action": "subbot:command",
+        "command": "jadibot",
+        "sub": "generar"
       }
     ],
     "prefixes": null,
@@ -36153,6 +36199,6 @@
     "ownerAiEnabled": false
   },
   "stats": {
-    "commandsUsed": 8813
+    "commandsUsed": 8816
   }
 }
