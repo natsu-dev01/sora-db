@@ -96,7 +96,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287891296,
-      "updatedAt": 1796487131481,
+      "updatedAt": 1796487174192,
       "lastWork": 1795818503219,
       "lastFish": 1795495994682,
       "lastMine": 1795818499375,
@@ -34238,6 +34238,52 @@
       "registered": false,
       "createdAt": 1796485482984,
       "updatedAt": 1796485482984
+    },
+    "187720773152884@lid": {
+      "jid": "187720773152884@lid",
+      "name": "ivanluka",
+      "coins": 0,
+      "bank": 0,
+      "xp": 0,
+      "level": 1,
+      "lastDaily": 0,
+      "dailyStreak": 0,
+      "bestStreak": 0,
+      "streakShields": 0,
+      "missions": null,
+      "lastChest": 0,
+      "lastInterest": 0,
+      "inventory": [],
+      "characters": [],
+      "stocks": {},
+      "farm": null,
+      "businesses": {},
+      "insuranceUntil": 0,
+      "lastTrivia": 0,
+      "lastMemoria": 0,
+      "lastBingo": 0,
+      "lastRusa": 0,
+      "lastAhorcado": 0,
+      "lastTres": 0,
+      "lastAdivina": 0,
+      "lastMayor": 0,
+      "lastMazmorra": 0,
+      "lastPenales": 0,
+      "lastTesoro": 0,
+      "birthday": "",
+      "pet": null,
+      "loanPrincipal": 0,
+      "loanDebt": 0,
+      "loanDue": 0,
+      "premium": false,
+      "premiumSince": 0,
+      "premiumUntil": 0,
+      "creditCard": false,
+      "creditLimit": 0,
+      "creditDebt": 0,
+      "registered": false,
+      "createdAt": 1796487165217,
+      "updatedAt": 1796487165217
     }
   },
   "settings": {
@@ -34277,13 +34323,6 @@
       }
     },
     "moderationLog": [
-      {
-        "at": 1796417487298,
-        "chat": "120363415032484565@g.us",
-        "sender": "223506490982552@lid",
-        "action": "kick",
-        "target": "266524346585174@lid"
-      },
       {
         "at": 1796421114143,
         "chat": "120363415032484565@g.us",
@@ -35065,6 +35104,14 @@
         "action": "subbot:command",
         "command": "bots",
         "sub": ""
+      },
+      {
+        "at": 1796487174192,
+        "chat": "276995896258574@lid",
+        "sender": "276995896258574@lid",
+        "action": "subbot:command",
+        "command": "bots",
+        "sub": ""
       }
     ],
     "prefixes": null,
@@ -35179,6 +35226,6 @@
     "ownerAiEnabled": false
   },
   "stats": {
-    "commandsUsed": 8562
+    "commandsUsed": 8564
   }
 }
