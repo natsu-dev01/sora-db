@@ -33233,13 +33233,6 @@
     },
     "moderationLog": [
       {
-        "at": 1796172401785,
-        "chat": "5212225138390@s.whatsapp.net",
-        "action": "call:block:private",
-        "target": "5212225138390@s.whatsapp.net",
-        "reason": "antillamadas-privado"
-      },
-      {
         "at": 1796173451770,
         "chat": "120363409779923127@g.us",
         "sender": "184782981984337@lid",
@@ -34017,6 +34010,14 @@
         "action": "subbot:command",
         "command": "bots",
         "sub": ""
+      },
+      {
+        "at": 1796431110622,
+        "chat": "120363414510104617@g.us",
+        "sender": "78181927239900@lid",
+        "action": "subbot:command",
+        "command": "jadibot",
+        "sub": "generar"
       }
     ],
     "prefixes": null,
@@ -34110,6 +34111,6 @@
     "maintenance": false
   },
   "stats": {
-    "commandsUsed": 8128
+    "commandsUsed": 8129
   }
 }
