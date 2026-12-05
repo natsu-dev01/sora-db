@@ -34217,6 +34217,17 @@
         "imageUrl": "https://nekos.best/api/v2/waifu/35a2a359-dcfa-4373-8fbb-26ecd7213a7d.png",
         "claimedBy": null,
         "expiresAt": 1796432036371
+      },
+      "120363411681667668@g.us": {
+        "id": "1796480314990-2506",
+        "name": "Yui",
+        "category": "Original",
+        "rarity": "Común",
+        "rarityEmoji": "⚪",
+        "value": 100,
+        "imageUrl": "https://nekos.best/api/v2/waifu/4657aad5-28f0-4887-a4f9-2729bebac314.png",
+        "claimedBy": null,
+        "expiresAt": 1796480916423
       }
     },
     "moderationLog": [
@@ -35123,6 +35134,6 @@
     "ownerAiEnabled": false
   },
   "stats": {
-    "commandsUsed": 8480
+    "commandsUsed": 8481
   }
 }
