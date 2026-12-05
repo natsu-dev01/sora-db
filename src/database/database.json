@@ -96,7 +96,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287891296,
-      "updatedAt": 1796431386214,
+      "updatedAt": 1796432614476,
       "lastWork": 1795818503219,
       "lastFish": 1795495994682,
       "lastMine": 1795818499375,
@@ -33290,13 +33290,6 @@
     },
     "moderationLog": [
       {
-        "at": 1796255225816,
-        "chat": "5219851335005@s.whatsapp.net",
-        "action": "call:block:private",
-        "target": "5219851335005@s.whatsapp.net",
-        "reason": "antillamadas-privado"
-      },
-      {
         "at": 1796339953914,
         "chat": "573174606155@s.whatsapp.net",
         "action": "call:block:private",
@@ -34077,6 +34070,14 @@
         "action": "subbot:command",
         "command": "jadibot",
         "sub": "generar"
+      },
+      {
+        "at": 1796432614476,
+        "chat": "120363432310142560@g.us",
+        "sender": "276995896258574@lid",
+        "action": "subbot:command",
+        "command": "bots",
+        "sub": ""
       }
     ],
     "prefixes": null,
@@ -34170,6 +34171,6 @@
     "maintenance": false
   },
   "stats": {
-    "commandsUsed": 8166
+    "commandsUsed": 8168
   }
 }
