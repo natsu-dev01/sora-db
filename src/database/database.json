@@ -96,7 +96,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287891296,
-      "updatedAt": 1796443656758,
+      "updatedAt": 1796443713510,
       "lastWork": 1795818503219,
       "lastFish": 1795495994682,
       "lastMine": 1795818499375,
@@ -34037,29 +34037,6 @@
     },
     "moderationLog": [
       {
-        "at": 1796360050949,
-        "chat": "120363432310142560@g.us",
-        "sender": "276995896258574@lid",
-        "action": "subbot:command",
-        "command": "bots",
-        "sub": ""
-      },
-      {
-        "at": 1796360268720,
-        "chat": "120363432310142560@g.us",
-        "sender": "276995896258574@lid",
-        "action": "owner:command",
-        "command": "reiniciar"
-      },
-      {
-        "at": 1796360442636,
-        "chat": "120363432310142560@g.us",
-        "sender": "276995896258574@lid",
-        "action": "subbot:command",
-        "command": "bots",
-        "sub": ""
-      },
-      {
         "at": 1796360764717,
         "chat": "120363432310142560@g.us",
         "sender": "276995896258574@lid",
@@ -34830,6 +34807,27 @@
         "sender": "276995896258574@lid",
         "action": "owner:command",
         "command": "ownerai"
+      },
+      {
+        "at": 1796443681272,
+        "chat": "276995896258574@lid",
+        "sender": "276995896258574@lid",
+        "action": "owner:command",
+        "command": "ownerai"
+      },
+      {
+        "at": 1796443705791,
+        "chat": "276995896258574@lid",
+        "sender": "276995896258574@lid",
+        "action": "owner:command",
+        "command": "ownerai"
+      },
+      {
+        "at": 1796443713524,
+        "chat": "276995896258574@lid",
+        "sender": "276995896258574@lid",
+        "action": "owner:command",
+        "command": "ownerai"
       }
     ],
     "prefixes": null,
@@ -34920,9 +34918,10 @@
         "motivo": "llamada-privado"
       }
     ],
-    "maintenance": false
+    "maintenance": false,
+    "ownerAiEnabled": true
   },
   "stats": {
-    "commandsUsed": 8387
+    "commandsUsed": 8390
   }
 }
