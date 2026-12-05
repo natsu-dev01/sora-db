@@ -33485,21 +33485,6 @@
     },
     "moderationLog": [
       {
-        "at": 1796339953914,
-        "chat": "573174606155@s.whatsapp.net",
-        "action": "call:block:private",
-        "target": "573174606155@s.whatsapp.net",
-        "reason": "antillamadas-privado"
-      },
-      {
-        "at": 1796340266418,
-        "chat": "120363432310142560@g.us",
-        "sender": "129721484488956@lid",
-        "action": "subbot:command",
-        "command": "jadibot",
-        "sub": "generar"
-      },
-      {
         "at": 1796342038686,
         "chat": "120363432630962639@g.us",
         "sender": "60069865595077@lid",
@@ -34273,6 +34258,22 @@
         "action": "subbot:command",
         "command": "bots",
         "sub": ""
+      },
+      {
+        "at": 1796434679704,
+        "chat": "120363432310142560@g.us",
+        "sender": "158261374382123@lid",
+        "action": "subbot:command",
+        "command": "jadibot",
+        "sub": "generar"
+      },
+      {
+        "at": 1796434700727,
+        "chat": "120363432310142560@g.us",
+        "sender": "158261374382123@lid",
+        "action": "subbot:command",
+        "command": "jadibot",
+        "sub": "generar"
       }
     ],
     "prefixes": null,
@@ -34366,6 +34367,6 @@
     "maintenance": false
   },
   "stats": {
-    "commandsUsed": 8208
+    "commandsUsed": 8211
   }
 }
