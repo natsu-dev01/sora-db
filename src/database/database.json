@@ -27329,9 +27329,9 @@
     "94245104963627@lid": {
       "jid": "94245104963627@lid",
       "name": "Jeronnimo ruiz farfan🥋",
-      "coins": 0,
+      "coins": 140,
       "bank": 0,
-      "xp": 0,
+      "xp": 11,
       "level": 1,
       "lastDaily": 0,
       "dailyStreak": 0,
@@ -27370,7 +27370,8 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1796141381705,
-      "updatedAt": 1796141381705
+      "updatedAt": 1796586714978,
+      "lastWork": 1796586714977
     },
     "40523737890846@lid": {
       "jid": "40523737890846@lid",
@@ -29169,7 +29170,7 @@
     },
     "257685924671656@lid": {
       "jid": "257685924671656@lid",
-      "name": "",
+      "name": "Juanpa",
       "coins": 0,
       "bank": 0,
       "xp": 0,
@@ -29211,7 +29212,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1796256216962,
-      "updatedAt": 1796256216962
+      "updatedAt": 1796586699394
     },
     "241472255353042@lid": {
       "jid": "241472255353042@lid",
@@ -38316,6 +38317,6 @@
     "ownerAiEnabled": false
   },
   "stats": {
-    "commandsUsed": 9507
+    "commandsUsed": 9510
   }
 }
