@@ -35945,9 +35945,9 @@
     "163763261022452@lid": {
       "jid": "163763261022452@lid",
       "name": "✟✞",
-      "coins": 0,
+      "coins": 158,
       "bank": 0,
-      "xp": 0,
+      "xp": 13,
       "level": 1,
       "lastDaily": 0,
       "dailyStreak": 0,
@@ -35957,7 +35957,17 @@
       "lastChest": 0,
       "lastInterest": 0,
       "inventory": [],
-      "characters": [],
+      "characters": [
+        {
+          "id": "1796527386690-73602",
+          "name": "Hina",
+          "category": "Anime",
+          "rarity": "Común",
+          "value": 100,
+          "imageUrl": "https://nekos.best/api/v2/waifu/80a146b4-83e4-4a0b-9afb-83562ce0c7e8.png",
+          "claimedAt": 1796527396749
+        }
+      ],
       "stocks": {},
       "farm": null,
       "businesses": {},
@@ -35986,7 +35996,8 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1796527094821,
-      "updatedAt": 1796527094821
+      "updatedAt": 1796527396749,
+      "lastWork": 1796527380276
     }
   },
   "settings": {
@@ -36014,15 +36025,15 @@
         "expiresAt": 1796432036371
       },
       "120363411681667668@g.us": {
-        "id": "1796480314990-2506",
-        "name": "Yui",
+        "id": "1796527418636-82560",
+        "name": "Mai",
         "category": "Original",
         "rarity": "Común",
         "rarityEmoji": "⚪",
         "value": 100,
-        "imageUrl": "https://nekos.best/api/v2/waifu/4657aad5-28f0-4887-a4f9-2729bebac314.png",
+        "imageUrl": "https://nekos.best/api/v2/waifu/1ad29e4d-450c-49d6-9d39-039e622a8888.png",
         "claimedBy": null,
-        "expiresAt": 1796480916423
+        "expiresAt": 1796528019073
       }
     },
     "moderationLog": [
@@ -36937,6 +36948,6 @@
     "ownerAiEnabled": false
   },
   "stats": {
-    "commandsUsed": 8988
+    "commandsUsed": 8996
   }
 }
