@@ -8600,7 +8600,13 @@
       "dailyStreak": 0,
       "bestStreak": 0,
       "streakShields": 0,
-      "missions": null,
+      "missions": {
+        "date": "2026-12-06",
+        "progress": {
+          "sticker": 1
+        },
+        "claimed": {}
+      },
       "lastChest": 0,
       "lastInterest": 0,
       "inventory": [],
@@ -8633,7 +8639,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795723180358,
-      "updatedAt": 1795723180358
+      "updatedAt": 1796594241044
     },
     "191934253559915@lid": {
       "jid": "191934253559915@lid",
