@@ -35945,7 +35945,7 @@
     "163763261022452@lid": {
       "jid": "163763261022452@lid",
       "name": "✟✞",
-      "coins": 158,
+      "coins": 183,
       "bank": 0,
       "xp": 13,
       "level": 1,
@@ -35966,6 +35966,15 @@
           "value": 100,
           "imageUrl": "https://nekos.best/api/v2/waifu/80a146b4-83e4-4a0b-9afb-83562ce0c7e8.png",
           "claimedAt": 1796527396749
+        },
+        {
+          "id": "1796527418636-82560",
+          "name": "Mai",
+          "category": "Original",
+          "rarity": "Común",
+          "value": 100,
+          "imageUrl": "https://nekos.best/api/v2/waifu/1ad29e4d-450c-49d6-9d39-039e622a8888.png",
+          "claimedAt": 1796527431456
         }
       ],
       "stocks": {},
@@ -35996,7 +36005,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1796527094821,
-      "updatedAt": 1796527396749,
+      "updatedAt": 1796527431456,
       "lastWork": 1796527380276
     }
   },
@@ -36023,17 +36032,6 @@
         "imageUrl": "https://nekos.best/api/v2/waifu/35a2a359-dcfa-4373-8fbb-26ecd7213a7d.png",
         "claimedBy": null,
         "expiresAt": 1796432036371
-      },
-      "120363411681667668@g.us": {
-        "id": "1796527418636-82560",
-        "name": "Mai",
-        "category": "Original",
-        "rarity": "Común",
-        "rarityEmoji": "⚪",
-        "value": 100,
-        "imageUrl": "https://nekos.best/api/v2/waifu/1ad29e4d-450c-49d6-9d39-039e622a8888.png",
-        "claimedBy": null,
-        "expiresAt": 1796528019073
       }
     },
     "moderationLog": [
@@ -36948,6 +36946,6 @@
     "ownerAiEnabled": false
   },
   "stats": {
-    "commandsUsed": 8996
+    "commandsUsed": 9001
   }
 }
