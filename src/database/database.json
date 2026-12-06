@@ -36831,15 +36831,15 @@
         "expiresAt": 1796432036371
       },
       "120363411681667668@g.us": {
-        "id": "1796564329698-11381",
-        "name": "Hiro",
-        "category": "Vocaloid",
+        "id": "1796570032960-2497",
+        "name": "Yui",
+        "category": "Manga",
         "rarity": "Común",
         "rarityEmoji": "⚪",
         "value": 100,
-        "imageUrl": "https://nekos.best/api/v2/waifu/9be3d21f-3636-4c19-8da7-3ce278111c0d.png",
+        "imageUrl": "https://nekos.best/api/v2/waifu/d26b043c-a0e8-4f49-b729-6d3183fe0135.png",
         "claimedBy": null,
-        "expiresAt": 1796564930946
+        "expiresAt": 1796570633674
       }
     },
     "moderationLog": [
@@ -37787,6 +37787,6 @@
     "ownerAiEnabled": false
   },
   "stats": {
-    "commandsUsed": 9239
+    "commandsUsed": 9240
   }
 }
