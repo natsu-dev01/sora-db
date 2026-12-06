@@ -35945,7 +35945,7 @@
     "163763261022452@lid": {
       "jid": "163763261022452@lid",
       "name": "✟✞",
-      "coins": 183,
+      "coins": 208,
       "bank": 0,
       "xp": 13,
       "level": 1,
@@ -35975,6 +35975,15 @@
           "value": 100,
           "imageUrl": "https://nekos.best/api/v2/waifu/1ad29e4d-450c-49d6-9d39-039e622a8888.png",
           "claimedAt": 1796527431456
+        },
+        {
+          "id": "1796527505414-24056",
+          "name": "Riku",
+          "category": "Juego",
+          "rarity": "Común",
+          "value": 100,
+          "imageUrl": "https://nekos.best/api/v2/waifu/fb3c68dd-93ee-4870-8eff-55ae895e21c5.png",
+          "claimedAt": 1796527527744
         }
       ],
       "stocks": {},
@@ -36005,7 +36014,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1796527094821,
-      "updatedAt": 1796527431456,
+      "updatedAt": 1796527527744,
       "lastWork": 1796527380276
     }
   },
@@ -36946,6 +36955,6 @@
     "ownerAiEnabled": false
   },
   "stats": {
-    "commandsUsed": 9001
+    "commandsUsed": 9005
   }
 }
