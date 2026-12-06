@@ -23559,7 +23559,13 @@
       "dailyStreak": 0,
       "bestStreak": 0,
       "streakShields": 0,
-      "missions": null,
+      "missions": {
+        "date": "2026-12-06",
+        "progress": {
+          "sticker": 1
+        },
+        "claimed": {}
+      },
       "lastChest": 0,
       "lastInterest": 0,
       "inventory": [],
@@ -23592,7 +23598,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1796061678484,
-      "updatedAt": 1796061678484
+      "updatedAt": 1796583071911
     },
     "222415586095320@lid": {
       "jid": "222415586095320@lid",
@@ -38157,6 +38163,6 @@
     "ownerAiEnabled": true
   },
   "stats": {
-    "commandsUsed": 9446
+    "commandsUsed": 9447
   }
 }
