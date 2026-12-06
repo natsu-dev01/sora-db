@@ -96,7 +96,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287891296,
-      "updatedAt": 1796533408876,
+      "updatedAt": 1796533479084,
       "lastWork": 1795818503219,
       "lastFish": 1795495994682,
       "lastMine": 1795818499375,
@@ -36459,30 +36459,6 @@
     },
     "moderationLog": [
       {
-        "at": 1796430901002,
-        "chat": "120363414510104617@g.us",
-        "sender": "78181927239900@lid",
-        "action": "subbot:command",
-        "command": "jadibot",
-        "sub": "generar"
-      },
-      {
-        "at": 1796430907412,
-        "chat": "120363431004474335@g.us",
-        "sender": "233930024345808@lid",
-        "action": "owner:blocked",
-        "command": "diceñobot",
-        "reason": "comando exclusivo del creador"
-      },
-      {
-        "at": 1796430936530,
-        "chat": "120363432310142560@g.us",
-        "sender": "276995896258574@lid",
-        "action": "subbot:command",
-        "command": "bots",
-        "sub": ""
-      },
-      {
         "at": 1796431110622,
         "chat": "120363414510104617@g.us",
         "sender": "78181927239900@lid",
@@ -37253,6 +37229,30 @@
         "action": "subbot:command",
         "command": "bots",
         "sub": ""
+      },
+      {
+        "at": 1796533433909,
+        "chat": "120363432310142560@g.us",
+        "sender": "276995896258574@lid",
+        "action": "ban",
+        "target": "32186870812855@lid",
+        "reason": ""
+      },
+      {
+        "at": 1796533468620,
+        "chat": "120363432310142560@g.us",
+        "sender": "276995896258574@lid",
+        "action": "ban",
+        "target": "262779655188647@lid",
+        "reason": ""
+      },
+      {
+        "at": 1796533479085,
+        "chat": "120363432310142560@g.us",
+        "sender": "276995896258574@lid",
+        "action": "ban",
+        "target": "108366370189346@lid",
+        "reason": ""
       }
     ],
     "prefixes": null,
@@ -37377,6 +37377,6 @@
     "ownerAiEnabled": false
   },
   "stats": {
-    "commandsUsed": 9103
+    "commandsUsed": 9107
   }
 }
