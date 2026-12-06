@@ -12407,7 +12407,13 @@
       "dailyStreak": 0,
       "bestStreak": 0,
       "streakShields": 0,
-      "missions": null,
+      "missions": {
+        "date": "2026-12-06",
+        "progress": {
+          "sticker": 1
+        },
+        "claimed": {}
+      },
       "lastChest": 0,
       "lastInterest": 0,
       "inventory": [],
@@ -12440,7 +12446,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795790466339,
-      "updatedAt": 1795790466339
+      "updatedAt": 1796598893057
     },
     "186423508480000@lid": {
       "jid": "186423508480000@lid",
@@ -37991,6 +37997,52 @@
       "registered": false,
       "createdAt": 1796596195442,
       "updatedAt": 1796596195442
+    },
+    "21810498248708@lid": {
+      "jid": "21810498248708@lid",
+      "name": "⏤͟͟͞͞𝘼𝙇𝙀𝙅𝘼𝙉𝘿𝙍𝙊​᭄",
+      "coins": 0,
+      "bank": 0,
+      "xp": 0,
+      "level": 1,
+      "lastDaily": 0,
+      "dailyStreak": 0,
+      "bestStreak": 0,
+      "streakShields": 0,
+      "missions": null,
+      "lastChest": 0,
+      "lastInterest": 0,
+      "inventory": [],
+      "characters": [],
+      "stocks": {},
+      "farm": null,
+      "businesses": {},
+      "insuranceUntil": 0,
+      "lastTrivia": 0,
+      "lastMemoria": 0,
+      "lastBingo": 0,
+      "lastRusa": 0,
+      "lastAhorcado": 0,
+      "lastTres": 0,
+      "lastAdivina": 0,
+      "lastMayor": 0,
+      "lastMazmorra": 0,
+      "lastPenales": 0,
+      "lastTesoro": 0,
+      "birthday": "",
+      "pet": null,
+      "loanPrincipal": 0,
+      "loanDebt": 0,
+      "loanDue": 0,
+      "premium": false,
+      "premiumSince": 0,
+      "premiumUntil": 0,
+      "creditCard": false,
+      "creditLimit": 0,
+      "creditDebt": 0,
+      "registered": false,
+      "createdAt": 1796598910588,
+      "updatedAt": 1796598910588
     }
   },
   "settings": {
@@ -38030,14 +38082,6 @@
       }
     },
     "moderationLog": [
-      {
-        "at": 1796588024883,
-        "chat": "120363432685956104@g.us",
-        "sender": "194265716125714@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
       {
         "at": 1796588032385,
         "chat": "120363432685956104@g.us",
@@ -38823,6 +38867,14 @@
         "action": "ownerai:denied",
         "command": "ia",
         "reason": "el remitente no es el owner"
+      },
+      {
+        "at": 1796598901257,
+        "chat": "120363432630962639@g.us",
+        "sender": "277682654851196@lid",
+        "action": "ownerai:denied",
+        "command": "ia",
+        "reason": "el remitente no es el owner"
       }
     ],
     "prefixes": null,
@@ -39007,6 +39059,6 @@
     "ownerAiEnabled": false
   },
   "stats": {
-    "commandsUsed": 9740
+    "commandsUsed": 9742
   }
 }
