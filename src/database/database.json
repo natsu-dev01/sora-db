@@ -35945,9 +35945,9 @@
     "163763261022452@lid": {
       "jid": "163763261022452@lid",
       "name": "✟✞",
-      "coins": 208,
+      "coins": 405,
       "bank": 0,
-      "xp": 13,
+      "xp": 23,
       "level": 1,
       "lastDaily": 0,
       "dailyStreak": 0,
@@ -36014,8 +36014,54 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1796527094821,
-      "updatedAt": 1796527527744,
-      "lastWork": 1796527380276
+      "updatedAt": 1796527684798,
+      "lastWork": 1796527684797
+    },
+    "173697285517409@lid": {
+      "jid": "173697285517409@lid",
+      "name": ".",
+      "coins": 0,
+      "bank": 0,
+      "xp": 0,
+      "level": 1,
+      "lastDaily": 0,
+      "dailyStreak": 0,
+      "bestStreak": 0,
+      "streakShields": 0,
+      "missions": null,
+      "lastChest": 0,
+      "lastInterest": 0,
+      "inventory": [],
+      "characters": [],
+      "stocks": {},
+      "farm": null,
+      "businesses": {},
+      "insuranceUntil": 0,
+      "lastTrivia": 0,
+      "lastMemoria": 0,
+      "lastBingo": 0,
+      "lastRusa": 0,
+      "lastAhorcado": 0,
+      "lastTres": 0,
+      "lastAdivina": 0,
+      "lastMayor": 0,
+      "lastMazmorra": 0,
+      "lastPenales": 0,
+      "lastTesoro": 0,
+      "birthday": "",
+      "pet": null,
+      "loanPrincipal": 0,
+      "loanDebt": 0,
+      "loanDue": 0,
+      "premium": false,
+      "premiumSince": 0,
+      "premiumUntil": 0,
+      "creditCard": false,
+      "creditLimit": 0,
+      "creditDebt": 0,
+      "registered": false,
+      "createdAt": 1796527644945,
+      "updatedAt": 1796527644945
     }
   },
   "settings": {
@@ -36044,14 +36090,6 @@
       }
     },
     "moderationLog": [
-      {
-        "at": 1796430646079,
-        "chat": "120363432310142560@g.us",
-        "sender": "158261374382123@lid",
-        "action": "subbot:command",
-        "command": "jadibot",
-        "sub": "generar"
-      },
       {
         "at": 1796430663382,
         "chat": "120363432310142560@g.us",
@@ -36841,6 +36879,14 @@
         "action": "subbot:command",
         "command": "jadibot",
         "sub": "generar"
+      },
+      {
+        "at": 1796527642715,
+        "chat": "120363432685956104@g.us",
+        "sender": "163763261022452@lid",
+        "action": "subbot:command",
+        "command": "jadibot",
+        "sub": "generar"
       }
     ],
     "prefixes": null,
@@ -36955,6 +37001,6 @@
     "ownerAiEnabled": false
   },
   "stats": {
-    "commandsUsed": 9007
+    "commandsUsed": 9012
   }
 }
