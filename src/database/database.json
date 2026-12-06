@@ -36597,15 +36597,6 @@
     },
     "moderationLog": [
       {
-        "at": 1796442439156,
-        "chat": "120363415032484565@g.us",
-        "sender": "119374740508769@lid",
-        "action": "protect:blocked",
-        "command": "expulsar",
-        "target": "145028445958355@lid",
-        "reason": "administrador del grupo"
-      },
-      {
         "at": 1796442500711,
         "chat": "120363415032484565@g.us",
         "sender": "119374740508769@lid",
@@ -37385,6 +37376,14 @@
         "action": "subbot:command",
         "command": "jadibot",
         "sub": "generar"
+      },
+      {
+        "at": 1796559256873,
+        "chat": "120363432310142560@g.us",
+        "sender": "206859164193018@lid",
+        "action": "ownerai:denied",
+        "command": "ia",
+        "reason": "el remitente no es el owner"
       }
     ],
     "prefixes": null,
