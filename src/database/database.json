@@ -36844,68 +36844,6 @@
     },
     "moderationLog": [
       {
-        "at": 1796445893396,
-        "chat": "276995896258574@lid",
-        "sender": "276995896258574@lid",
-        "action": "owner:command",
-        "command": "ownerai"
-      },
-      {
-        "at": 1796448663844,
-        "chat": "120363432630962639@g.us",
-        "sender": "223506490982552@lid",
-        "action": "warn",
-        "target": "277682654851196@lid",
-        "count": 1,
-        "reason": ""
-      },
-      {
-        "at": 1796449103309,
-        "chat": "120363432310142560@g.us",
-        "sender": "276995896258574@lid",
-        "action": "subbot:command",
-        "command": "bots",
-        "sub": ""
-      },
-      {
-        "at": 1796450934218,
-        "chat": "584220316019@s.whatsapp.net",
-        "action": "call:block:private",
-        "target": "584220316019@s.whatsapp.net",
-        "reason": "antillamadas-privado"
-      },
-      {
-        "at": 1796471552364,
-        "chat": "584161548462@s.whatsapp.net",
-        "action": "call:block:private",
-        "target": "584161548462@s.whatsapp.net",
-        "reason": "antillamadas-privado"
-      },
-      {
-        "at": 1796474070976,
-        "chat": "120363411681667668@g.us",
-        "sender": "135154584576058@lid",
-        "action": "subbot:command",
-        "command": "jadibot",
-        "sub": "generar"
-      },
-      {
-        "at": 1796474088995,
-        "chat": "120363411681667668@g.us",
-        "sender": "135154584576058@lid",
-        "action": "subbot:command",
-        "command": "jadibot",
-        "sub": "5804120204452"
-      },
-      {
-        "at": 1796477633878,
-        "chat": "120363432310142560@g.us",
-        "sender": "276995896258574@lid",
-        "action": "subbot:command",
-        "command": "bots",
-        "sub": ""
-      },
-      {
         "at": 1796478327195,
         "chat": "120363411681667668@g.us",
         "sender": "276995896258574@lid",
@@ -37626,6 +37564,70 @@
       },
       {
         "at": 1796569481167,
+        "chat": "120363432685956104@g.us",
+        "sender": "269307938402528@lid",
+        "action": "ownerai:denied",
+        "command": "ia",
+        "reason": "el remitente no es el owner"
+      },
+      {
+        "at": 1796569495577,
+        "chat": "120363432685956104@g.us",
+        "sender": "163763261022452@lid",
+        "action": "ownerai:denied",
+        "command": "ia",
+        "reason": "el remitente no es el owner"
+      },
+      {
+        "at": 1796569496163,
+        "chat": "120363432685956104@g.us",
+        "sender": "269307938402528@lid",
+        "action": "ownerai:denied",
+        "command": "ia",
+        "reason": "el remitente no es el owner"
+      },
+      {
+        "at": 1796569498073,
+        "chat": "120363432685956104@g.us",
+        "sender": "163763261022452@lid",
+        "action": "ownerai:denied",
+        "command": "ia",
+        "reason": "el remitente no es el owner"
+      },
+      {
+        "at": 1796569499842,
+        "chat": "120363432685956104@g.us",
+        "sender": "269307938402528@lid",
+        "action": "ownerai:denied",
+        "command": "ia",
+        "reason": "el remitente no es el owner"
+      },
+      {
+        "at": 1796569511437,
+        "chat": "120363432685956104@g.us",
+        "sender": "163763261022452@lid",
+        "action": "ownerai:denied",
+        "command": "ia",
+        "reason": "el remitente no es el owner"
+      },
+      {
+        "at": 1796569511922,
+        "chat": "120363432685956104@g.us",
+        "sender": "269307938402528@lid",
+        "action": "ownerai:denied",
+        "command": "ia",
+        "reason": "el remitente no es el owner"
+      },
+      {
+        "at": 1796569517201,
+        "chat": "120363432685956104@g.us",
+        "sender": "163763261022452@lid",
+        "action": "ownerai:denied",
+        "command": "ia",
+        "reason": "el remitente no es el owner"
+      },
+      {
+        "at": 1796569517614,
         "chat": "120363432685956104@g.us",
         "sender": "269307938402528@lid",
         "action": "ownerai:denied",
