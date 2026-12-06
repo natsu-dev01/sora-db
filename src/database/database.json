@@ -35941,6 +35941,52 @@
       "registered": false,
       "createdAt": 1796524750661,
       "updatedAt": 1796524750661
+    },
+    "163763261022452@lid": {
+      "jid": "163763261022452@lid",
+      "name": "✟✞",
+      "coins": 0,
+      "bank": 0,
+      "xp": 0,
+      "level": 1,
+      "lastDaily": 0,
+      "dailyStreak": 0,
+      "bestStreak": 0,
+      "streakShields": 0,
+      "missions": null,
+      "lastChest": 0,
+      "lastInterest": 0,
+      "inventory": [],
+      "characters": [],
+      "stocks": {},
+      "farm": null,
+      "businesses": {},
+      "insuranceUntil": 0,
+      "lastTrivia": 0,
+      "lastMemoria": 0,
+      "lastBingo": 0,
+      "lastRusa": 0,
+      "lastAhorcado": 0,
+      "lastTres": 0,
+      "lastAdivina": 0,
+      "lastMayor": 0,
+      "lastMazmorra": 0,
+      "lastPenales": 0,
+      "lastTesoro": 0,
+      "birthday": "",
+      "pet": null,
+      "loanPrincipal": 0,
+      "loanDebt": 0,
+      "loanDue": 0,
+      "premium": false,
+      "premiumSince": 0,
+      "premiumUntil": 0,
+      "creditCard": false,
+      "creditLimit": 0,
+      "creditDebt": 0,
+      "registered": false,
+      "createdAt": 1796527094821,
+      "updatedAt": 1796527094821
     }
   },
   "settings": {
@@ -35980,22 +36026,6 @@
       }
     },
     "moderationLog": [
-      {
-        "at": 1796430423251,
-        "chat": "120363432310142560@g.us",
-        "sender": "276995896258574@lid",
-        "action": "subbot:command",
-        "command": "bots",
-        "sub": ""
-      },
-      {
-        "at": 1796430630741,
-        "chat": "120363432310142560@g.us",
-        "sender": "158261374382123@lid",
-        "action": "subbot:command",
-        "command": "jadibot",
-        "sub": "generar"
-      },
       {
         "at": 1796430646079,
         "chat": "120363432310142560@g.us",
@@ -36777,6 +36807,22 @@
         "action": "owner:blocked",
         "command": "reiniciar",
         "reason": "comando exclusivo del creador"
+      },
+      {
+        "at": 1796527117161,
+        "chat": "120363411681667668@g.us",
+        "sender": "163763261022452@lid",
+        "action": "subbot:command",
+        "command": "jadibot",
+        "sub": "generar"
+      },
+      {
+        "at": 1796527138894,
+        "chat": "120363411681667668@g.us",
+        "sender": "151728880136410@lid",
+        "action": "subbot:command",
+        "command": "jadibot",
+        "sub": "generar"
       }
     ],
     "prefixes": null,
@@ -36891,6 +36937,6 @@
     "ownerAiEnabled": false
   },
   "stats": {
-    "commandsUsed": 8977
+    "commandsUsed": 8981
   }
 }
