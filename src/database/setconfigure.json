@@ -4001,7 +4001,7 @@
     "antiRaid": false,
     "filterWordsEnabled": false,
     "filterWords": [],
-    "muted": true,
+    "muted": false,
     "auction": null,
     "tournament": null,
     "giveaway": null,
@@ -4009,7 +4009,7 @@
     "market": [],
     "jid": "120363432685956104@g.us",
     "createdAt": 1796527285125,
-    "updatedAt": 1796588091016
+    "updatedAt": 1796588140939
   },
   "120363424428166650@g.us": {
     "warns": {},
