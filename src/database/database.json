@@ -37685,14 +37685,6 @@
     },
     "moderationLog": [
       {
-        "at": 1796576616931,
-        "chat": "120363432310142560@g.us",
-        "sender": "276995896258574@lid",
-        "action": "subbot:command",
-        "command": "jadibot",
-        "sub": "start"
-      },
-      {
         "at": 1796576630939,
         "chat": "120363432310142560@g.us",
         "sender": "276995896258574@lid",
@@ -38477,6 +38469,14 @@
         "action": "call:block:private",
         "target": "593988208965@s.whatsapp.net",
         "reason": "antillamadas-privado"
+      },
+      {
+        "at": 1796590836120,
+        "chat": "120363415032484565@g.us",
+        "sender": "121947207802958@lid",
+        "action": "ownerai:denied",
+        "command": "ia",
+        "reason": "el remitente no es el owner"
       }
     ],
     "prefixes": null,
