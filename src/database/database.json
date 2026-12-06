@@ -96,7 +96,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287891296,
-      "updatedAt": 1796543708945,
+      "updatedAt": 1796543794692,
       "lastWork": 1795818503219,
       "lastFish": 1795495994682,
       "lastMine": 1795818499375,
@@ -36597,29 +36597,6 @@
     },
     "moderationLog": [
       {
-        "at": 1796434700727,
-        "chat": "120363432310142560@g.us",
-        "sender": "158261374382123@lid",
-        "action": "subbot:command",
-        "command": "jadibot",
-        "sub": "generar"
-      },
-      {
-        "at": 1796434770405,
-        "chat": "120363432310142560@g.us",
-        "sender": "158261374382123@lid",
-        "action": "subbot:command",
-        "command": "jadibot",
-        "sub": "generar"
-      },
-      {
-        "at": 1796435429760,
-        "chat": "120363432630962639@g.us",
-        "sender": "60069865595077@lid",
-        "action": "kick",
-        "target": "176334613561370@lid"
-      },
-      {
         "at": 1796435654741,
         "chat": "120363413374922544@g.us",
         "sender": "276995896258574@lid",
@@ -37389,6 +37366,30 @@
         "action": "subbot:command",
         "command": "bots",
         "sub": ""
+      },
+      {
+        "at": 1796543760819,
+        "chat": "120363432310142560@g.us",
+        "sender": "276995896258574@lid",
+        "action": "subbot:command",
+        "command": "jadibot",
+        "sub": "51933914358"
+      },
+      {
+        "at": 1796543772217,
+        "chat": "120363432310142560@g.us",
+        "sender": "276995896258574@lid",
+        "action": "subbot:command",
+        "command": "bots",
+        "sub": ""
+      },
+      {
+        "at": 1796543794693,
+        "chat": "120363432310142560@g.us",
+        "sender": "276995896258574@lid",
+        "action": "subbot:command",
+        "command": "jadibot",
+        "sub": "stop"
       }
     ],
     "prefixes": null,
@@ -37513,6 +37514,6 @@
     "ownerAiEnabled": true
   },
   "stats": {
-    "commandsUsed": 9150
+    "commandsUsed": 9153
   }
 }
