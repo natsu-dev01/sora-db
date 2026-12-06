@@ -96,7 +96,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287891296,
-      "updatedAt": 1796544955849,
+      "updatedAt": 1796544983934,
       "lastWork": 1795818503219,
       "lastFish": 1795495994682,
       "lastMine": 1795818499375,
@@ -36597,46 +36597,6 @@
     },
     "moderationLog": [
       {
-        "at": 1796440576795,
-        "chat": "120363432310142560@g.us",
-        "sender": "158261374382123@lid",
-        "action": "subbot:command",
-        "command": "bots",
-        "sub": ""
-      },
-      {
-        "at": 1796440592579,
-        "chat": "120363432310142560@g.us",
-        "sender": "158261374382123@lid",
-        "action": "subbot:command",
-        "command": "jadibot",
-        "sub": "generar"
-      },
-      {
-        "at": 1796440620770,
-        "chat": "120363432310142560@g.us",
-        "sender": "108366370189346@lid",
-        "action": "subbot:command",
-        "command": "jadibot",
-        "sub": "generar"
-      },
-      {
-        "at": 1796440758821,
-        "chat": "120363432310142560@g.us",
-        "sender": "276995896258574@lid",
-        "action": "subbot:command",
-        "command": "bots",
-        "sub": ""
-      },
-      {
-        "at": 1796440791382,
-        "chat": "120363432310142560@g.us",
-        "sender": "108366370189346@lid",
-        "action": "subbot:command",
-        "command": "jadibot",
-        "sub": "generar"
-      },
-      {
         "at": 1796441560850,
         "chat": "120363415032484565@g.us",
         "sender": "145028445958355@lid",
@@ -37390,6 +37350,46 @@
         "sender": "276995896258574@lid",
         "action": "owner:command",
         "command": "reiniciar"
+      },
+      {
+        "at": 1796544983934,
+        "chat": "276995896258574@lid",
+        "sender": "276995896258574@lid",
+        "action": "subbot:command",
+        "command": "bots",
+        "sub": ""
+      },
+      {
+        "at": 1796545048185,
+        "chat": "276995896258574@lid",
+        "sender": "276995896258574@lid",
+        "action": "ownerai:command",
+        "command": "sistema",
+        "reason": "ejecutado (solo lectura)"
+      },
+      {
+        "at": 1796545060668,
+        "chat": "276995896258574@lid",
+        "sender": "276995896258574@lid",
+        "action": "ownerai:command",
+        "command": "disco",
+        "reason": "ejecutado (solo lectura)"
+      },
+      {
+        "at": 1796545082372,
+        "chat": "276995896258574@lid",
+        "sender": "276995896258574@lid",
+        "action": "ownerai:command",
+        "command": "pm2 status",
+        "reason": "ejecutado (solo lectura)"
+      },
+      {
+        "at": 1796545105963,
+        "chat": "276995896258574@lid",
+        "sender": "276995896258574@lid",
+        "action": "ownerai:command",
+        "command": "logs",
+        "reason": "ejecutado (solo lectura)"
       }
     ],
     "prefixes": null,
@@ -37514,6 +37514,6 @@
     "ownerAiEnabled": true
   },
   "stats": {
-    "commandsUsed": 9167
+    "commandsUsed": 9170
   }
 }
