@@ -96,7 +96,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287891296,
-      "updatedAt": 1796667055735,
+      "updatedAt": 1796668322506,
       "lastWork": 1795818503219,
       "lastFish": 1795495994682,
       "lastMine": 1795818499375,
@@ -39704,30 +39704,6 @@
     },
     "moderationLog": [
       {
-        "at": 1796616903887,
-        "chat": "120363436365409920@g.us",
-        "sender": "204977465225461@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
-      {
-        "at": 1796616934874,
-        "chat": "120363416247232640@g.us",
-        "sender": "135154584576058@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
-      {
-        "at": 1796617211281,
-        "chat": "120363431574246131@g.us",
-        "sender": "163763261022452@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
-      {
         "at": 1796617237362,
         "chat": "120363416840829207@g.us",
         "sender": "171026050744374@lid",
@@ -40499,6 +40475,28 @@
         "action": "ownerai:denied",
         "command": "ia",
         "reason": "el remitente no es el owner"
+      },
+      {
+        "at": 1796668322512,
+        "chat": "120363432310142560@g.us",
+        "sender": "276995896258574@lid",
+        "action": "ban",
+        "target": "277906362261655@lid",
+        "reason": ""
+      },
+      {
+        "at": 1796668333261,
+        "chat": "120363432310142560@g.us",
+        "sender": "277906362261655@lid",
+        "action": "antilink:expulsar",
+        "reason": "enlace no permitido"
+      },
+      {
+        "at": 1796668334448,
+        "chat": "120363432310142560@g.us",
+        "sender": "277906362261655@lid",
+        "action": "antilink:expulsar",
+        "reason": "enlace no permitido"
       }
     ],
     "prefixes": null,
@@ -40703,6 +40701,6 @@
     "ownerAiEnabled": false
   },
   "stats": {
-    "commandsUsed": 10334
+    "commandsUsed": 10335
   }
 }
