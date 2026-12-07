@@ -38139,9 +38139,9 @@
     "140128374751421@lid": {
       "jid": "140128374751421@lid",
       "name": "...",
-      "coins": 310,
+      "coins": 497,
       "bank": 0,
-      "xp": 10,
+      "xp": 28,
       "level": 1,
       "lastDaily": 1796601951081,
       "dailyStreak": 1,
@@ -38186,7 +38186,8 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1796601951081,
-      "updatedAt": 1796601951873
+      "updatedAt": 1796602585565,
+      "lastWork": 1796602585564
     },
     "153477200269490@lid": {
       "jid": "153477200269490@lid",
@@ -39295,6 +39296,6 @@
     "ownerAiEnabled": false
   },
   "stats": {
-    "commandsUsed": 9782
+    "commandsUsed": 9786
   }
 }
