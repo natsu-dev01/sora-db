@@ -39888,14 +39888,6 @@
     },
     "moderationLog": [
       {
-        "at": 1796618992216,
-        "chat": "120363436365409920@g.us",
-        "sender": "204977465225461@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
-      {
         "at": 1796619039792,
         "chat": "120363436365409920@g.us",
         "sender": "262779655188647@lid",
@@ -40684,10 +40676,27 @@
         "action": "ownerai:denied",
         "command": "ia",
         "reason": "el remitente no es el owner"
+      },
+      {
+        "at": 1796677521655,
+        "chat": "51952476957@s.whatsapp.net",
+        "action": "call:block:private",
+        "target": "51952476957@s.whatsapp.net",
+        "reason": "antillamadas-privado"
       }
     ],
     "prefixes": null,
     "blockedCallers": [
+      {
+        "jid": "244225446789296@lid",
+        "at": 1796677521654,
+        "motivo": "llamada-privado"
+      },
+      {
+        "jid": "51952476957@s.whatsapp.net",
+        "at": 1796677521654,
+        "motivo": "llamada-privado"
+      },
       {
         "jid": "166176747454703@lid",
         "at": 1796661426823,
