@@ -38377,7 +38377,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1796604430793,
-      "updatedAt": 1796607158574
+      "updatedAt": 1796607175085
     },
     "1292852314139@lid": {
       "jid": "1292852314139@lid",
@@ -38509,14 +38509,6 @@
       }
     },
     "moderationLog": [
-      {
-        "at": 1796595752553,
-        "chat": "120363413928885686@g.us",
-        "sender": "135154584576058@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
       {
         "at": 1796595764799,
         "chat": "120363413928885686@g.us",
@@ -39307,6 +39299,14 @@
         "action": "ownerai:denied",
         "command": "ia",
         "reason": "el remitente no es el owner"
+      },
+      {
+        "at": 1796607174180,
+        "chat": "120363413928885686@g.us",
+        "sender": "135154584576058@lid",
+        "action": "ownerai:denied",
+        "command": "ia",
+        "reason": "el remitente no es el owner"
       }
     ],
     "prefixes": null,
@@ -39491,6 +39491,6 @@
     "ownerAiEnabled": false
   },
   "stats": {
-    "commandsUsed": 9868
+    "commandsUsed": 9870
   }
 }
