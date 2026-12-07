@@ -39106,6 +39106,52 @@
       "registered": false,
       "createdAt": 1796617644854,
       "updatedAt": 1796617644854
+    },
+    "34502244069608@lid": {
+      "jid": "34502244069608@lid",
+      "name": "𝓔ᴍᴀɴᴜᴇʟ",
+      "coins": 0,
+      "bank": 0,
+      "xp": 0,
+      "level": 1,
+      "lastDaily": 0,
+      "dailyStreak": 0,
+      "bestStreak": 0,
+      "streakShields": 0,
+      "missions": null,
+      "lastChest": 0,
+      "lastInterest": 0,
+      "inventory": [],
+      "characters": [],
+      "stocks": {},
+      "farm": null,
+      "businesses": {},
+      "insuranceUntil": 0,
+      "lastTrivia": 0,
+      "lastMemoria": 0,
+      "lastBingo": 0,
+      "lastRusa": 0,
+      "lastAhorcado": 0,
+      "lastTres": 0,
+      "lastAdivina": 0,
+      "lastMayor": 0,
+      "lastMazmorra": 0,
+      "lastPenales": 0,
+      "lastTesoro": 0,
+      "birthday": "",
+      "pet": null,
+      "loanPrincipal": 0,
+      "loanDebt": 0,
+      "loanDue": 0,
+      "premium": false,
+      "premiumSince": 0,
+      "premiumUntil": 0,
+      "creditCard": false,
+      "creditLimit": 0,
+      "creditDebt": 0,
+      "registered": false,
+      "createdAt": 1796618949464,
+      "updatedAt": 1796618949464
     }
   },
   "settings": {
@@ -40137,6 +40183,6 @@
     "ownerAiEnabled": false
   },
   "stats": {
-    "commandsUsed": 10153
+    "commandsUsed": 10155
   }
 }
