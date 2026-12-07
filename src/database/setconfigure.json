@@ -5175,7 +5175,37 @@
     "updatedAt": 1796662580529
   },
   "120363042274724822@g.us": {
+    "warns": {},
+    "bans": [],
+    "warnLimit": 3,
+    "floodLimit": 8,
+    "raidLimit": 5,
+    "welcomeMsg": "",
+    "byeMsg": "",
+    "desc": "",
+    "rules": "",
+    "welcome": false,
+    "bye": false,
+    "antilink": false,
+    "antiCall": false,
+    "antiCallSet": false,
+    "deleteGroupStatus": false,
+    "antiFlood": false,
+    "antiRaid": false,
+    "filterWordsEnabled": false,
+    "filterWords": [],
+    "muted": false,
+    "auction": null,
+    "tournament": null,
+    "giveaway": null,
+    "prediction": null,
+    "market": [],
     "jid": "120363042274724822@g.us",
+    "createdAt": 1796662732729,
+    "updatedAt": 1796662732729
+  },
+  "120363413955265605@g.us": {
+    "jid": "120363413955265605@g.us",
     "welcome": false,
     "bye": false,
     "antilink": false,
@@ -5201,7 +5231,7 @@
     "giveaway": null,
     "prediction": null,
     "market": [],
-    "createdAt": 1796662732729,
-    "updatedAt": 1796662732729
+    "createdAt": 1796663917313,
+    "updatedAt": 1796663917313
   }
 }
