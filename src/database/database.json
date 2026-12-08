@@ -41102,22 +41102,6 @@
     },
     "moderationLog": [
       {
-        "at": 1796698084890,
-        "chat": "120363431774564544@g.us",
-        "sender": "228815120908379@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
-      {
-        "at": 1796698206521,
-        "chat": "120363431774564544@g.us",
-        "sender": "228815120908379@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
-      {
         "at": 1796698255161,
         "chat": "120363431774564544@g.us",
         "sender": "228815120908379@lid",
@@ -41899,6 +41883,22 @@
         "at": 1796761281343,
         "chat": "120363431774564544@g.us",
         "sender": "200811950919761@lid",
+        "action": "ownerai:denied",
+        "command": "ia",
+        "reason": "el remitente no es el owner"
+      },
+      {
+        "at": 1796761324501,
+        "chat": "120363415032484565@g.us",
+        "sender": "93454612832270@lid",
+        "action": "ownerai:denied",
+        "command": "ia",
+        "reason": "el remitente no es el owner"
+      },
+      {
+        "at": 1796761345091,
+        "chat": "120363431774564544@g.us",
+        "sender": "228815120908379@lid",
         "action": "ownerai:denied",
         "command": "ia",
         "reason": "el remitente no es el owner"
