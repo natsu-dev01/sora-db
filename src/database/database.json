@@ -954,9 +954,9 @@
     "92780537843749@lid": {
       "jid": "92780537843749@lid",
       "name": "-_-",
-      "coins": 882,
+      "coins": 1098,
       "bank": 0,
-      "xp": 116,
+      "xp": 131,
       "level": 2,
       "lastDaily": 0,
       "dailyStreak": 0,
@@ -995,7 +995,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795323990338,
-      "updatedAt": 1796766375212,
+      "updatedAt": 1796766680753,
       "lastRob": 1795564898929,
       "lastHunt": 1795564915325
     },
@@ -42124,6 +42124,6 @@
     "ownerAiEnabled": false
   },
   "stats": {
-    "commandsUsed": 11108
+    "commandsUsed": 11110
   }
 }
