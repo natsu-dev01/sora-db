@@ -954,9 +954,9 @@
     "92780537843749@lid": {
       "jid": "92780537843749@lid",
       "name": "-_-",
-      "coins": 0,
+      "coins": 208,
       "bank": 0,
-      "xp": 0,
+      "xp": 15,
       "level": 1,
       "lastDaily": 0,
       "dailyStreak": 0,
@@ -975,7 +975,7 @@
       "lastMemoria": 0,
       "lastBingo": 0,
       "lastRusa": 0,
-      "lastAhorcado": 1796765025992,
+      "lastAhorcado": 1796765212253,
       "lastTres": 0,
       "lastAdivina": 0,
       "lastMayor": 0,
@@ -995,7 +995,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795323990338,
-      "updatedAt": 1796765025993,
+      "updatedAt": 1796765212253,
       "lastRob": 1795564898929,
       "lastHunt": 1795564915325
     },
@@ -42125,6 +42125,6 @@
     "ownerAiEnabled": false
   },
   "stats": {
-    "commandsUsed": 11020
+    "commandsUsed": 11028
   }
 }
