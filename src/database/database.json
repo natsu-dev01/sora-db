@@ -954,9 +954,9 @@
     "92780537843749@lid": {
       "jid": "92780537843749@lid",
       "name": "-_-",
-      "coins": 208,
+      "coins": 615,
       "bank": 0,
-      "xp": 15,
+      "xp": 45,
       "level": 1,
       "lastDaily": 0,
       "dailyStreak": 0,
@@ -971,7 +971,7 @@
       "farm": null,
       "businesses": {},
       "insuranceUntil": 0,
-      "lastTrivia": 0,
+      "lastTrivia": 1796765277579,
       "lastMemoria": 0,
       "lastBingo": 0,
       "lastRusa": 0,
@@ -995,7 +995,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795323990338,
-      "updatedAt": 1796765212253,
+      "updatedAt": 1796765288156,
       "lastRob": 1795564898929,
       "lastHunt": 1795564915325
     },
@@ -41102,14 +41102,6 @@
     },
     "moderationLog": [
       {
-        "at": 1796699210772,
-        "chat": "120363431774564544@g.us",
-        "sender": "228815120908379@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
-      {
         "at": 1796699243180,
         "chat": "120363431774564544@g.us",
         "sender": "228815120908379@lid",
@@ -41901,6 +41893,14 @@
         "sender": "223506490982552@lid",
         "action": "kick",
         "target": "237186045722804@lid"
+      },
+      {
+        "at": 1796765297970,
+        "chat": "120363432310142560@g.us",
+        "sender": "108366370189346@lid",
+        "action": "subbot:command",
+        "command": "jadibot",
+        "sub": "51933914358"
       }
     ],
     "prefixes": null,
@@ -42125,6 +42125,6 @@
     "ownerAiEnabled": false
   },
   "stats": {
-    "commandsUsed": 11029
+    "commandsUsed": 11038
   }
 }
