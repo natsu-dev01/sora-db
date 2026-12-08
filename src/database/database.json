@@ -41108,6 +41108,52 @@
       "registered": false,
       "createdAt": 1796768646191,
       "updatedAt": 1796768646192
+    },
+    "3393745588410@lid": {
+      "jid": "3393745588410@lid",
+      "name": "Santy",
+      "coins": 0,
+      "bank": 0,
+      "xp": 0,
+      "level": 1,
+      "lastDaily": 0,
+      "dailyStreak": 0,
+      "bestStreak": 0,
+      "streakShields": 0,
+      "missions": null,
+      "lastChest": 0,
+      "lastInterest": 0,
+      "inventory": [],
+      "characters": [],
+      "stocks": {},
+      "farm": null,
+      "businesses": {},
+      "insuranceUntil": 0,
+      "lastTrivia": 0,
+      "lastMemoria": 0,
+      "lastBingo": 0,
+      "lastRusa": 0,
+      "lastAhorcado": 0,
+      "lastTres": 0,
+      "lastAdivina": 0,
+      "lastMayor": 0,
+      "lastMazmorra": 0,
+      "lastPenales": 0,
+      "lastTesoro": 0,
+      "birthday": "",
+      "pet": null,
+      "loanPrincipal": 0,
+      "loanDebt": 0,
+      "loanDue": 0,
+      "premium": false,
+      "premiumSince": 0,
+      "premiumUntil": 0,
+      "creditCard": false,
+      "creditLimit": 0,
+      "creditDebt": 0,
+      "registered": false,
+      "createdAt": 1796768981666,
+      "updatedAt": 1796768981666
     }
   },
   "settings": {
@@ -41147,14 +41193,6 @@
       }
     },
     "moderationLog": [
-      {
-        "at": 1796699314250,
-        "chat": "120363431774564544@g.us",
-        "sender": "228815120908379@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
       {
         "at": 1796699334361,
         "chat": "120363432310142560@g.us",
@@ -41946,6 +41984,14 @@
         "action": "subbot:command",
         "command": "bots",
         "sub": ""
+      },
+      {
+        "at": 1796768969060,
+        "chat": "120363415032484565@g.us",
+        "sender": "111123957325943@lid",
+        "action": "ownerai:denied",
+        "command": "ia",
+        "reason": "el remitente no es el owner"
       }
     ],
     "prefixes": null,
@@ -42170,6 +42216,6 @@
     "ownerAiEnabled": false
   },
   "stats": {
-    "commandsUsed": 11134
+    "commandsUsed": 11135
   }
 }
