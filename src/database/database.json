@@ -3,7 +3,7 @@
     "276995896258574@lid": {
       "jid": "276995896258574@lid",
       "name": "denji",
-      "coins": 999999999,
+      "coins": 1000000024,
       "bank": 2000150844,
       "xp": 165,
       "level": 2,
@@ -66,6 +66,15 @@
           "value": 220,
           "imageUrl": "https://nekos.best/api/v2/waifu/f5fb4c34-1bc1-4c79-b3c2-8cc985895b40.png",
           "claimedAt": 1795772045767
+        },
+        {
+          "id": "1796771375074-56262",
+          "name": "Riko",
+          "category": "Fantasia",
+          "rarity": "Común",
+          "value": 100,
+          "imageUrl": "https://nekos.best/api/v2/waifu/0bf7dc62-4081-4e5f-9dc9-c7fc6f72d729.png",
+          "claimedAt": 1796771384276
         }
       ],
       "stocks": {},
@@ -96,7 +105,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287891296,
-      "updatedAt": 1796771375073,
+      "updatedAt": 1796771384276,
       "lastWork": 1795818503219,
       "lastFish": 1795495994682,
       "lastMine": 1795818499375,
@@ -41328,17 +41337,6 @@
         "imageUrl": "https://nekos.best/api/v2/waifu/d26b043c-a0e8-4f49-b729-6d3183fe0135.png",
         "claimedBy": null,
         "expiresAt": 1796570633674
-      },
-      "120363432310142560@g.us": {
-        "id": "1796771375074-56262",
-        "name": "Riko",
-        "category": "Fantasia",
-        "rarity": "Común",
-        "rarityEmoji": "⚪",
-        "value": 100,
-        "imageUrl": "https://nekos.best/api/v2/waifu/0bf7dc62-4081-4e5f-9dc9-c7fc6f72d729.png",
-        "claimedBy": null,
-        "expiresAt": 1796771976517
       }
     },
     "moderationLog": [
@@ -42365,6 +42363,6 @@
     "ownerAiEnabled": false
   },
   "stats": {
-    "commandsUsed": 11165
+    "commandsUsed": 11167
   }
 }
