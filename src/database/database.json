@@ -975,7 +975,7 @@
       "lastMemoria": 0,
       "lastBingo": 0,
       "lastRusa": 0,
-      "lastAhorcado": 1796766036134,
+      "lastAhorcado": 1796766207046,
       "lastTres": 0,
       "lastAdivina": 0,
       "lastMayor": 0,
@@ -995,7 +995,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795323990338,
-      "updatedAt": 1796766191931,
+      "updatedAt": 1796766207046,
       "lastRob": 1795564898929,
       "lastHunt": 1795564915325
     },
@@ -42124,6 +42124,6 @@
     "ownerAiEnabled": false
   },
   "stats": {
-    "commandsUsed": 11084
+    "commandsUsed": 11085
   }
 }
