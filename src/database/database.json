@@ -85,7 +85,7 @@
       "lastMemoria": 0,
       "lastBingo": 1796771567049,
       "lastRusa": 0,
-      "lastAhorcado": 1796346964624,
+      "lastAhorcado": 1796771595217,
       "lastTres": 0,
       "lastAdivina": 0,
       "lastMayor": 0,
@@ -105,7 +105,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287891296,
-      "updatedAt": 1796771577414,
+      "updatedAt": 1796771649875,
       "lastWork": 1795818503219,
       "lastFish": 1795495994682,
       "lastMine": 1795818499375,
@@ -41142,7 +41142,7 @@
       "lastMemoria": 0,
       "lastBingo": 0,
       "lastRusa": 0,
-      "lastAhorcado": 0,
+      "lastAhorcado": 1796771638392,
       "lastTres": 0,
       "lastAdivina": 0,
       "lastMayor": 0,
@@ -41162,7 +41162,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1796768981666,
-      "updatedAt": 1796768981666
+      "updatedAt": 1796771638392
     },
     "22948396179647@lid": {
       "jid": "22948396179647@lid",
@@ -42363,6 +42363,6 @@
     "ownerAiEnabled": false
   },
   "stats": {
-    "commandsUsed": 11182
+    "commandsUsed": 11187
   }
 }
