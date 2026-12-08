@@ -975,7 +975,7 @@
       "lastMemoria": 0,
       "lastBingo": 0,
       "lastRusa": 0,
-      "lastAhorcado": 0,
+      "lastAhorcado": 1796765025992,
       "lastTres": 0,
       "lastAdivina": 0,
       "lastMayor": 0,
@@ -995,7 +995,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795323990338,
-      "updatedAt": 1795564915325,
+      "updatedAt": 1796765025993,
       "lastRob": 1795564898929,
       "lastHunt": 1795564915325
     },
@@ -41102,14 +41102,6 @@
     },
     "moderationLog": [
       {
-        "at": 1796699185959,
-        "chat": "120363431774564544@g.us",
-        "sender": "228815120908379@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
-      {
         "at": 1796699210772,
         "chat": "120363431774564544@g.us",
         "sender": "228815120908379@lid",
@@ -41902,6 +41894,13 @@
         "action": "subbot:command",
         "command": "bots",
         "sub": ""
+      },
+      {
+        "at": 1796765016132,
+        "chat": "120363432310142560@g.us",
+        "sender": "223506490982552@lid",
+        "action": "kick",
+        "target": "237186045722804@lid"
       }
     ],
     "prefixes": null,
@@ -42126,6 +42125,6 @@
     "ownerAiEnabled": false
   },
   "stats": {
-    "commandsUsed": 11011
+    "commandsUsed": 11013
   }
 }
