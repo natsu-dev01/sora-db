@@ -96,7 +96,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287891296,
-      "updatedAt": 1796764960290,
+      "updatedAt": 1796766326740,
       "lastWork": 1795818503219,
       "lastFish": 1795495994682,
       "lastMine": 1795818499375,
@@ -954,10 +954,10 @@
     "92780537843749@lid": {
       "jid": "92780537843749@lid",
       "name": "-_-",
-      "coins": 458,
+      "coins": 666,
       "bank": 0,
-      "xp": 86,
-      "level": 1,
+      "xp": 101,
+      "level": 2,
       "lastDaily": 0,
       "dailyStreak": 0,
       "bestStreak": 0,
@@ -975,7 +975,7 @@
       "lastMemoria": 0,
       "lastBingo": 0,
       "lastRusa": 0,
-      "lastAhorcado": 1796766207046,
+      "lastAhorcado": 1796766314170,
       "lastTres": 0,
       "lastAdivina": 0,
       "lastMayor": 0,
@@ -995,7 +995,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795323990338,
-      "updatedAt": 1796766207046,
+      "updatedAt": 1796766314170,
       "lastRob": 1795564898929,
       "lastHunt": 1795564915325
     },
@@ -41102,14 +41102,6 @@
     },
     "moderationLog": [
       {
-        "at": 1796699294875,
-        "chat": "120363431774564544@g.us",
-        "sender": "200811950919761@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
-      {
         "at": 1796699314250,
         "chat": "120363431774564544@g.us",
         "sender": "228815120908379@lid",
@@ -41900,6 +41892,14 @@
         "sender": "135154584576058@lid",
         "action": "antilink:expulsar",
         "reason": "enlace no permitido"
+      },
+      {
+        "at": 1796766326741,
+        "chat": "120363432310142560@g.us",
+        "sender": "276995896258574@lid",
+        "action": "subbot:command",
+        "command": "bots",
+        "sub": ""
       }
     ],
     "prefixes": null,
@@ -42124,6 +42124,6 @@
     "ownerAiEnabled": false
   },
   "stats": {
-    "commandsUsed": 11085
+    "commandsUsed": 11088
   }
 }
