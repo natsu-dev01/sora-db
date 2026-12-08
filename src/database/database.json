@@ -40118,29 +40118,6 @@
     },
     "moderationLog": [
       {
-        "at": 1796661426823,
-        "chat": "593992206959@s.whatsapp.net",
-        "action": "call:block:private",
-        "target": "593992206959@s.whatsapp.net",
-        "reason": "antillamadas-privado"
-      },
-      {
-        "at": 1796661502025,
-        "chat": "120363432310142560@g.us",
-        "sender": "276995896258574@lid",
-        "action": "subbot:command",
-        "command": "bots",
-        "sub": ""
-      },
-      {
-        "at": 1796661586138,
-        "chat": "120363432310142560@g.us",
-        "sender": "276995896258574@lid",
-        "action": "subbot:command",
-        "command": "bots",
-        "sub": ""
-      },
-      {
         "at": 1796661915034,
         "chat": "120363432310142560@g.us",
         "sender": "276995896258574@lid",
@@ -40902,6 +40879,30 @@
       },
       {
         "at": 1796696823841,
+        "chat": "120363431774564544@g.us",
+        "sender": "228815120908379@lid",
+        "action": "ownerai:denied",
+        "command": "ia",
+        "reason": "el remitente no es el owner"
+      },
+      {
+        "at": 1796696839278,
+        "chat": "120363431774564544@g.us",
+        "sender": "228815120908379@lid",
+        "action": "ownerai:denied",
+        "command": "ia",
+        "reason": "el remitente no es el owner"
+      },
+      {
+        "at": 1796696842491,
+        "chat": "120363431774564544@g.us",
+        "sender": "228815120908379@lid",
+        "action": "ownerai:denied",
+        "command": "ia",
+        "reason": "el remitente no es el owner"
+      },
+      {
+        "at": 1796696881974,
         "chat": "120363431774564544@g.us",
         "sender": "228815120908379@lid",
         "action": "ownerai:denied",
