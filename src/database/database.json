@@ -41951,14 +41951,6 @@
     },
     "moderationLog": [
       {
-        "at": 1796744137631,
-        "chat": "120363432310142560@g.us",
-        "sender": "109930442936364@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
-      {
         "at": 1796744222928,
         "chat": "120363432310142560@g.us",
         "sender": "206859164193018@lid",
@@ -42745,10 +42737,27 @@
         "action": "subbot:command",
         "command": "jadibot",
         "sub": "generar"
+      },
+      {
+        "at": 1796795573387,
+        "chat": "51910884064@s.whatsapp.net",
+        "action": "call:block:private",
+        "target": "51910884064@s.whatsapp.net",
+        "reason": "antillamadas-privado"
       }
     ],
     "prefixes": null,
     "blockedCallers": [
+      {
+        "jid": "127750295781410@lid",
+        "at": 1796795573387,
+        "motivo": "llamada-privado"
+      },
+      {
+        "jid": "51910884064@s.whatsapp.net",
+        "at": 1796795573387,
+        "motivo": "llamada-privado"
+      },
       {
         "jid": "215170043375827@lid",
         "at": 1796677748651,
@@ -42969,6 +42978,6 @@
     "ownerAiEnabled": false
   },
   "stats": {
-    "commandsUsed": 11394
+    "commandsUsed": 11395
   }
 }
