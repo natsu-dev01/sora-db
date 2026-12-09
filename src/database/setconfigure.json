@@ -531,7 +531,7 @@
     "byeMsg": "",
     "desc": "",
     "rules": "",
-    "welcome": false,
+    "welcome": true,
     "bye": false,
     "antilink": false,
     "antiCall": false,
@@ -549,7 +549,7 @@
     "market": [],
     "jid": "120363428169886332@g.us",
     "createdAt": 1795120117239,
-    "updatedAt": 1795120117239
+    "updatedAt": 1796781079932
   },
   "120363431537961471@g.us": {
     "warns": {},
