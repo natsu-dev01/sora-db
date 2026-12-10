@@ -42465,26 +42465,18 @@
         "expiresAt": 1796570633674
       },
       "120363432082791765@g.us": {
-        "id": "1796872672677-20190",
-        "name": "Noa",
+        "id": "1796872696055-8023",
+        "name": "Kanon",
         "category": "Anime",
-        "rarity": "Común",
-        "rarityEmoji": "⚪",
-        "value": 100,
-        "imageUrl": "https://nekos.best/api/v2/waifu/d1c6f023-3b81-49b6-a4f9-0a2db6d4d595.png",
+        "rarity": "Raro",
+        "rarityEmoji": "💙",
+        "value": 220,
+        "imageUrl": "https://nekos.best/api/v2/waifu/33b8a020-830c-40d8-8d5a-588c7bcfd676.png",
         "claimedBy": null,
-        "expiresAt": 1796873273477
+        "expiresAt": 1796873296522
       }
     },
     "moderationLog": [
-      {
-        "at": 1796804566831,
-        "chat": "120363432310142560@g.us",
-        "sender": "276995896258574@lid",
-        "action": "subbot:command",
-        "command": "bots",
-        "sub": ""
-      },
       {
         "at": 1796814542322,
         "chat": "120363432310142560@g.us",
@@ -43272,6 +43264,14 @@
         "action": "subbot:command",
         "command": "bots",
         "sub": ""
+      },
+      {
+        "at": 1796872690083,
+        "chat": "120363432310142560@g.us",
+        "sender": "223506490982552@lid",
+        "action": "ownerai:denied",
+        "command": "ia",
+        "reason": "el remitente no es el owner"
       }
     ],
     "prefixes": null,
@@ -43506,6 +43506,6 @@
     "ownerAiEnabled": false
   },
   "stats": {
-    "commandsUsed": 11658
+    "commandsUsed": 11660
   }
 }
