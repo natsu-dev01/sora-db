@@ -32393,7 +32393,7 @@
     "145028445958355@lid": {
       "jid": "145028445958355@lid",
       "name": "terriblemente hermosos.🌻",
-      "coins": 0,
+      "coins": 25,
       "bank": 0,
       "xp": 0,
       "level": 1,
@@ -32405,7 +32405,17 @@
       "lastChest": 0,
       "lastInterest": 0,
       "inventory": [],
-      "characters": [],
+      "characters": [
+        {
+          "id": "1796876352481-54402",
+          "name": "Sakura",
+          "category": "Anime",
+          "rarity": "Común",
+          "value": 100,
+          "imageUrl": "https://nekos.best/api/v2/waifu/eb091d46-041b-49e8-9951-b587727bbe57.png",
+          "claimedAt": 1796876356227
+        }
+      ],
       "stocks": {},
       "farm": null,
       "businesses": {},
@@ -32434,7 +32444,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1796413915939,
-      "updatedAt": 1796413915940
+      "updatedAt": 1796876356227
     },
     "249306342768715@lid": {
       "jid": "249306342768715@lid",
@@ -42751,7 +42761,7 @@
     "253854243381431@lid": {
       "jid": "253854243381431@lid",
       "name": "Sebastian Burgos",
-      "coins": 80,
+      "coins": 280,
       "bank": 0,
       "xp": 0,
       "level": 1,
@@ -42781,6 +42791,15 @@
           "value": 220,
           "imageUrl": "https://nekos.best/api/v2/waifu/027cd952-c4bd-42af-a839-529f8f3b2664.png",
           "claimedAt": 1796876297142
+        },
+        {
+          "id": "1796876382535-13788",
+          "name": "Sora",
+          "category": "Manga",
+          "rarity": "Legendario",
+          "value": 800,
+          "imageUrl": "https://nekos.best/api/v2/waifu/44aa1e4c-8781-485d-b15d-eccc77f66de9.png",
+          "claimedAt": 1796876386327
         }
       ],
       "stocks": {},
@@ -42811,7 +42830,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1796876260805,
-      "updatedAt": 1796876297142
+      "updatedAt": 1796876386327
     }
   },
   "settings": {
@@ -43908,6 +43927,6 @@
     "ownerAiEnabled": false
   },
   "stats": {
-    "commandsUsed": 11790
+    "commandsUsed": 11796
   }
 }
