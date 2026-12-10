@@ -42517,7 +42517,7 @@
     "27505524216028@lid": {
       "jid": "27505524216028@lid",
       "name": "~reze§",
-      "coins": 1260,
+      "coins": 4670,
       "bank": 0,
       "xp": 0,
       "level": 1,
@@ -42646,6 +42646,16 @@
           "value": 220,
           "imageUrl": "https://nekos.best/api/v2/waifu/15115651-f8d5-41b5-a21c-9814df26120c.png",
           "claimedAt": 1796918950346
+        },
+        {
+          "id": "1796931780039-94094",
+          "name": "Eren Yeager",
+          "category": "Anime",
+          "series": "Shingeki no Kyojin",
+          "rarity": "Legendario",
+          "value": 13643,
+          "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/10/216895.jpg",
+          "claimedAt": 1796931784497
         }
       ],
       "stocks": {},
@@ -42676,7 +42686,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1796872432470,
-      "updatedAt": 1796918950346
+      "updatedAt": 1796931784497
     },
     "76639430025375@lid": {
       "jid": "76639430025375@lid",
@@ -45153,6 +45163,6 @@
     "ownerAiEnabled": false
   },
   "stats": {
-    "commandsUsed": 12354
+    "commandsUsed": 12356
   }
 }
