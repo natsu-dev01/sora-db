@@ -32393,7 +32393,7 @@
     "145028445958355@lid": {
       "jid": "145028445958355@lid",
       "name": "terriblemente hermosos.🌻",
-      "coins": 162,
+      "coins": 187,
       "bank": 0,
       "xp": 0,
       "level": 1,
@@ -32432,6 +32432,15 @@
           "value": 100,
           "imageUrl": "https://nekos.best/api/v2/waifu/cb59d87f-1c64-4418-8a4b-39cd34a308e4.png",
           "claimedAt": 1796876560418
+        },
+        {
+          "id": "1796876605854-89662",
+          "name": "Yumi",
+          "category": "Vocaloid",
+          "rarity": "Común",
+          "value": 100,
+          "imageUrl": "https://nekos.best/api/v2/waifu/9be9f93e-c166-4bdf-9b6b-ed639b859126.png",
+          "claimedAt": 1796876610649
         }
       ],
       "stocks": {},
@@ -32462,7 +32471,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1796413915939,
-      "updatedAt": 1796876560418
+      "updatedAt": 1796876610649
     },
     "249306342768715@lid": {
       "jid": "249306342768715@lid",
@@ -43954,6 +43963,6 @@
     "ownerAiEnabled": false
   },
   "stats": {
-    "commandsUsed": 11809
+    "commandsUsed": 11811
   }
 }
