@@ -42456,15 +42456,15 @@
         "expiresAt": 1796570633674
       },
       "120363432082791765@g.us": {
-        "id": "1796872582734-53716",
-        "name": "Emi",
+        "id": "1796872594500-31422",
+        "name": "Noa",
         "category": "Fantasia",
         "rarity": "Común",
         "rarityEmoji": "⚪",
         "value": 100,
-        "imageUrl": "https://nekos.best/api/v2/waifu/6b8a9ef1-a43e-47f0-9023-f11bd096484f.png",
+        "imageUrl": "https://nekos.best/api/v2/waifu/24f31f45-2142-471f-93de-7cf08d1d2cbd.png",
         "claimedBy": null,
-        "expiresAt": 1796873183189
+        "expiresAt": 1796873194949
       }
     },
     "moderationLog": [
@@ -43497,6 +43497,6 @@
     "ownerAiEnabled": false
   },
   "stats": {
-    "commandsUsed": 11642
+    "commandsUsed": 11643
   }
 }
