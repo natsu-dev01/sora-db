@@ -3,7 +3,7 @@
     "276995896258574@lid": {
       "jid": "276995896258574@lid",
       "name": "Manuel VG",
-      "coins": 1000000054,
+      "coins": 1000001331,
       "bank": 2000150844,
       "xp": 170,
       "level": 2,
@@ -84,6 +84,16 @@
           "value": 220,
           "imageUrl": "https://nekos.best/api/v2/waifu/9d5892bc-38a2-402a-9c04-9dadb536c538.png",
           "claimedAt": 1796919069128
+        },
+        {
+          "id": "1796924751626-4148",
+          "name": "Kohaku",
+          "category": "Anime",
+          "series": "Dr. Stone",
+          "rarity": "Raro",
+          "value": 5111,
+          "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/5/385325.jpg",
+          "claimedAt": 1796924762293
         }
       ],
       "stocks": {},
@@ -114,7 +124,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287891296,
-      "updatedAt": 1796924504867,
+      "updatedAt": 1796924762293,
       "lastWork": 1795818503219,
       "lastFish": 1795495994682,
       "lastMine": 1795818499375,
@@ -44483,6 +44493,6 @@
     "ownerAiEnabled": false
   },
   "stats": {
-    "commandsUsed": 12118
+    "commandsUsed": 12123
   }
 }
