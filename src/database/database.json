@@ -3212,7 +3212,7 @@
     "223506490982552@lid": {
       "jid": "223506490982552@lid",
       "name": "denji",
-      "coins": 5478,
+      "coins": 5503,
       "bank": 0,
       "xp": 18,
       "level": 1,
@@ -3260,6 +3260,15 @@
           "value": 800,
           "imageUrl": "https://nekos.best/api/v2/waifu/3370cf83-10ee-4f59-b9f7-ce3204ee3e14.png",
           "claimedAt": 1796872760902
+        },
+        {
+          "id": "1796872778278-48951",
+          "name": "Miku",
+          "category": "Fantasia",
+          "rarity": "Común",
+          "value": 100,
+          "imageUrl": "https://nekos.best/api/v2/waifu/acc493f7-1658-4653-99f4-ab707531b2ec.png",
+          "claimedAt": 1796872782133
         }
       ],
       "stocks": {},
@@ -3290,7 +3299,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795643199526,
-      "updatedAt": 1796872760902,
+      "updatedAt": 1796872782134,
       "lastWork": 1795879889242
     },
     "212554240508021@lid": {
@@ -42490,6 +42499,17 @@
         "imageUrl": "https://nekos.best/api/v2/waifu/d26b043c-a0e8-4f49-b729-6d3183fe0135.png",
         "claimedBy": null,
         "expiresAt": 1796570633674
+      },
+      "120363432082791765@g.us": {
+        "id": "1796872785110-51778",
+        "name": "Yumi",
+        "category": "Fantasia",
+        "rarity": "Común",
+        "rarityEmoji": "⚪",
+        "value": 100,
+        "imageUrl": "https://nekos.best/api/v2/waifu/9d5a6b62-c485-4dcf-b925-d45f34b1da5c.png",
+        "claimedBy": null,
+        "expiresAt": 1796873385579
       }
     },
     "moderationLog": [
@@ -43522,6 +43542,6 @@
     "ownerAiEnabled": false
   },
   "stats": {
-    "commandsUsed": 11671
+    "commandsUsed": 11675
   }
 }
