@@ -42319,13 +42319,6 @@
     },
     "moderationLog": [
       {
-        "at": 1796787537604,
-        "chat": "120363415032484565@g.us",
-        "sender": "44603940053038@lid",
-        "action": "antilink:expulsar",
-        "reason": "enlace no permitido"
-      },
-      {
         "at": 1796789264311,
         "chat": "204977465225461@lid",
         "sender": "204977465225461@lid",
@@ -43108,6 +43101,14 @@
         "action": "subbot:command",
         "command": "bots",
         "sub": ""
+      },
+      {
+        "at": 1796870849675,
+        "chat": "120363432630962639@g.us",
+        "sender": "7843214266451@lid",
+        "action": "ownerai:denied",
+        "command": "ia",
+        "reason": "el remitente no es el owner"
       }
     ],
     "prefixes": null,
@@ -43342,6 +43343,6 @@
     "ownerAiEnabled": false
   },
   "stats": {
-    "commandsUsed": 11601
+    "commandsUsed": 11603
   }
 }
