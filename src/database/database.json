@@ -42601,6 +42601,17 @@
         "imageUrl": "https://nekos.best/api/v2/waifu/9c1c197c-6e40-4ded-998d-adaff1929fe1.png",
         "claimedBy": null,
         "expiresAt": 1796873444831
+      },
+      "120363432082791765@g.us": {
+        "id": "1796873080562-57672",
+        "name": "Yui",
+        "category": "Juego",
+        "rarity": "Común",
+        "rarityEmoji": "⚪",
+        "value": 100,
+        "imageUrl": "https://nekos.best/api/v2/waifu/10f471e6-a802-4391-a163-12585a7d14e5.png",
+        "claimedBy": null,
+        "expiresAt": 1796873681007
       }
     },
     "moderationLog": [
@@ -43635,6 +43646,6 @@
     "ownerAiEnabled": false
   },
   "stats": {
-    "commandsUsed": 11708
+    "commandsUsed": 11710
   }
 }
