@@ -3,7 +3,7 @@
     "276995896258574@lid": {
       "jid": "276995896258574@lid",
       "name": "denji",
-      "coins": 999999999,
+      "coins": 1000000054,
       "bank": 2000150844,
       "xp": 170,
       "level": 2,
@@ -75,6 +75,15 @@
           "value": 100,
           "imageUrl": "https://nekos.best/api/v2/waifu/0bf7dc62-4081-4e5f-9dc9-c7fc6f72d729.png",
           "claimedAt": 1796771384276
+        },
+        {
+          "id": "1796919061389-91192",
+          "name": "Kanon",
+          "category": "Anime",
+          "rarity": "Raro",
+          "value": 220,
+          "imageUrl": "https://nekos.best/api/v2/waifu/9d5892bc-38a2-402a-9c04-9dadb536c538.png",
+          "claimedAt": 1796919069128
         }
       ],
       "stocks": {},
@@ -105,7 +114,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287891296,
-      "updatedAt": 1796918998551,
+      "updatedAt": 1796919086925,
       "lastWork": 1795818503219,
       "lastFish": 1795495994682,
       "lastMine": 1795818499375,
@@ -43280,17 +43289,6 @@
         "claimedBy": null,
         "expiresAt": 1796570633674
       },
-      "120363432310142560@g.us": {
-        "id": "1796872844529-69695",
-        "name": "Noa",
-        "category": "Vocaloid",
-        "rarity": "Raro",
-        "rarityEmoji": "💙",
-        "value": 220,
-        "imageUrl": "https://nekos.best/api/v2/waifu/9c1c197c-6e40-4ded-998d-adaff1929fe1.png",
-        "claimedBy": null,
-        "expiresAt": 1796873444831
-      },
       "120363432082791765@g.us": {
         "id": "1796918981801-87025",
         "name": "Aiko",
@@ -43304,14 +43302,6 @@
       }
     },
     "moderationLog": [
-      {
-        "at": 1796866066108,
-        "chat": "120363431774564544@g.us",
-        "sender": "200811950919761@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
       {
         "at": 1796866111859,
         "chat": "120363431774564544@g.us",
@@ -44105,6 +44095,14 @@
         "action": "subbot:command",
         "command": "bots",
         "sub": ""
+      },
+      {
+        "at": 1796919086926,
+        "chat": "120363432310142560@g.us",
+        "sender": "276995896258574@lid",
+        "action": "subbot:command",
+        "command": "bots",
+        "sub": ""
       }
     ],
     "prefixes": null,
@@ -44339,6 +44337,6 @@
     "ownerAiEnabled": false
   },
   "stats": {
-    "commandsUsed": 12012
+    "commandsUsed": 12017
   }
 }
