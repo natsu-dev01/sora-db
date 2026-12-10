@@ -43779,6 +43779,52 @@
       "registered": false,
       "createdAt": 1796925648210,
       "updatedAt": 1796925648210
+    },
+    "94163450233012@lid": {
+      "jid": "94163450233012@lid",
+      "name": "✞🌟🎮𝚃𝚘𝚝𝚘_𝚐𝚊𝚖𝚎r3🎮🌟✞",
+      "coins": 0,
+      "bank": 0,
+      "xp": 0,
+      "level": 1,
+      "lastDaily": 0,
+      "dailyStreak": 0,
+      "bestStreak": 0,
+      "streakShields": 0,
+      "missions": null,
+      "lastChest": 0,
+      "lastInterest": 0,
+      "inventory": [],
+      "characters": [],
+      "stocks": {},
+      "farm": null,
+      "businesses": {},
+      "insuranceUntil": 0,
+      "lastTrivia": 0,
+      "lastMemoria": 0,
+      "lastBingo": 0,
+      "lastRusa": 0,
+      "lastAhorcado": 0,
+      "lastTres": 0,
+      "lastAdivina": 0,
+      "lastMayor": 0,
+      "lastMazmorra": 0,
+      "lastPenales": 0,
+      "lastTesoro": 0,
+      "birthday": "",
+      "pet": null,
+      "loanPrincipal": 0,
+      "loanDebt": 0,
+      "loanDue": 0,
+      "premium": false,
+      "premiumSince": 0,
+      "premiumUntil": 0,
+      "creditCard": false,
+      "creditLimit": 0,
+      "creditDebt": 0,
+      "registered": false,
+      "createdAt": 1796925900248,
+      "updatedAt": 1796925900249
     }
   },
   "settings": {
@@ -43817,17 +43863,17 @@
         "expiresAt": 1796570633674
       },
       "120363411466526170@g.us": {
-        "id": "1796925668471-19825",
-        "name": "Nate River",
+        "id": "1796925921637-1586",
+        "name": "Ushio Okazaki",
         "category": "Anime",
-        "series": "Death Note",
-        "rarity": "Raro",
-        "rarityEmoji": "💙",
-        "value": 3868,
-        "favorites": 25784,
-        "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/13/77339.jpg",
+        "series": "Clannad: After Story",
+        "rarity": "Épico",
+        "rarityEmoji": "💜",
+        "value": 7923,
+        "favorites": 52818,
+        "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/12/48244.jpg",
         "claimedBy": null,
-        "expiresAt": 1796926268472
+        "expiresAt": 1796926521638
       },
       "120363432082791765@g.us": {
         "id": "1796925334853-39890",
@@ -43844,14 +43890,6 @@
       }
     },
     "moderationLog": [
-      {
-        "at": 1796874671180,
-        "chat": "120363432310142560@g.us",
-        "sender": "176102635008218@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
       {
         "at": 1796874714037,
         "chat": "120363405079498012@g.us",
@@ -44642,6 +44680,14 @@
         "action": "ownerai:denied",
         "command": "ia",
         "reason": "el remitente no es el owner"
+      },
+      {
+        "at": 1796925928060,
+        "chat": "120363411466526170@g.us",
+        "sender": "94163450233012@lid",
+        "action": "ownerai:denied",
+        "command": "ia",
+        "reason": "el remitente no es el owner"
       }
     ],
     "prefixes": null,
@@ -44886,6 +44932,6 @@
     "ownerAiEnabled": false
   },
   "stats": {
-    "commandsUsed": 12201
+    "commandsUsed": 12205
   }
 }
