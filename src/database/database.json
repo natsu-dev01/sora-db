@@ -42517,7 +42517,7 @@
     "27505524216028@lid": {
       "jid": "27505524216028@lid",
       "name": "~reze§",
-      "coins": 4670,
+      "coins": 6578,
       "bank": 0,
       "xp": 0,
       "level": 1,
@@ -42656,6 +42656,16 @@
           "value": 13643,
           "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/10/216895.jpg",
           "claimedAt": 1796931784497
+        },
+        {
+          "id": "1796931813359-49030",
+          "name": "Ryuk",
+          "category": "Anime",
+          "series": "Death Note",
+          "rarity": "Épico",
+          "value": 7632,
+          "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/10/59125.jpg",
+          "claimedAt": 1796931820603
         }
       ],
       "stocks": {},
@@ -42686,7 +42696,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1796872432470,
-      "updatedAt": 1796931784497
+      "updatedAt": 1796931820603
     },
     "76639430025375@lid": {
       "jid": "76639430025375@lid",
@@ -44124,6 +44134,19 @@
         "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/12/181511.jpg",
         "claimedBy": null,
         "expiresAt": 1796926696301
+      },
+      "120363432082791765@g.us": {
+        "id": "1796931851965-53276",
+        "name": "Maho",
+        "category": "Anime",
+        "series": "Mushishi",
+        "rarity": "Raro",
+        "rarityEmoji": "💙",
+        "value": 2769,
+        "favorites": 18459,
+        "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/4/58191.jpg",
+        "claimedBy": null,
+        "expiresAt": 1796932451966
       }
     },
     "moderationLog": [
@@ -45163,6 +45186,6 @@
     "ownerAiEnabled": false
   },
   "stats": {
-    "commandsUsed": 12356
+    "commandsUsed": 12364
   }
 }
