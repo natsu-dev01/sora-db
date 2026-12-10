@@ -22831,7 +22831,7 @@
     },
     "78405433319434@lid": {
       "jid": "78405433319434@lid",
-      "name": "",
+      "name": "❄️🌀VIP_BNX❄️🌀",
       "coins": 0,
       "bank": 0,
       "xp": 0,
@@ -22873,7 +22873,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1796052404607,
-      "updatedAt": 1796052404607
+      "updatedAt": 1796888260108
     },
     "23605308059677@lid": {
       "jid": "23605308059677@lid",
@@ -44101,6 +44101,6 @@
     "ownerAiEnabled": false
   },
   "stats": {
-    "commandsUsed": 11879
+    "commandsUsed": 11880
   }
 }
