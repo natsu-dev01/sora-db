@@ -124,7 +124,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287891296,
-      "updatedAt": 1796924994416,
+      "updatedAt": 1796925137279,
       "lastWork": 1795818503219,
       "lastFish": 1795495994682,
       "lastMine": 1795818499375,
@@ -43446,6 +43446,52 @@
       "registered": false,
       "createdAt": 1796924856669,
       "updatedAt": 1796924856670
+    },
+    "250942222033020@lid": {
+      "jid": "250942222033020@lid",
+      "name": "𝐂'𝐞𝐬𝐭 𝐦𝐨𝐢 / 𝒀𝒐𝒄𝒔𝒂𝒏 🌳",
+      "coins": 0,
+      "bank": 0,
+      "xp": 0,
+      "level": 1,
+      "lastDaily": 0,
+      "dailyStreak": 0,
+      "bestStreak": 0,
+      "streakShields": 0,
+      "missions": null,
+      "lastChest": 0,
+      "lastInterest": 0,
+      "inventory": [],
+      "characters": [],
+      "stocks": {},
+      "farm": null,
+      "businesses": {},
+      "insuranceUntil": 0,
+      "lastTrivia": 0,
+      "lastMemoria": 0,
+      "lastBingo": 0,
+      "lastRusa": 0,
+      "lastAhorcado": 0,
+      "lastTres": 0,
+      "lastAdivina": 0,
+      "lastMayor": 0,
+      "lastMazmorra": 0,
+      "lastPenales": 0,
+      "lastTesoro": 0,
+      "birthday": "",
+      "pet": null,
+      "loanPrincipal": 0,
+      "loanDebt": 0,
+      "loanDue": 0,
+      "premium": false,
+      "premiumSince": 0,
+      "premiumUntil": 0,
+      "creditCard": false,
+      "creditLimit": 0,
+      "creditDebt": 0,
+      "registered": false,
+      "createdAt": 1796925127090,
+      "updatedAt": 1796925127090
     }
   },
   "settings": {
@@ -43493,6 +43539,19 @@
         "imageUrl": "https://nekos.best/api/v2/waifu/e9a1b6b4-d79a-4e10-9f2c-d04c48af467d.png",
         "claimedBy": null,
         "expiresAt": 1796919582268
+      },
+      "120363411466526170@g.us": {
+        "id": "1796925131694-369",
+        "name": "Martin Reest",
+        "category": "Anime",
+        "series": "Monster",
+        "rarity": "Común",
+        "rarityEmoji": "⚪",
+        "value": 1429,
+        "favorites": 9526,
+        "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/8/289038.jpg",
+        "claimedBy": null,
+        "expiresAt": 1796925731695
       }
     },
     "moderationLog": [
@@ -44539,6 +44598,6 @@
     "ownerAiEnabled": false
   },
   "stats": {
-    "commandsUsed": 12135
+    "commandsUsed": 12138
   }
 }
