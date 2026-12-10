@@ -124,7 +124,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287891296,
-      "updatedAt": 1796925137279,
+      "updatedAt": 1796925158268,
       "lastWork": 1795818503219,
       "lastFish": 1795495994682,
       "lastMine": 1795818499375,
@@ -43552,27 +43552,22 @@
         "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/8/289038.jpg",
         "claimedBy": null,
         "expiresAt": 1796925731695
+      },
+      "120363415032484565@g.us": {
+        "id": "1796925150257-62962",
+        "name": "Fuyumi Irisu",
+        "category": "Anime",
+        "series": "Hyouka",
+        "rarity": "Raro",
+        "rarityEmoji": "💙",
+        "value": 3803,
+        "favorites": 25353,
+        "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/11/171169.jpg",
+        "claimedBy": null,
+        "expiresAt": 1796925750258
       }
     },
     "moderationLog": [
-      {
-        "at": 1796872357497,
-        "chat": "120363432630962639@g.us",
-        "sender": "223506490982552@lid",
-        "action": "warn",
-        "target": "7843214266451@lid",
-        "count": 2,
-        "reason": ""
-      },
-      {
-        "at": 1796872362999,
-        "chat": "120363432630962639@g.us",
-        "sender": "223506490982552@lid",
-        "action": "warn",
-        "target": "176527819960503@lid",
-        "count": 2,
-        "reason": ""
-      },
       {
         "at": 1796872495043,
         "chat": "120363432082791765@g.us",
@@ -44354,6 +44349,21 @@
         "action": "subbot:command",
         "command": "jadibot",
         "sub": "573244585917"
+      },
+      {
+        "at": 1796925144552,
+        "chat": "120363432310142560@g.us",
+        "sender": "276995896258574@lid",
+        "action": "subbot:command",
+        "command": "bots",
+        "sub": ""
+      },
+      {
+        "at": 1796925158952,
+        "chat": "120363432310142560@g.us",
+        "sender": "276995896258574@lid",
+        "action": "owner:command",
+        "command": "reiniciar"
       }
     ],
     "prefixes": null,
@@ -44598,6 +44608,6 @@
     "ownerAiEnabled": false
   },
   "stats": {
-    "commandsUsed": 12138
+    "commandsUsed": 12141
   }
 }
