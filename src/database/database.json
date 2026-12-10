@@ -105,7 +105,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287891296,
-      "updatedAt": 1796872665305,
+      "updatedAt": 1796873135727,
       "lastWork": 1795818503219,
       "lastFish": 1795495994682,
       "lastMine": 1795818499375,
@@ -42375,7 +42375,7 @@
     "27505524216028@lid": {
       "jid": "27505524216028@lid",
       "name": "~reze§",
-      "coins": 1038,
+      "coins": 1150,
       "bank": 0,
       "xp": 0,
       "level": 1,
@@ -42477,6 +42477,15 @@
           "value": 450,
           "imageUrl": "https://nekos.best/api/v2/waifu/23c759af-3572-4ca0-b071-8e91b98680d0.png",
           "claimedAt": 1796873068560
+        },
+        {
+          "id": "1796873092678-32887",
+          "name": "Aiko",
+          "category": "Original",
+          "rarity": "Épico",
+          "value": 450,
+          "imageUrl": "https://nekos.best/api/v2/waifu/5bc84cbf-b2ea-4cbc-bf80-22931834ef73.png",
+          "claimedAt": 1796873097716
         }
       ],
       "stocks": {},
@@ -42507,7 +42516,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1796872432470,
-      "updatedAt": 1796873068560
+      "updatedAt": 1796873097716
     },
     "76639430025375@lid": {
       "jid": "76639430025375@lid",
@@ -42601,27 +42610,9 @@
         "imageUrl": "https://nekos.best/api/v2/waifu/9c1c197c-6e40-4ded-998d-adaff1929fe1.png",
         "claimedBy": null,
         "expiresAt": 1796873444831
-      },
-      "120363432082791765@g.us": {
-        "id": "1796873080562-57672",
-        "name": "Yui",
-        "category": "Juego",
-        "rarity": "Común",
-        "rarityEmoji": "⚪",
-        "value": 100,
-        "imageUrl": "https://nekos.best/api/v2/waifu/10f471e6-a802-4391-a163-12585a7d14e5.png",
-        "claimedBy": null,
-        "expiresAt": 1796873681007
       }
     },
     "moderationLog": [
-      {
-        "at": 1796827877609,
-        "chat": "120363432310142560@g.us",
-        "sender": "226650423828561@lid",
-        "action": "antilink:expulsar",
-        "reason": "enlace no permitido"
-      },
       {
         "at": 1796828089812,
         "chat": "120363432310142560@g.us",
@@ -43412,6 +43403,14 @@
         "action": "subbot:command",
         "command": "jadibot",
         "sub": "3244585917"
+      },
+      {
+        "at": 1796873135728,
+        "chat": "120363432310142560@g.us",
+        "sender": "276995896258574@lid",
+        "action": "subbot:command",
+        "command": "bots",
+        "sub": ""
       }
     ],
     "prefixes": null,
@@ -43646,6 +43645,6 @@
     "ownerAiEnabled": false
   },
   "stats": {
-    "commandsUsed": 11710
+    "commandsUsed": 11717
   }
 }
