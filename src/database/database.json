@@ -32393,7 +32393,7 @@
     "145028445958355@lid": {
       "jid": "145028445958355@lid",
       "name": "terriblemente hermosos.🌻",
-      "coins": 137,
+      "coins": 162,
       "bank": 0,
       "xp": 0,
       "level": 1,
@@ -32423,6 +32423,15 @@
           "value": 450,
           "imageUrl": "https://nekos.best/api/v2/waifu/a1d03ec7-2a62-4906-849b-b092fd918cdf.png",
           "claimedAt": 1796876420078
+        },
+        {
+          "id": "1796876555853-95371",
+          "name": "Kaito",
+          "category": "Juego",
+          "rarity": "Común",
+          "value": 100,
+          "imageUrl": "https://nekos.best/api/v2/waifu/cb59d87f-1c64-4418-8a4b-39cd34a308e4.png",
+          "claimedAt": 1796876560418
         }
       ],
       "stocks": {},
@@ -32453,7 +32462,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1796413915939,
-      "updatedAt": 1796876420078
+      "updatedAt": 1796876560418
     },
     "249306342768715@lid": {
       "jid": "249306342768715@lid",
@@ -42911,14 +42920,6 @@
     },
     "moderationLog": [
       {
-        "at": 1796864255210,
-        "chat": "120363431774564544@g.us",
-        "sender": "200811950919761@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
-      {
         "at": 1796864277778,
         "chat": "120363431774564544@g.us",
         "sender": "228815120908379@lid",
@@ -43711,6 +43712,14 @@
         "action": "subbot:command",
         "command": "jadibot",
         "sub": "573244585917"
+      },
+      {
+        "at": 1796876589844,
+        "chat": "120363415032484565@g.us",
+        "sender": "223506490982552@lid",
+        "action": "ownerai:denied",
+        "command": "ia",
+        "reason": "el remitente no es el owner"
       }
     ],
     "prefixes": null,
@@ -43945,6 +43954,6 @@
     "ownerAiEnabled": false
   },
   "stats": {
-    "commandsUsed": 11805
+    "commandsUsed": 11809
   }
 }
