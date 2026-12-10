@@ -42610,33 +42610,20 @@
         "imageUrl": "https://nekos.best/api/v2/waifu/9c1c197c-6e40-4ded-998d-adaff1929fe1.png",
         "claimedBy": null,
         "expiresAt": 1796873444831
+      },
+      "120363432082791765@g.us": {
+        "id": "1796873552117-667",
+        "name": "Daiki",
+        "category": "Juego",
+        "rarity": "Común",
+        "rarityEmoji": "⚪",
+        "value": 100,
+        "imageUrl": "https://nekos.best/api/v2/waifu/a1fcba43-36ec-46d1-8cb9-4cda1887b7a9.png",
+        "claimedBy": null,
+        "expiresAt": 1796874152881
       }
     },
     "moderationLog": [
-      {
-        "at": 1796831137071,
-        "chat": "120363415032484565@g.us",
-        "sender": "251222015656187@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
-      {
-        "at": 1796831753299,
-        "chat": "120363415664920531@g.us",
-        "sender": "141635790856294@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
-      {
-        "at": 1796831982398,
-        "chat": "120363415032484565@g.us",
-        "sender": "93454612832270@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
       {
         "at": 1796832075856,
         "chat": "120363432310142560@g.us",
@@ -43412,6 +43399,30 @@
         "action": "subbot:command",
         "command": "jadibot",
         "sub": "573244585917"
+      },
+      {
+        "at": 1796873313213,
+        "chat": "120363432310142560@g.us",
+        "sender": "262779655188647@lid",
+        "action": "ownerai:denied",
+        "command": "ia",
+        "reason": "el remitente no es el owner"
+      },
+      {
+        "at": 1796873565681,
+        "chat": "176102635008218@lid",
+        "sender": "176102635008218@lid",
+        "action": "subbot:command",
+        "command": "jadibot",
+        "sub": "573244585917"
+      },
+      {
+        "at": 1796873601018,
+        "chat": "120363432310142560@g.us",
+        "sender": "176102635008218@lid",
+        "action": "subbot:command",
+        "command": "jadibot",
+        "sub": "573244585917"
       }
     ],
     "prefixes": null,
@@ -43646,6 +43657,6 @@
     "ownerAiEnabled": false
   },
   "stats": {
-    "commandsUsed": 11720
+    "commandsUsed": 11730
   }
 }
