@@ -3212,7 +3212,7 @@
     "223506490982552@lid": {
       "jid": "223506490982552@lid",
       "name": "denji",
-      "coins": 5223,
+      "coins": 5478,
       "bank": 0,
       "xp": 18,
       "level": 1,
@@ -3242,6 +3242,24 @@
           "value": 220,
           "imageUrl": "https://nekos.best/api/v2/waifu/c1afef4b-3102-4a8e-bd78-6b24323d4e49.png",
           "claimedAt": 1796872540095
+        },
+        {
+          "id": "1796872741556-40020",
+          "name": "Kaito",
+          "category": "Juego",
+          "rarity": "Raro",
+          "value": 220,
+          "imageUrl": "https://nekos.best/api/v2/waifu/7ef9b541-81fd-4310-bb84-5e99b3a9ec17.png",
+          "claimedAt": 1796872747577
+        },
+        {
+          "id": "1796872754160-41018",
+          "name": "Noa",
+          "category": "Juego",
+          "rarity": "Legendario",
+          "value": 800,
+          "imageUrl": "https://nekos.best/api/v2/waifu/3370cf83-10ee-4f59-b9f7-ce3204ee3e14.png",
+          "claimedAt": 1796872760902
         }
       ],
       "stocks": {},
@@ -3272,7 +3290,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795643199526,
-      "updatedAt": 1796872540096,
+      "updatedAt": 1796872760902,
       "lastWork": 1795879889242
     },
     "212554240508021@lid": {
@@ -42348,7 +42366,7 @@
     "27505524216028@lid": {
       "jid": "27505524216028@lid",
       "name": "~reze§",
-      "coins": 449,
+      "coins": 504,
       "bank": 0,
       "xp": 0,
       "level": 1,
@@ -42396,6 +42414,15 @@
           "value": 800,
           "imageUrl": "https://nekos.best/api/v2/waifu/1b87bf79-2c80-4763-8c58-ada3510fe7fe.png",
           "claimedAt": 1796872610985
+        },
+        {
+          "id": "1796872696055-8023",
+          "name": "Kanon",
+          "category": "Anime",
+          "rarity": "Raro",
+          "value": 220,
+          "imageUrl": "https://nekos.best/api/v2/waifu/33b8a020-830c-40d8-8d5a-588c7bcfd676.png",
+          "claimedAt": 1796872707766
         }
       ],
       "stocks": {},
@@ -42426,7 +42453,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1796872432470,
-      "updatedAt": 1796872610985
+      "updatedAt": 1796872707766
     }
   },
   "settings": {
@@ -42463,17 +42490,6 @@
         "imageUrl": "https://nekos.best/api/v2/waifu/d26b043c-a0e8-4f49-b729-6d3183fe0135.png",
         "claimedBy": null,
         "expiresAt": 1796570633674
-      },
-      "120363432082791765@g.us": {
-        "id": "1796872696055-8023",
-        "name": "Kanon",
-        "category": "Anime",
-        "rarity": "Raro",
-        "rarityEmoji": "💙",
-        "value": 220,
-        "imageUrl": "https://nekos.best/api/v2/waifu/33b8a020-830c-40d8-8d5a-588c7bcfd676.png",
-        "claimedBy": null,
-        "expiresAt": 1796873296522
       }
     },
     "moderationLog": [
@@ -43506,6 +43522,6 @@
     "ownerAiEnabled": false
   },
   "stats": {
-    "commandsUsed": 11660
+    "commandsUsed": 11671
   }
 }
