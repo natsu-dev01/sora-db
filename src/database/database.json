@@ -42375,7 +42375,7 @@
     "27505524216028@lid": {
       "jid": "27505524216028@lid",
       "name": "~reze§",
-      "coins": 559,
+      "coins": 614,
       "bank": 0,
       "xp": 0,
       "level": 1,
@@ -42441,6 +42441,15 @@
           "value": 220,
           "imageUrl": "https://nekos.best/api/v2/waifu/e35b9ef8-5d6c-4d26-86ca-318eacdcf1e0.png",
           "claimedAt": 1796872837919
+        },
+        {
+          "id": "1796872860369-93776",
+          "name": "Hiro",
+          "category": "Manga",
+          "rarity": "Raro",
+          "value": 220,
+          "imageUrl": "https://nekos.best/api/v2/waifu/f58814fb-dfcd-40d9-8767-066e326940db.png",
+          "claimedAt": 1796872868283
         }
       ],
       "stocks": {},
@@ -42471,7 +42480,53 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1796872432470,
-      "updatedAt": 1796872837919
+      "updatedAt": 1796872868283
+    },
+    "76639430025375@lid": {
+      "jid": "76639430025375@lid",
+      "name": "kevinloaisiga773",
+      "coins": 0,
+      "bank": 0,
+      "xp": 0,
+      "level": 1,
+      "lastDaily": 0,
+      "dailyStreak": 0,
+      "bestStreak": 0,
+      "streakShields": 0,
+      "missions": null,
+      "lastChest": 0,
+      "lastInterest": 0,
+      "inventory": [],
+      "characters": [],
+      "stocks": {},
+      "farm": null,
+      "businesses": {},
+      "insuranceUntil": 0,
+      "lastTrivia": 0,
+      "lastMemoria": 0,
+      "lastBingo": 0,
+      "lastRusa": 0,
+      "lastAhorcado": 0,
+      "lastTres": 0,
+      "lastAdivina": 0,
+      "lastMayor": 0,
+      "lastMazmorra": 0,
+      "lastPenales": 0,
+      "lastTesoro": 0,
+      "birthday": "",
+      "pet": null,
+      "loanPrincipal": 0,
+      "loanDebt": 0,
+      "loanDue": 0,
+      "premium": false,
+      "premiumSince": 0,
+      "premiumUntil": 0,
+      "creditCard": false,
+      "creditLimit": 0,
+      "creditDebt": 0,
+      "registered": false,
+      "createdAt": 1796872869155,
+      "updatedAt": 1796872869156
     }
   },
   "settings": {
@@ -42509,17 +42564,6 @@
         "claimedBy": null,
         "expiresAt": 1796570633674
       },
-      "120363432082791765@g.us": {
-        "id": "1796872860369-93776",
-        "name": "Hiro",
-        "category": "Manga",
-        "rarity": "Raro",
-        "rarityEmoji": "💙",
-        "value": 220,
-        "imageUrl": "https://nekos.best/api/v2/waifu/f58814fb-dfcd-40d9-8767-066e326940db.png",
-        "claimedBy": null,
-        "expiresAt": 1796873460827
-      },
       "120363432310142560@g.us": {
         "id": "1796872844529-69695",
         "name": "Noa",
@@ -42533,14 +42577,6 @@
       }
     },
     "moderationLog": [
-      {
-        "at": 1796814564595,
-        "chat": "120363432310142560@g.us",
-        "sender": "276995896258574@lid",
-        "action": "ban",
-        "target": "39437161504953@lid",
-        "reason": ""
-      },
       {
         "at": 1796818057292,
         "chat": "120363432310142560@g.us",
@@ -43328,6 +43364,14 @@
         "action": "ownerai:denied",
         "command": "ia",
         "reason": "el remitente no es el owner"
+      },
+      {
+        "at": 1796872905196,
+        "chat": "120363432082791765@g.us",
+        "sender": "223506490982552@lid",
+        "action": "ownerai:denied",
+        "command": "ia",
+        "reason": "el remitente no es el owner"
       }
     ],
     "prefixes": null,
@@ -43562,6 +43606,6 @@
     "ownerAiEnabled": false
   },
   "stats": {
-    "commandsUsed": 11685
+    "commandsUsed": 11690
   }
 }
