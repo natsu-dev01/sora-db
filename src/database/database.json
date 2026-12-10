@@ -42325,6 +42325,52 @@
       "registered": false,
       "createdAt": 1796872239033,
       "updatedAt": 1796872239033
+    },
+    "27505524216028@lid": {
+      "jid": "27505524216028@lid",
+      "name": "~reze§",
+      "coins": 0,
+      "bank": 0,
+      "xp": 0,
+      "level": 1,
+      "lastDaily": 0,
+      "dailyStreak": 0,
+      "bestStreak": 0,
+      "streakShields": 0,
+      "missions": null,
+      "lastChest": 0,
+      "lastInterest": 0,
+      "inventory": [],
+      "characters": [],
+      "stocks": {},
+      "farm": null,
+      "businesses": {},
+      "insuranceUntil": 0,
+      "lastTrivia": 0,
+      "lastMemoria": 0,
+      "lastBingo": 0,
+      "lastRusa": 0,
+      "lastAhorcado": 0,
+      "lastTres": 0,
+      "lastAdivina": 0,
+      "lastMayor": 0,
+      "lastMazmorra": 0,
+      "lastPenales": 0,
+      "lastTesoro": 0,
+      "birthday": "",
+      "pet": null,
+      "loanPrincipal": 0,
+      "loanDebt": 0,
+      "loanDue": 0,
+      "premium": false,
+      "premiumSince": 0,
+      "premiumUntil": 0,
+      "creditCard": false,
+      "creditLimit": 0,
+      "creditDebt": 0,
+      "registered": false,
+      "createdAt": 1796872432470,
+      "updatedAt": 1796872432471
     }
   },
   "settings": {
@@ -42361,6 +42407,28 @@
         "imageUrl": "https://nekos.best/api/v2/waifu/d26b043c-a0e8-4f49-b729-6d3183fe0135.png",
         "claimedBy": null,
         "expiresAt": 1796570633674
+      },
+      "120363415032484565@g.us": {
+        "id": "1796872424398-17030",
+        "name": "Takumi",
+        "category": "Anime",
+        "rarity": "Épico",
+        "rarityEmoji": "💜",
+        "value": 450,
+        "imageUrl": "https://nekos.best/api/v2/waifu/76749eca-1ada-4a19-ad67-5e3711500dba.png",
+        "claimedBy": null,
+        "expiresAt": 1796873025640
+      },
+      "120363432082791765@g.us": {
+        "id": "1796872432471-69305",
+        "name": "Yumi",
+        "category": "Juego",
+        "rarity": "Común",
+        "rarityEmoji": "⚪",
+        "value": 100,
+        "imageUrl": "https://nekos.best/api/v2/waifu/db68128e-a3f2-4817-aece-356ee14ee219.png",
+        "claimedBy": null,
+        "expiresAt": 1796873033624
       }
     },
     "moderationLog": [
@@ -43392,6 +43460,6 @@
     "ownerAiEnabled": false
   },
   "stats": {
-    "commandsUsed": 11625
+    "commandsUsed": 11628
   }
 }
