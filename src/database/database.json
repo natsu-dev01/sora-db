@@ -134,7 +134,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287891296,
-      "updatedAt": 1796926135415,
+      "updatedAt": 1796926674607,
       "lastWork": 1795818503219,
       "lastFish": 1795495994682,
       "lastMine": 1795818499375,
@@ -33859,7 +33859,7 @@
     "199274033868983@lid": {
       "jid": "199274033868983@lid",
       "name": "•➸⃝ ᴊʏꜱʟᴅ",
-      "coins": 648,
+      "coins": 3205,
       "bank": 0,
       "xp": 29,
       "level": 1,
@@ -33880,6 +33880,16 @@
           "value": 100,
           "imageUrl": "https://nekos.best/api/v2/waifu/6b8a9ef1-a43e-47f0-9023-f11bd096484f.png",
           "claimedAt": 1796434158952
+        },
+        {
+          "id": "1796926631049-90741",
+          "name": "Bulma",
+          "category": "Anime",
+          "series": "Dragon Ball",
+          "rarity": "Épico",
+          "value": 10230,
+          "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/14/280893.jpg",
+          "claimedAt": 1796926642379
         }
       ],
       "stocks": {},
@@ -33910,7 +33920,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1796434121180,
-      "updatedAt": 1796434158952,
+      "updatedAt": 1796926642380,
       "lastWork": 1796434145963
     },
     "93600591437874@lid": {
@@ -43887,30 +43897,9 @@
         "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/9/299417.jpg",
         "claimedBy": null,
         "expiresAt": 1796925934854
-      },
-      "120363405079498012@g.us": {
-        "id": "1796926614268-46694",
-        "name": "Sui",
-        "category": "Anime",
-        "series": "Mushishi",
-        "rarity": "Raro",
-        "rarityEmoji": "💙",
-        "value": 2024,
-        "favorites": 13495,
-        "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/13/58068.jpg",
-        "claimedBy": null,
-        "expiresAt": 1796927214269
       }
     },
     "moderationLog": [
-      {
-        "at": 1796879415940,
-        "chat": "120363432310142560@g.us",
-        "sender": "176102635008218@lid",
-        "action": "subbot:command",
-        "command": "jadibot",
-        "sub": "stop"
-      },
       {
         "at": 1796880039739,
         "chat": "120363405079498012@g.us",
@@ -44700,6 +44689,14 @@
         "sender": "71730685018345@lid",
         "action": "antilink:expulsar",
         "reason": "enlace no permitido"
+      },
+      {
+        "at": 1796926674607,
+        "chat": "276995896258574@lid",
+        "sender": "276995896258574@lid",
+        "action": "subbot:command",
+        "command": "bots",
+        "sub": ""
       }
     ],
     "prefixes": null,
@@ -44944,6 +44941,6 @@
     "ownerAiEnabled": false
   },
   "stats": {
-    "commandsUsed": 12220
+    "commandsUsed": 12224
   }
 }
