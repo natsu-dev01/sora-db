@@ -42375,7 +42375,7 @@
     "27505524216028@lid": {
       "jid": "27505524216028@lid",
       "name": "~reze§",
-      "coins": 814,
+      "coins": 1038,
       "bank": 0,
       "xp": 0,
       "level": 1,
@@ -42459,6 +42459,24 @@
           "value": 800,
           "imageUrl": "https://nekos.best/api/v2/waifu/c60e0e97-5f9f-4aff-aa31-e1659026c148.png",
           "claimedAt": 1796872981825
+        },
+        {
+          "id": "1796873021935-74709",
+          "name": "Hana",
+          "category": "Vocaloid",
+          "rarity": "Épico",
+          "value": 450,
+          "imageUrl": "https://nekos.best/api/v2/waifu/01f76ce6-4ceb-41c4-89c4-057fa15780b2.png",
+          "claimedAt": 1796873026382
+        },
+        {
+          "id": "1796873064251-21323",
+          "name": "Rei",
+          "category": "Anime",
+          "rarity": "Épico",
+          "value": 450,
+          "imageUrl": "https://nekos.best/api/v2/waifu/23c759af-3572-4ca0-b071-8e91b98680d0.png",
+          "claimedAt": 1796873068560
         }
       ],
       "stocks": {},
@@ -42489,7 +42507,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1796872432470,
-      "updatedAt": 1796872981826
+      "updatedAt": 1796873068560
     },
     "76639430025375@lid": {
       "jid": "76639430025375@lid",
@@ -43617,6 +43635,6 @@
     "ownerAiEnabled": false
   },
   "stats": {
-    "commandsUsed": 11699
+    "commandsUsed": 11708
   }
 }
