@@ -43887,6 +43887,19 @@
         "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/9/299417.jpg",
         "claimedBy": null,
         "expiresAt": 1796925934854
+      },
+      "120363405079498012@g.us": {
+        "id": "1796926614268-46694",
+        "name": "Sui",
+        "category": "Anime",
+        "series": "Mushishi",
+        "rarity": "Raro",
+        "rarityEmoji": "💙",
+        "value": 2024,
+        "favorites": 13495,
+        "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/13/58068.jpg",
+        "claimedBy": null,
+        "expiresAt": 1796927214269
       }
     },
     "moderationLog": [
@@ -44931,6 +44944,6 @@
     "ownerAiEnabled": false
   },
   "stats": {
-    "commandsUsed": 12217
+    "commandsUsed": 12220
   }
 }
