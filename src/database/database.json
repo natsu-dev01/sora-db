@@ -2106,7 +2106,7 @@
     },
     "237919881158851@lid": {
       "jid": "237919881158851@lid",
-      "name": "",
+      "name": "Akame",
       "coins": 12342,
       "bank": 0,
       "xp": 0,
@@ -2148,7 +2148,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795496750368,
-      "updatedAt": 1795496750368
+      "updatedAt": 1796932218967
     },
     "150062483169505@lid": {
       "jid": "150062483169505@lid",
@@ -45203,6 +45203,6 @@
     "ownerAiEnabled": false
   },
   "stats": {
-    "commandsUsed": 12381
+    "commandsUsed": 12384
   }
 }

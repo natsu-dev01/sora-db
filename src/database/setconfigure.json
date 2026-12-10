@@ -334,7 +334,7 @@
     "antiRaid": false,
     "filterWordsEnabled": false,
     "filterWords": [],
-    "muted": true,
+    "muted": false,
     "auction": null,
     "tournament": null,
     "giveaway": null,
@@ -342,7 +342,7 @@
     "market": [],
     "jid": "120363405079498012@g.us",
     "createdAt": 1794949471686,
-    "updatedAt": 1796927670138,
+    "updatedAt": 1796932218968,
     "hours": {
       "tz": "America/Tegucigalpa",
       "open": "06:00",
