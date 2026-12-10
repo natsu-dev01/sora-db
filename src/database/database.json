@@ -42517,7 +42517,7 @@
     "27505524216028@lid": {
       "jid": "27505524216028@lid",
       "name": "~reze§",
-      "coins": 9937,
+      "coins": 12586,
       "bank": 0,
       "xp": 0,
       "level": 1,
@@ -42676,6 +42676,16 @@
           "value": 13439,
           "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/7/299404.jpg",
           "claimedAt": 1796931866749
+        },
+        {
+          "id": "1796931916972-61182",
+          "name": "Zenitsu Agatsuma",
+          "category": "Anime",
+          "series": "Kimetsu no Yaiba",
+          "rarity": "Épico",
+          "value": 10597,
+          "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/10/459689.jpg",
+          "claimedAt": 1796931921627
         }
       ],
       "stocks": {},
@@ -42706,7 +42716,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1796872432470,
-      "updatedAt": 1796931866749
+      "updatedAt": 1796931921627
     },
     "76639430025375@lid": {
       "jid": "76639430025375@lid",
@@ -44144,19 +44154,6 @@
         "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/12/181511.jpg",
         "claimedBy": null,
         "expiresAt": 1796926696301
-      },
-      "120363432082791765@g.us": {
-        "id": "1796931916972-61182",
-        "name": "Zenitsu Agatsuma",
-        "category": "Anime",
-        "series": "Kimetsu no Yaiba",
-        "rarity": "Épico",
-        "rarityEmoji": "💜",
-        "value": 10597,
-        "favorites": 70647,
-        "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/10/459689.jpg",
-        "claimedBy": null,
-        "expiresAt": 1796932516972
       }
     },
     "moderationLog": [
@@ -45196,6 +45193,6 @@
     "ownerAiEnabled": false
   },
   "stats": {
-    "commandsUsed": 12371
+    "commandsUsed": 12372
   }
 }
