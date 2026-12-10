@@ -3212,7 +3212,7 @@
     "223506490982552@lid": {
       "jid": "223506490982552@lid",
       "name": "denji",
-      "coins": 5503,
+      "coins": 5615,
       "bank": 0,
       "xp": 18,
       "level": 1,
@@ -3269,6 +3269,15 @@
           "value": 100,
           "imageUrl": "https://nekos.best/api/v2/waifu/acc493f7-1658-4653-99f4-ab707531b2ec.png",
           "claimedAt": 1796872782133
+        },
+        {
+          "id": "1796918829936-30843",
+          "name": "Mai",
+          "category": "Anime",
+          "rarity": "Épico",
+          "value": 450,
+          "imageUrl": "https://nekos.best/api/v2/waifu/241e30c2-495a-441a-afb8-633f035883b1.png",
+          "claimedAt": 1796918839757
         }
       ],
       "stocks": {},
@@ -3299,7 +3308,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795643199526,
-      "updatedAt": 1796872782134,
+      "updatedAt": 1796918839758,
       "lastWork": 1795879889242
     },
     "212554240508021@lid": {
@@ -42412,7 +42421,7 @@
     "27505524216028@lid": {
       "jid": "27505524216028@lid",
       "name": "~reze§",
-      "coins": 1150,
+      "coins": 1205,
       "bank": 0,
       "xp": 0,
       "level": 1,
@@ -42523,6 +42532,15 @@
           "value": 450,
           "imageUrl": "https://nekos.best/api/v2/waifu/5bc84cbf-b2ea-4cbc-bf80-22931834ef73.png",
           "claimedAt": 1796873097716
+        },
+        {
+          "id": "1796918849549-84735",
+          "name": "Noa",
+          "category": "Anime",
+          "rarity": "Raro",
+          "value": 220,
+          "imageUrl": "https://nekos.best/api/v2/waifu/210f55bc-02a9-469d-ac9b-0958f700da6e.png",
+          "claimedAt": 1796918857075
         }
       ],
       "stocks": {},
@@ -42553,7 +42571,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1796872432470,
-      "updatedAt": 1796873097716
+      "updatedAt": 1796918857075
     },
     "76639430025375@lid": {
       "jid": "76639430025375@lid",
@@ -43143,6 +43161,52 @@
       "registered": false,
       "createdAt": 1796915757568,
       "updatedAt": 1796915757568
+    },
+    "67259942854866@lid": {
+      "jid": "67259942854866@lid",
+      "name": "𝑲𝒓𝒊𝒔",
+      "coins": 0,
+      "bank": 0,
+      "xp": 0,
+      "level": 1,
+      "lastDaily": 0,
+      "dailyStreak": 0,
+      "bestStreak": 0,
+      "streakShields": 0,
+      "missions": null,
+      "lastChest": 0,
+      "lastInterest": 0,
+      "inventory": [],
+      "characters": [],
+      "stocks": {},
+      "farm": null,
+      "businesses": {},
+      "insuranceUntil": 0,
+      "lastTrivia": 0,
+      "lastMemoria": 0,
+      "lastBingo": 0,
+      "lastRusa": 0,
+      "lastAhorcado": 0,
+      "lastTres": 0,
+      "lastAdivina": 0,
+      "lastMayor": 0,
+      "lastMazmorra": 0,
+      "lastPenales": 0,
+      "lastTesoro": 0,
+      "birthday": "",
+      "pet": null,
+      "loanPrincipal": 0,
+      "loanDebt": 0,
+      "loanDue": 0,
+      "premium": false,
+      "premiumSince": 0,
+      "premiumUntil": 0,
+      "creditCard": false,
+      "creditLimit": 0,
+      "creditDebt": 0,
+      "registered": false,
+      "createdAt": 1796918836664,
+      "updatedAt": 1796918836665
     }
   },
   "settings": {
@@ -43192,15 +43256,15 @@
         "expiresAt": 1796873444831
       },
       "120363432082791765@g.us": {
-        "id": "1796873552117-667",
-        "name": "Daiki",
-        "category": "Juego",
+        "id": "1796918870446-41176",
+        "name": "Noa",
+        "category": "Manga",
         "rarity": "Común",
         "rarityEmoji": "⚪",
         "value": 100,
-        "imageUrl": "https://nekos.best/api/v2/waifu/a1fcba43-36ec-46d1-8cb9-4cda1887b7a9.png",
+        "imageUrl": "https://nekos.best/api/v2/waifu/1a5191ef-fa5d-4137-9fff-6e20fc9fc853.png",
         "claimedBy": null,
-        "expiresAt": 1796874152881
+        "expiresAt": 1796919470871
       }
     },
     "moderationLog": [
@@ -44239,6 +44303,6 @@
     "ownerAiEnabled": false
   },
   "stats": {
-    "commandsUsed": 11984
+    "commandsUsed": 11992
   }
 }
