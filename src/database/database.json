@@ -44039,38 +44039,6 @@
     },
     "moderationLog": [
       {
-        "at": 1796920866515,
-        "chat": "120363413374922544@g.us",
-        "sender": "176102635008218@lid",
-        "action": "subbot:command",
-        "command": "bots",
-        "sub": ""
-      },
-      {
-        "at": 1796920963569,
-        "chat": "120363432310142560@g.us",
-        "sender": "176102635008218@lid",
-        "action": "subbot:command",
-        "command": "jadibot",
-        "sub": "573244585917"
-      },
-      {
-        "at": 1796920999025,
-        "chat": "78336646750362@lid",
-        "sender": "78336646750362@lid",
-        "action": "subbot:command",
-        "command": "jadibot",
-        "sub": "51"
-      },
-      {
-        "at": 1796921107708,
-        "chat": "120363432310142560@g.us",
-        "sender": "208465247084736@lid",
-        "action": "subbot:command",
-        "command": "jadibot",
-        "sub": "51949750455"
-      },
-      {
         "at": 1796921222818,
         "chat": "120363432310142560@g.us",
         "sender": "15663913562193@lid",
@@ -44831,6 +44799,38 @@
         "action": "ownerai:denied",
         "command": "ia",
         "reason": "el remitente no es el owner"
+      },
+      {
+        "at": 1796929745277,
+        "chat": "120363431774564544@g.us",
+        "sender": "104995475222734@lid",
+        "action": "ownerai:denied",
+        "command": "ia",
+        "reason": "el remitente no es el owner"
+      },
+      {
+        "at": 1796929753535,
+        "chat": "120363408323095289@g.us",
+        "sender": "47017594228920@lid",
+        "action": "ownerai:denied",
+        "command": "ia",
+        "reason": "el remitente no es el owner"
+      },
+      {
+        "at": 1796929756511,
+        "chat": "120363408323095289@g.us",
+        "sender": "47017594228920@lid",
+        "action": "ownerai:denied",
+        "command": "ia",
+        "reason": "el remitente no es el owner"
+      },
+      {
+        "at": 1796929764935,
+        "chat": "120363432310142560@g.us",
+        "sender": "108366370189346@lid",
+        "action": "subbot:command",
+        "command": "jadibot",
+        "sub": "593"
       }
     ],
     "prefixes": null,
@@ -45075,6 +45075,6 @@
     "ownerAiEnabled": false
   },
   "stats": {
-    "commandsUsed": 12274
+    "commandsUsed": 12280
   }
 }
