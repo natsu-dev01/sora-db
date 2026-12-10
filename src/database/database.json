@@ -3212,7 +3212,7 @@
     "223506490982552@lid": {
       "jid": "223506490982552@lid",
       "name": "denji",
-      "coins": 5168,
+      "coins": 5223,
       "bank": 0,
       "xp": 18,
       "level": 1,
@@ -3233,6 +3233,15 @@
           "value": 450,
           "imageUrl": "https://nekos.best/api/v2/waifu/76749eca-1ada-4a19-ad67-5e3711500dba.png",
           "claimedAt": 1796872442568
+        },
+        {
+          "id": "1796872534762-8022",
+          "name": "Sora",
+          "category": "Original",
+          "rarity": "Raro",
+          "value": 220,
+          "imageUrl": "https://nekos.best/api/v2/waifu/c1afef4b-3102-4a8e-bd78-6b24323d4e49.png",
+          "claimedAt": 1796872540095
         }
       ],
       "stocks": {},
@@ -3263,7 +3272,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795643199526,
-      "updatedAt": 1796872442569,
+      "updatedAt": 1796872540096,
       "lastWork": 1795879889242
     },
     "212554240508021@lid": {
@@ -42339,7 +42348,7 @@
     "27505524216028@lid": {
       "jid": "27505524216028@lid",
       "name": "~reze§",
-      "coins": 137,
+      "coins": 249,
       "bank": 0,
       "xp": 0,
       "level": 1,
@@ -42369,6 +42378,15 @@
           "value": 450,
           "imageUrl": "https://nekos.best/api/v2/waifu/fea04e80-3fa8-4d29-b050-bbef2fe0ff84.png",
           "claimedAt": 1796872493054
+        },
+        {
+          "id": "1796872523864-40998",
+          "name": "Aiko",
+          "category": "Original",
+          "rarity": "Épico",
+          "value": 450,
+          "imageUrl": "https://nekos.best/api/v2/waifu/0a4f863b-03c5-443a-8f41-c956033e9c19.png",
+          "claimedAt": 1796872529630
         }
       ],
       "stocks": {},
@@ -42399,7 +42417,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1796872432470,
-      "updatedAt": 1796872493054
+      "updatedAt": 1796872529631
     }
   },
   "settings": {
@@ -42436,6 +42454,17 @@
         "imageUrl": "https://nekos.best/api/v2/waifu/d26b043c-a0e8-4f49-b729-6d3183fe0135.png",
         "claimedBy": null,
         "expiresAt": 1796570633674
+      },
+      "120363432082791765@g.us": {
+        "id": "1796872582734-53716",
+        "name": "Emi",
+        "category": "Fantasia",
+        "rarity": "Común",
+        "rarityEmoji": "⚪",
+        "value": 100,
+        "imageUrl": "https://nekos.best/api/v2/waifu/6b8a9ef1-a43e-47f0-9023-f11bd096484f.png",
+        "claimedBy": null,
+        "expiresAt": 1796873183189
       }
     },
     "moderationLog": [
@@ -43468,6 +43497,6 @@
     "ownerAiEnabled": false
   },
   "stats": {
-    "commandsUsed": 11635
+    "commandsUsed": 11642
   }
 }
