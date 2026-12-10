@@ -3212,7 +3212,7 @@
     "223506490982552@lid": {
       "jid": "223506490982552@lid",
       "name": "denji",
-      "coins": 5615,
+      "coins": 5720,
       "bank": 0,
       "xp": 18,
       "level": 1,
@@ -3278,6 +3278,33 @@
           "value": 450,
           "imageUrl": "https://nekos.best/api/v2/waifu/241e30c2-495a-441a-afb8-633f035883b1.png",
           "claimedAt": 1796918839757
+        },
+        {
+          "id": "1796918902263-11624",
+          "name": "Kaori",
+          "category": "Anime",
+          "rarity": "Raro",
+          "value": 220,
+          "imageUrl": "https://nekos.best/api/v2/waifu/e3b31722-95c1-4e3f-8d58-3ad67d4e6c54.png",
+          "claimedAt": 1796918906533
+        },
+        {
+          "id": "1796918932943-10390",
+          "name": "Sora",
+          "category": "Original",
+          "rarity": "Común",
+          "value": 100,
+          "imageUrl": "https://nekos.best/api/v2/waifu/88e2b2b6-4aa4-4563-873a-d2a5985eebf9.png",
+          "claimedAt": 1796918936637
+        },
+        {
+          "id": "1796918938721-62875",
+          "name": "Haruto",
+          "category": "Juego",
+          "rarity": "Común",
+          "value": 100,
+          "imageUrl": "https://nekos.best/api/v2/waifu/81f90228-30b6-4b3e-a365-2311449c1ecb.png",
+          "claimedAt": 1796918943117
         }
       ],
       "stocks": {},
@@ -3308,7 +3335,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795643199526,
-      "updatedAt": 1796918839758,
+      "updatedAt": 1796918943117,
       "lastWork": 1795879889242
     },
     "212554240508021@lid": {
@@ -42421,7 +42448,7 @@
     "27505524216028@lid": {
       "jid": "27505524216028@lid",
       "name": "~reze§",
-      "coins": 1205,
+      "coins": 1260,
       "bank": 0,
       "xp": 0,
       "level": 1,
@@ -42541,6 +42568,15 @@
           "value": 220,
           "imageUrl": "https://nekos.best/api/v2/waifu/210f55bc-02a9-469d-ac9b-0958f700da6e.png",
           "claimedAt": 1796918857075
+        },
+        {
+          "id": "1796918947216-64893",
+          "name": "Kaori",
+          "category": "Original",
+          "rarity": "Raro",
+          "value": 220,
+          "imageUrl": "https://nekos.best/api/v2/waifu/15115651-f8d5-41b5-a21c-9814df26120c.png",
+          "claimedAt": 1796918950346
         }
       ],
       "stocks": {},
@@ -42571,7 +42607,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1796872432470,
-      "updatedAt": 1796918857075
+      "updatedAt": 1796918950346
     },
     "76639430025375@lid": {
       "jid": "76639430025375@lid",
@@ -43254,17 +43290,6 @@
         "imageUrl": "https://nekos.best/api/v2/waifu/9c1c197c-6e40-4ded-998d-adaff1929fe1.png",
         "claimedBy": null,
         "expiresAt": 1796873444831
-      },
-      "120363432082791765@g.us": {
-        "id": "1796918870446-41176",
-        "name": "Noa",
-        "category": "Manga",
-        "rarity": "Común",
-        "rarityEmoji": "⚪",
-        "value": 100,
-        "imageUrl": "https://nekos.best/api/v2/waifu/1a5191ef-fa5d-4137-9fff-6e20fc9fc853.png",
-        "claimedBy": null,
-        "expiresAt": 1796919470871
       }
     },
     "moderationLog": [
@@ -44303,6 +44328,6 @@
     "ownerAiEnabled": false
   },
   "stats": {
-    "commandsUsed": 11992
+    "commandsUsed": 12009
   }
 }
