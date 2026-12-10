@@ -134,7 +134,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287891296,
-      "updatedAt": 1796926674607,
+      "updatedAt": 1796927249918,
       "lastWork": 1795818503219,
       "lastFish": 1795495994682,
       "lastMine": 1795818499375,
@@ -43901,38 +43901,6 @@
     },
     "moderationLog": [
       {
-        "at": 1796880590791,
-        "chat": "120363415664920531@g.us",
-        "sender": "141635790856294@lid",
-        "action": "subbot:command",
-        "command": "jadibot",
-        "sub": "generar"
-      },
-      {
-        "at": 1796885784982,
-        "chat": "120363405079498012@g.us",
-        "sender": "138049493168247@lid",
-        "action": "subbot:command",
-        "command": "bots",
-        "sub": ""
-      },
-      {
-        "at": 1796896077541,
-        "chat": "120363405079498012@g.us",
-        "sender": "105111573524728@lid",
-        "action": "subbot:command",
-        "command": "jadibot",
-        "sub": "generar"
-      },
-      {
-        "at": 1796898501328,
-        "chat": "120363432310142560@g.us",
-        "sender": "276995896258574@lid",
-        "action": "subbot:command",
-        "command": "bots",
-        "sub": ""
-      },
-      {
         "at": 1796898532932,
         "chat": "276995896258574@lid",
         "sender": "276995896258574@lid",
@@ -44697,6 +44665,38 @@
         "action": "subbot:command",
         "command": "jadibot",
         "sub": "573244585917"
+      },
+      {
+        "at": 1796927241832,
+        "chat": "120363408323095289@g.us",
+        "sender": "47017594228920@lid",
+        "action": "ownerai:denied",
+        "command": "ia",
+        "reason": "el remitente no es el owner"
+      },
+      {
+        "at": 1796927244012,
+        "chat": "120363432310142560@g.us",
+        "sender": "276995896258574@lid",
+        "action": "ban",
+        "target": "174591175618605@lid",
+        "reason": ""
+      },
+      {
+        "at": 1796927249918,
+        "chat": "120363432310142560@g.us",
+        "sender": "276995896258574@lid",
+        "action": "subbot:command",
+        "command": "bots",
+        "sub": ""
+      },
+      {
+        "at": 1796927298369,
+        "chat": "120363408323095289@g.us",
+        "sender": "47017594228920@lid",
+        "action": "ownerai:denied",
+        "command": "ia",
+        "reason": "el remitente no es el owner"
       }
     ],
     "prefixes": null,
@@ -44941,6 +44941,6 @@
     "ownerAiEnabled": false
   },
   "stats": {
-    "commandsUsed": 12230
+    "commandsUsed": 12235
   }
 }

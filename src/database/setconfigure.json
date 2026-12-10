@@ -259,6 +259,16 @@
         "reason": "",
         "by": "276995896258574@lid",
         "at": 1796814564595
+      },
+      {
+        "jid": "174591175618605@lid",
+        "aliases": [
+          "174591175618605@lid",
+          "2348058997780@s.whatsapp.net"
+        ],
+        "reason": "",
+        "by": "276995896258574@lid",
+        "at": 1796927244011
       }
     ],
     "warnLimit": 5,
@@ -286,7 +296,7 @@
     "market": [],
     "jid": "120363432310142560@g.us",
     "createdAt": 1794832157566,
-    "updatedAt": 1796814564595
+    "updatedAt": 1796927244012
   },
   "120363405079498012@g.us": {
     "warns": {},
@@ -5841,7 +5851,15 @@
     "updatedAt": 1796872385339
   },
   "120363408323095289@g.us": {
-    "jid": "120363408323095289@g.us",
+    "warns": {},
+    "bans": [],
+    "warnLimit": 3,
+    "floodLimit": 8,
+    "raidLimit": 5,
+    "welcomeMsg": "",
+    "byeMsg": "",
+    "desc": "",
+    "rules": "",
     "welcome": false,
     "bye": false,
     "antilink": false,
@@ -5853,20 +5871,12 @@
     "filterWordsEnabled": false,
     "filterWords": [],
     "muted": false,
-    "warns": {},
-    "bans": [],
-    "warnLimit": 3,
-    "floodLimit": 8,
-    "raidLimit": 5,
-    "welcomeMsg": "",
-    "byeMsg": "",
-    "desc": "",
-    "rules": "",
     "auction": null,
     "tournament": null,
     "giveaway": null,
     "prediction": null,
     "market": [],
+    "jid": "120363408323095289@g.us",
     "createdAt": 1796875372656,
     "updatedAt": 1796875372656
   },
@@ -6261,7 +6271,15 @@
     "updatedAt": 1796925025877
   },
   "120363429882697149@g.us": {
-    "jid": "120363429882697149@g.us",
+    "warns": {},
+    "bans": [],
+    "warnLimit": 3,
+    "floodLimit": 8,
+    "raidLimit": 5,
+    "welcomeMsg": "",
+    "byeMsg": "",
+    "desc": "",
+    "rules": "",
     "welcome": false,
     "bye": false,
     "antilink": false,
@@ -6273,20 +6291,12 @@
     "filterWordsEnabled": false,
     "filterWords": [],
     "muted": false,
-    "warns": {},
-    "bans": [],
-    "warnLimit": 3,
-    "floodLimit": 8,
-    "raidLimit": 5,
-    "welcomeMsg": "",
-    "byeMsg": "",
-    "desc": "",
-    "rules": "",
     "auction": null,
     "tournament": null,
     "giveaway": null,
     "prediction": null,
     "market": [],
+    "jid": "120363429882697149@g.us",
     "createdAt": 1796925039049,
     "updatedAt": 1796925039049
   },
