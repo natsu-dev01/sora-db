@@ -134,7 +134,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287891296,
-      "updatedAt": 1796925501923,
+      "updatedAt": 1796925661817,
       "lastWork": 1795818503219,
       "lastFish": 1795495994682,
       "lastMine": 1795818499375,
@@ -43584,9 +43584,9 @@
     "135287191642269@lid": {
       "jid": "135287191642269@lid",
       "name": "Sasi.এ",
-      "coins": 51,
+      "coins": 293,
       "bank": 0,
-      "xp": 10,
+      "xp": 36,
       "level": 1,
       "lastDaily": 0,
       "dailyStreak": 0,
@@ -43625,9 +43625,9 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1796925292639,
-      "updatedAt": 1796925298646,
-      "lastCrime": 1796925292640,
-      "lastWork": 1796925298646
+      "updatedAt": 1796925642375,
+      "lastCrime": 1796925636557,
+      "lastWork": 1796925642375
     },
     "139741190176947@lid": {
       "jid": "139741190176947@lid",
@@ -43733,6 +43733,52 @@
       "registered": false,
       "createdAt": 1796925389547,
       "updatedAt": 1796925423628
+    },
+    "220353364258900@lid": {
+      "jid": "220353364258900@lid",
+      "name": "☠︎︎༒︎𝓐𝓷𝔃𝓸༒︎☠︎︎",
+      "coins": 0,
+      "bank": 0,
+      "xp": 0,
+      "level": 1,
+      "lastDaily": 0,
+      "dailyStreak": 0,
+      "bestStreak": 0,
+      "streakShields": 0,
+      "missions": null,
+      "lastChest": 0,
+      "lastInterest": 0,
+      "inventory": [],
+      "characters": [],
+      "stocks": {},
+      "farm": null,
+      "businesses": {},
+      "insuranceUntil": 0,
+      "lastTrivia": 0,
+      "lastMemoria": 0,
+      "lastBingo": 0,
+      "lastRusa": 0,
+      "lastAhorcado": 0,
+      "lastTres": 0,
+      "lastAdivina": 0,
+      "lastMayor": 0,
+      "lastMazmorra": 0,
+      "lastPenales": 0,
+      "lastTesoro": 0,
+      "birthday": "",
+      "pet": null,
+      "loanPrincipal": 0,
+      "loanDebt": 0,
+      "loanDue": 0,
+      "premium": false,
+      "premiumSince": 0,
+      "premiumUntil": 0,
+      "creditCard": false,
+      "creditLimit": 0,
+      "creditDebt": 0,
+      "registered": false,
+      "createdAt": 1796925648210,
+      "updatedAt": 1796925648210
     }
   },
   "settings": {
@@ -43771,17 +43817,17 @@
         "expiresAt": 1796570633674
       },
       "120363411466526170@g.us": {
-        "id": "1796925272463-92812",
-        "name": "Tomoya Okazaki",
+        "id": "1796925668471-19825",
+        "name": "Nate River",
         "category": "Anime",
-        "series": "Clannad: After Story",
-        "rarity": "Legendario",
-        "rarityEmoji": "🌟",
-        "value": 13556,
-        "favorites": 90375,
-        "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/6/508343.jpg",
+        "series": "Death Note",
+        "rarity": "Raro",
+        "rarityEmoji": "💙",
+        "value": 3868,
+        "favorites": 25784,
+        "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/13/77339.jpg",
         "claimedBy": null,
-        "expiresAt": 1796925872463
+        "expiresAt": 1796926268472
       },
       "120363432082791765@g.us": {
         "id": "1796925334853-39890",
@@ -43798,38 +43844,6 @@
       }
     },
     "moderationLog": [
-      {
-        "at": 1796874137112,
-        "chat": "120363432310142560@g.us",
-        "sender": "276995896258574@lid",
-        "action": "subbot:command",
-        "command": "bots",
-        "sub": ""
-      },
-      {
-        "at": 1796874324384,
-        "chat": "120363432310142560@g.us",
-        "sender": "276995896258574@lid",
-        "action": "subbot:command",
-        "command": "bots",
-        "sub": ""
-      },
-      {
-        "at": 1796874371402,
-        "chat": "120363432310142560@g.us",
-        "sender": "176102635008218@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
-      {
-        "at": 1796874442470,
-        "chat": "120363432310142560@g.us",
-        "sender": "176102635008218@lid",
-        "action": "subbot:command",
-        "command": "jadibot",
-        "sub": "573244585917"
-      },
       {
         "at": 1796874495085,
         "chat": "120363432310142560@g.us",
@@ -44596,6 +44610,38 @@
         "action": "ownerai:denied",
         "command": "ia",
         "reason": "el remitente no es el owner"
+      },
+      {
+        "at": 1796925645051,
+        "chat": "120363411466526170@g.us",
+        "sender": "220353364258900@lid",
+        "action": "ownerai:denied",
+        "command": "ia",
+        "reason": "el remitente no es el owner"
+      },
+      {
+        "at": 1796925648210,
+        "chat": "120363411466526170@g.us",
+        "sender": "220353364258900@lid",
+        "action": "subbot:command",
+        "command": "bots",
+        "sub": ""
+      },
+      {
+        "at": 1796925653283,
+        "chat": "120363432310142560@g.us",
+        "sender": "276995896258574@lid",
+        "action": "subbot:command",
+        "command": "jadibot",
+        "sub": "logout"
+      },
+      {
+        "at": 1796925661817,
+        "chat": "120363432310142560@g.us",
+        "sender": "276995896258574@lid",
+        "action": "subbot:command",
+        "command": "bots",
+        "sub": ""
       }
     ],
     "prefixes": null,
@@ -44840,6 +44886,6 @@
     "ownerAiEnabled": false
   },
   "stats": {
-    "commandsUsed": 12185
+    "commandsUsed": 12191
   }
 }
