@@ -134,7 +134,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287891296,
-      "updatedAt": 1796925661817,
+      "updatedAt": 1796925995198,
       "lastWork": 1795818503219,
       "lastFish": 1795495994682,
       "lastMine": 1795818499375,
@@ -43891,30 +43891,6 @@
     },
     "moderationLog": [
       {
-        "at": 1796874714037,
-        "chat": "120363405079498012@g.us",
-        "sender": "202418151251986@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
-      {
-        "at": 1796874747982,
-        "chat": "120363405079498012@g.us",
-        "sender": "276995896258574@lid",
-        "action": "subbot:command",
-        "command": "bots",
-        "sub": ""
-      },
-      {
-        "at": 1796874864408,
-        "chat": "120363432310142560@g.us",
-        "sender": "276995896258574@lid",
-        "action": "subbot:command",
-        "command": "bots",
-        "sub": ""
-      },
-      {
         "at": 1796875372658,
         "chat": "120363408323095289@g.us",
         "sender": "176102635008218@lid",
@@ -44688,6 +44664,30 @@
         "action": "ownerai:denied",
         "command": "ia",
         "reason": "el remitente no es el owner"
+      },
+      {
+        "at": 1796925989571,
+        "chat": "120363411466526170@g.us",
+        "sender": "94163450233012@lid",
+        "action": "ownerai:denied",
+        "command": "ia",
+        "reason": "el remitente no es el owner"
+      },
+      {
+        "at": 1796925995198,
+        "chat": "120363432310142560@g.us",
+        "sender": "276995896258574@lid",
+        "action": "subbot:command",
+        "command": "jadibot",
+        "sub": "584228006541"
+      },
+      {
+        "at": 1796926008944,
+        "chat": "120363432310142560@g.us",
+        "sender": "187957046735088@lid",
+        "action": "ownerai:denied",
+        "command": "ia",
+        "reason": "el remitente no es el owner"
       }
     ],
     "prefixes": null,
@@ -44932,6 +44932,6 @@
     "ownerAiEnabled": false
   },
   "stats": {
-    "commandsUsed": 12205
+    "commandsUsed": 12209
   }
 }
