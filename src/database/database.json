@@ -105,7 +105,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287891296,
-      "updatedAt": 1796872217149,
+      "updatedAt": 1796872665305,
       "lastWork": 1795818503219,
       "lastFish": 1795495994682,
       "lastMine": 1795818499375,
@@ -42348,7 +42348,7 @@
     "27505524216028@lid": {
       "jid": "27505524216028@lid",
       "name": "~reze§",
-      "coins": 249,
+      "coins": 449,
       "bank": 0,
       "xp": 0,
       "level": 1,
@@ -42387,6 +42387,15 @@
           "value": 450,
           "imageUrl": "https://nekos.best/api/v2/waifu/0a4f863b-03c5-443a-8f41-c956033e9c19.png",
           "claimedAt": 1796872529630
+        },
+        {
+          "id": "1796872605309-79038",
+          "name": "Yumi",
+          "category": "Manga",
+          "rarity": "Legendario",
+          "value": 800,
+          "imageUrl": "https://nekos.best/api/v2/waifu/1b87bf79-2c80-4763-8c58-ada3510fe7fe.png",
+          "claimedAt": 1796872610985
         }
       ],
       "stocks": {},
@@ -42417,7 +42426,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1796872432470,
-      "updatedAt": 1796872529631
+      "updatedAt": 1796872610985
     }
   },
   "settings": {
@@ -42456,26 +42465,18 @@
         "expiresAt": 1796570633674
       },
       "120363432082791765@g.us": {
-        "id": "1796872594500-31422",
+        "id": "1796872672677-20190",
         "name": "Noa",
-        "category": "Fantasia",
+        "category": "Anime",
         "rarity": "Común",
         "rarityEmoji": "⚪",
         "value": 100,
-        "imageUrl": "https://nekos.best/api/v2/waifu/24f31f45-2142-471f-93de-7cf08d1d2cbd.png",
+        "imageUrl": "https://nekos.best/api/v2/waifu/d1c6f023-3b81-49b6-a4f9-0a2db6d4d595.png",
         "claimedBy": null,
-        "expiresAt": 1796873194949
+        "expiresAt": 1796873273477
       }
     },
     "moderationLog": [
-      {
-        "at": 1796803812196,
-        "chat": "120363432310142560@g.us",
-        "sender": "276995896258574@lid",
-        "action": "subbot:command",
-        "command": "bots",
-        "sub": ""
-      },
       {
         "at": 1796804566831,
         "chat": "120363432310142560@g.us",
@@ -43263,6 +43264,14 @@
         "action": "ownerai:denied",
         "command": "ia",
         "reason": "el remitente no es el owner"
+      },
+      {
+        "at": 1796872665306,
+        "chat": "120363432310142560@g.us",
+        "sender": "276995896258574@lid",
+        "action": "subbot:command",
+        "command": "bots",
+        "sub": ""
       }
     ],
     "prefixes": null,
@@ -43497,6 +43506,6 @@
     "ownerAiEnabled": false
   },
   "stats": {
-    "commandsUsed": 11643
+    "commandsUsed": 11658
   }
 }
