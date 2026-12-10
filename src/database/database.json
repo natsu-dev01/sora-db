@@ -43395,22 +43395,6 @@
     },
     "moderationLog": [
       {
-        "at": 1796866597190,
-        "chat": "120363431774564544@g.us",
-        "sender": "228815120908379@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
-      {
-        "at": 1796866625692,
-        "chat": "120363431774564544@g.us",
-        "sender": "228815120908379@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
-      {
         "at": 1796866673484,
         "chat": "120363431774564544@g.us",
         "sender": "228815120908379@lid",
@@ -44194,10 +44178,35 @@
         "action": "subbot:command",
         "command": "jadibot",
         "sub": "generar"
+      },
+      {
+        "at": 1796923275059,
+        "chat": "51921835696@s.whatsapp.net",
+        "action": "call:block:private",
+        "target": "51921835696@s.whatsapp.net",
+        "reason": "antillamadas-privado"
+      },
+      {
+        "at": 1796923278579,
+        "chat": "120363432310142560@g.us",
+        "sender": "176102635008218@lid",
+        "action": "subbot:command",
+        "command": "jadibot",
+        "sub": "573244585917"
       }
     ],
     "prefixes": null,
     "blockedCallers": [
+      {
+        "jid": "268100951879816@lid",
+        "at": 1796923275059,
+        "motivo": "llamada-privado"
+      },
+      {
+        "jid": "51921835696@s.whatsapp.net",
+        "at": 1796923275059,
+        "motivo": "llamada-privado"
+      },
       {
         "jid": "127750295781410@lid",
         "at": 1796795573387,
@@ -44428,6 +44437,6 @@
     "ownerAiEnabled": false
   },
   "stats": {
-    "commandsUsed": 12100
+    "commandsUsed": 12101
   }
 }
