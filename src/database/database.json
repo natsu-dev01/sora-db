@@ -32393,7 +32393,7 @@
     "145028445958355@lid": {
       "jid": "145028445958355@lid",
       "name": "terriblemente hermosos.🌻",
-      "coins": 25,
+      "coins": 137,
       "bank": 0,
       "xp": 0,
       "level": 1,
@@ -32414,6 +32414,15 @@
           "value": 100,
           "imageUrl": "https://nekos.best/api/v2/waifu/eb091d46-041b-49e8-9951-b587727bbe57.png",
           "claimedAt": 1796876356227
+        },
+        {
+          "id": "1796876415936-89705",
+          "name": "Hana",
+          "category": "Original",
+          "rarity": "Épico",
+          "value": 450,
+          "imageUrl": "https://nekos.best/api/v2/waifu/a1d03ec7-2a62-4906-849b-b092fd918cdf.png",
+          "claimedAt": 1796876420078
         }
       ],
       "stocks": {},
@@ -32444,7 +32453,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1796413915939,
-      "updatedAt": 1796876356227
+      "updatedAt": 1796876420078
     },
     "249306342768715@lid": {
       "jid": "249306342768715@lid",
@@ -42761,7 +42770,7 @@
     "253854243381431@lid": {
       "jid": "253854243381431@lid",
       "name": "Sebastian Burgos",
-      "coins": 280,
+      "coins": 392,
       "bank": 0,
       "xp": 0,
       "level": 1,
@@ -42800,6 +42809,15 @@
           "value": 800,
           "imageUrl": "https://nekos.best/api/v2/waifu/44aa1e4c-8781-485d-b15d-eccc77f66de9.png",
           "claimedAt": 1796876386327
+        },
+        {
+          "id": "1796876442883-8812",
+          "name": "Itsuki",
+          "category": "Vocaloid",
+          "rarity": "Épico",
+          "value": 450,
+          "imageUrl": "https://nekos.best/api/v2/waifu/a7a60d7c-def8-4eaa-a8bc-1e9616c2cb94.png",
+          "claimedAt": 1796876446705
         }
       ],
       "stocks": {},
@@ -42830,7 +42848,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1796876260805,
-      "updatedAt": 1796876386327
+      "updatedAt": 1796876446705
     }
   },
   "settings": {
@@ -43927,6 +43945,6 @@
     "ownerAiEnabled": false
   },
   "stats": {
-    "commandsUsed": 11796
+    "commandsUsed": 11802
   }
 }
