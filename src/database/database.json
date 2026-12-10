@@ -42517,7 +42517,7 @@
     "27505524216028@lid": {
       "jid": "27505524216028@lid",
       "name": "~reze§",
-      "coins": 12586,
+      "coins": 13198,
       "bank": 0,
       "xp": 0,
       "level": 1,
@@ -42686,6 +42686,16 @@
           "value": 10597,
           "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/10/459689.jpg",
           "claimedAt": 1796931921627
+        },
+        {
+          "id": "1796931989368-13451",
+          "name": "Piccolo",
+          "category": "Anime",
+          "series": "Dragon Ball",
+          "rarity": "Raro",
+          "value": 2448,
+          "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/8/45628.jpg",
+          "claimedAt": 1796931994675
         }
       ],
       "stocks": {},
@@ -42716,7 +42726,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1796872432470,
-      "updatedAt": 1796931921627
+      "updatedAt": 1796931994675
     },
     "76639430025375@lid": {
       "jid": "76639430025375@lid",
@@ -45193,6 +45203,6 @@
     "ownerAiEnabled": false
   },
   "stats": {
-    "commandsUsed": 12372
+    "commandsUsed": 12376
   }
 }
