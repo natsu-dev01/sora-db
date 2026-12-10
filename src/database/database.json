@@ -3,7 +3,7 @@
     "276995896258574@lid": {
       "jid": "276995896258574@lid",
       "name": "Manuel VG",
-      "coins": 1000001331,
+      "coins": 1000003282,
       "bank": 2000150844,
       "xp": 170,
       "level": 2,
@@ -94,6 +94,16 @@
           "value": 5111,
           "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/5/385325.jpg",
           "claimedAt": 1796924762293
+        },
+        {
+          "id": "1796925263547-16987",
+          "name": "Orihime Inoue",
+          "category": "Anime",
+          "series": "Bleach",
+          "rarity": "Épico",
+          "value": 7805,
+          "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/9/505076.jpg",
+          "claimedAt": 1796925270207
         }
       ],
       "stocks": {},
@@ -124,7 +134,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287891296,
-      "updatedAt": 1796925158268,
+      "updatedAt": 1796925443453,
       "lastWork": 1795818503219,
       "lastFish": 1795495994682,
       "lastMine": 1795818499375,
@@ -3231,7 +3241,7 @@
     "223506490982552@lid": {
       "jid": "223506490982552@lid",
       "name": "denji",
-      "coins": 5720,
+      "coins": 10015,
       "bank": 0,
       "xp": 18,
       "level": 1,
@@ -3324,6 +3334,26 @@
           "value": 100,
           "imageUrl": "https://nekos.best/api/v2/waifu/81f90228-30b6-4b3e-a365-2311449c1ecb.png",
           "claimedAt": 1796918943117
+        },
+        {
+          "id": "1796925198738-48218",
+          "name": "L Lawliet",
+          "category": "Anime",
+          "series": "Death Note",
+          "rarity": "Legendario",
+          "value": 13410,
+          "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/10/249647.jpg",
+          "claimedAt": 1796925210585
+        },
+        {
+          "id": "1796925322876-81232",
+          "name": "Narrator",
+          "category": "Anime",
+          "series": "Mushishi",
+          "rarity": "Raro",
+          "value": 3774,
+          "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/questionmark_23.gif",
+          "claimedAt": 1796925331299
         }
       ],
       "stocks": {},
@@ -3354,7 +3384,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795643199526,
-      "updatedAt": 1796918943117,
+      "updatedAt": 1796925331299,
       "lastWork": 1795879889242
     },
     "212554240508021@lid": {
@@ -32448,7 +32478,7 @@
     "145028445958355@lid": {
       "jid": "145028445958355@lid",
       "name": "terriblemente hermosos.🌻",
-      "coins": 187,
+      "coins": 1137,
       "bank": 0,
       "xp": 0,
       "level": 1,
@@ -32496,6 +32526,16 @@
           "value": 100,
           "imageUrl": "https://nekos.best/api/v2/waifu/9be9f93e-c166-4bdf-9b6b-ed639b859126.png",
           "claimedAt": 1796876610649
+        },
+        {
+          "id": "1796925150257-62962",
+          "name": "Fuyumi Irisu",
+          "category": "Anime",
+          "series": "Hyouka",
+          "rarity": "Raro",
+          "value": 3803,
+          "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/11/171169.jpg",
+          "claimedAt": 1796925163305
         }
       ],
       "stocks": {},
@@ -32526,7 +32566,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1796413915939,
-      "updatedAt": 1796876610649
+      "updatedAt": 1796925163305
     },
     "249306342768715@lid": {
       "jid": "249306342768715@lid",
@@ -43492,6 +43532,207 @@
       "registered": false,
       "createdAt": 1796925127090,
       "updatedAt": 1796925127090
+    },
+    "133333602312385@lid": {
+      "jid": "133333602312385@lid",
+      "name": "Guillermo",
+      "coins": 0,
+      "bank": 0,
+      "xp": 17,
+      "level": 1,
+      "lastDaily": 0,
+      "dailyStreak": 0,
+      "bestStreak": 0,
+      "streakShields": 0,
+      "missions": null,
+      "lastChest": 0,
+      "lastInterest": 0,
+      "inventory": [],
+      "characters": [],
+      "stocks": {},
+      "farm": null,
+      "businesses": {},
+      "insuranceUntil": 0,
+      "lastTrivia": 0,
+      "lastMemoria": 0,
+      "lastBingo": 0,
+      "lastRusa": 0,
+      "lastAhorcado": 0,
+      "lastTres": 0,
+      "lastAdivina": 0,
+      "lastMayor": 0,
+      "lastMazmorra": 0,
+      "lastPenales": 0,
+      "lastTesoro": 0,
+      "birthday": "",
+      "pet": null,
+      "loanPrincipal": 0,
+      "loanDebt": 0,
+      "loanDue": 0,
+      "premium": false,
+      "premiumSince": 0,
+      "premiumUntil": 0,
+      "creditCard": false,
+      "creditLimit": 0,
+      "creditDebt": 0,
+      "registered": false,
+      "createdAt": 1796925251315,
+      "updatedAt": 1796925329168,
+      "lastWork": 1796925322560,
+      "lastCrime": 1796925329167
+    },
+    "135287191642269@lid": {
+      "jid": "135287191642269@lid",
+      "name": "Sasi.এ",
+      "coins": 51,
+      "bank": 0,
+      "xp": 10,
+      "level": 1,
+      "lastDaily": 0,
+      "dailyStreak": 0,
+      "bestStreak": 0,
+      "streakShields": 0,
+      "missions": null,
+      "lastChest": 0,
+      "lastInterest": 0,
+      "inventory": [],
+      "characters": [],
+      "stocks": {},
+      "farm": null,
+      "businesses": {},
+      "insuranceUntil": 0,
+      "lastTrivia": 0,
+      "lastMemoria": 0,
+      "lastBingo": 0,
+      "lastRusa": 0,
+      "lastAhorcado": 0,
+      "lastTres": 0,
+      "lastAdivina": 0,
+      "lastMayor": 0,
+      "lastMazmorra": 0,
+      "lastPenales": 0,
+      "lastTesoro": 0,
+      "birthday": "",
+      "pet": null,
+      "loanPrincipal": 0,
+      "loanDebt": 0,
+      "loanDue": 0,
+      "premium": false,
+      "premiumSince": 0,
+      "premiumUntil": 0,
+      "creditCard": false,
+      "creditLimit": 0,
+      "creditDebt": 0,
+      "registered": false,
+      "createdAt": 1796925292639,
+      "updatedAt": 1796925298646,
+      "lastCrime": 1796925292640,
+      "lastWork": 1796925298646
+    },
+    "139741190176947@lid": {
+      "jid": "139741190176947@lid",
+      "name": "Pericoo🦜",
+      "coins": 376,
+      "bank": 0,
+      "xp": 17,
+      "level": 1,
+      "lastDaily": 0,
+      "dailyStreak": 0,
+      "bestStreak": 0,
+      "streakShields": 0,
+      "missions": null,
+      "lastChest": 0,
+      "lastInterest": 0,
+      "inventory": [],
+      "characters": [],
+      "stocks": {},
+      "farm": null,
+      "businesses": {},
+      "insuranceUntil": 0,
+      "lastTrivia": 0,
+      "lastMemoria": 0,
+      "lastBingo": 0,
+      "lastRusa": 0,
+      "lastAhorcado": 0,
+      "lastTres": 0,
+      "lastAdivina": 0,
+      "lastMayor": 0,
+      "lastMazmorra": 0,
+      "lastPenales": 0,
+      "lastTesoro": 0,
+      "birthday": "",
+      "pet": null,
+      "loanPrincipal": 0,
+      "loanDebt": 0,
+      "loanDue": 0,
+      "premium": false,
+      "premiumSince": 0,
+      "premiumUntil": 0,
+      "creditCard": false,
+      "creditLimit": 0,
+      "creditDebt": 0,
+      "registered": false,
+      "createdAt": 1796925356715,
+      "updatedAt": 1796925367104,
+      "lastWork": 1796925356715,
+      "lastCrime": 1796925367104
+    },
+    "196796106150087@lid": {
+      "jid": "196796106150087@lid",
+      "name": "Revg",
+      "coins": 158,
+      "bank": 0,
+      "xp": 0,
+      "level": 1,
+      "lastDaily": 0,
+      "dailyStreak": 0,
+      "bestStreak": 0,
+      "streakShields": 0,
+      "missions": null,
+      "lastChest": 0,
+      "lastInterest": 0,
+      "inventory": [],
+      "characters": [
+        {
+          "id": "1796925390141-18838",
+          "name": "Lunch",
+          "category": "Anime",
+          "series": "Dragon Ball",
+          "rarity": "Común",
+          "value": 634,
+          "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/13/126159.jpg",
+          "claimedAt": 1796925423628
+        }
+      ],
+      "stocks": {},
+      "farm": null,
+      "businesses": {},
+      "insuranceUntil": 0,
+      "lastTrivia": 0,
+      "lastMemoria": 0,
+      "lastBingo": 0,
+      "lastRusa": 0,
+      "lastAhorcado": 0,
+      "lastTres": 0,
+      "lastAdivina": 0,
+      "lastMayor": 0,
+      "lastMazmorra": 0,
+      "lastPenales": 0,
+      "lastTesoro": 0,
+      "birthday": "",
+      "pet": null,
+      "loanPrincipal": 0,
+      "loanDebt": 0,
+      "loanDue": 0,
+      "premium": false,
+      "premiumSince": 0,
+      "premiumUntil": 0,
+      "creditCard": false,
+      "creditLimit": 0,
+      "creditDebt": 0,
+      "registered": false,
+      "createdAt": 1796925389547,
+      "updatedAt": 1796925423628
     }
   },
   "settings": {
@@ -43529,133 +43770,34 @@
         "claimedBy": null,
         "expiresAt": 1796570633674
       },
-      "120363432082791765@g.us": {
-        "id": "1796918981801-87025",
-        "name": "Aiko",
-        "category": "Juego",
-        "rarity": "Común",
-        "rarityEmoji": "⚪",
-        "value": 100,
-        "imageUrl": "https://nekos.best/api/v2/waifu/e9a1b6b4-d79a-4e10-9f2c-d04c48af467d.png",
-        "claimedBy": null,
-        "expiresAt": 1796919582268
-      },
       "120363411466526170@g.us": {
-        "id": "1796925131694-369",
-        "name": "Martin Reest",
+        "id": "1796925272463-92812",
+        "name": "Tomoya Okazaki",
         "category": "Anime",
-        "series": "Monster",
-        "rarity": "Común",
-        "rarityEmoji": "⚪",
-        "value": 1429,
-        "favorites": 9526,
-        "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/8/289038.jpg",
+        "series": "Clannad: After Story",
+        "rarity": "Legendario",
+        "rarityEmoji": "🌟",
+        "value": 13556,
+        "favorites": 90375,
+        "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/6/508343.jpg",
         "claimedBy": null,
-        "expiresAt": 1796925731695
+        "expiresAt": 1796925872463
       },
-      "120363415032484565@g.us": {
-        "id": "1796925150257-62962",
-        "name": "Fuyumi Irisu",
+      "120363432082791765@g.us": {
+        "id": "1796925334853-39890",
+        "name": "Tenya Iida",
         "category": "Anime",
-        "series": "Hyouka",
+        "series": "Boku no Hero Academia",
         "rarity": "Raro",
         "rarityEmoji": "💙",
-        "value": 3803,
-        "favorites": 25353,
-        "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/11/171169.jpg",
+        "value": 3664,
+        "favorites": 24424,
+        "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/9/299417.jpg",
         "claimedBy": null,
-        "expiresAt": 1796925750258
+        "expiresAt": 1796925934854
       }
     },
     "moderationLog": [
-      {
-        "at": 1796872495043,
-        "chat": "120363432082791765@g.us",
-        "sender": "223506490982552@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
-      {
-        "at": 1796872665306,
-        "chat": "120363432310142560@g.us",
-        "sender": "276995896258574@lid",
-        "action": "subbot:command",
-        "command": "bots",
-        "sub": ""
-      },
-      {
-        "at": 1796872690083,
-        "chat": "120363432310142560@g.us",
-        "sender": "223506490982552@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
-      {
-        "at": 1796872851179,
-        "chat": "120363432310142560@g.us",
-        "sender": "223506490982552@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
-      {
-        "at": 1796872905196,
-        "chat": "120363432082791765@g.us",
-        "sender": "223506490982552@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
-      {
-        "at": 1796872961450,
-        "chat": "120363432310142560@g.us",
-        "sender": "223506490982552@lid",
-        "action": "subbot:command",
-        "command": "jadibot",
-        "sub": "y"
-      },
-      {
-        "at": 1796872972922,
-        "chat": "120363432310142560@g.us",
-        "sender": "176102635008218@lid",
-        "action": "subbot:command",
-        "command": "jadibot",
-        "sub": "generar"
-      },
-      {
-        "at": 1796872997659,
-        "chat": "120363432082791765@g.us",
-        "sender": "223506490982552@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
-      {
-        "at": 1796873002258,
-        "chat": "120363432310142560@g.us",
-        "sender": "176102635008218@lid",
-        "action": "subbot:command",
-        "command": "jadibot",
-        "sub": "3244585917"
-      },
-      {
-        "at": 1796873135728,
-        "chat": "120363432310142560@g.us",
-        "sender": "276995896258574@lid",
-        "action": "subbot:command",
-        "command": "bots",
-        "sub": ""
-      },
-      {
-        "at": 1796873292398,
-        "chat": "120363432310142560@g.us",
-        "sender": "262779655188647@lid",
-        "action": "subbot:command",
-        "command": "jadibot",
-        "sub": "573244585917"
-      },
       {
         "at": 1796873313213,
         "chat": "120363432310142560@g.us",
@@ -44364,6 +44506,95 @@
         "sender": "276995896258574@lid",
         "action": "owner:command",
         "command": "reiniciar"
+      },
+      {
+        "at": 1796925183846,
+        "chat": "120363432310142560@g.us",
+        "sender": "276995896258574@lid",
+        "action": "subbot:command",
+        "command": "bots",
+        "sub": ""
+      },
+      {
+        "at": 1796925204542,
+        "chat": "276995896258574@lid",
+        "sender": "276995896258574@lid",
+        "action": "subbot:command",
+        "command": "bots",
+        "sub": ""
+      },
+      {
+        "at": 1796925225226,
+        "chat": "120363432310142560@g.us",
+        "sender": "176102635008218@lid",
+        "action": "subbot:command",
+        "command": "jadibot",
+        "sub": "573244585917"
+      },
+      {
+        "at": 1796925239674,
+        "chat": "120363432310142560@g.us",
+        "sender": "176102635008218@lid",
+        "action": "ownerai:denied",
+        "command": "ia",
+        "reason": "el remitente no es el owner"
+      },
+      {
+        "at": 1796925287144,
+        "chat": "120363415032484565@g.us",
+        "sender": "223506490982552@lid",
+        "action": "ownerai:denied",
+        "command": "ia",
+        "reason": "el remitente no es el owner"
+      },
+      {
+        "at": 1796925303685,
+        "chat": "120363411466526170@g.us",
+        "sender": "133333602312385@lid",
+        "action": "ownerai:denied",
+        "command": "ia",
+        "reason": "el remitente no es el owner"
+      },
+      {
+        "at": 1796925313937,
+        "chat": "120363432310142560@g.us",
+        "sender": "276995896258574@lid",
+        "action": "subbot:command",
+        "command": "bots",
+        "sub": ""
+      },
+      {
+        "at": 1796925374981,
+        "chat": "120363415032484565@g.us",
+        "sender": "145028445958355@lid",
+        "action": "protect:blocked",
+        "command": "advertir",
+        "target": "119374740508769@lid",
+        "reason": "creador del grupo"
+      },
+      {
+        "at": 1796925383318,
+        "chat": "120363411466526170@g.us",
+        "sender": "133333602312385@lid",
+        "action": "ownerai:denied",
+        "command": "ia",
+        "reason": "el remitente no es el owner"
+      },
+      {
+        "at": 1796925443454,
+        "chat": "120363432310142560@g.us",
+        "sender": "276995896258574@lid",
+        "action": "subbot:command",
+        "command": "bots",
+        "sub": ""
+      },
+      {
+        "at": 1796925457673,
+        "chat": "120363415032484565@g.us",
+        "sender": "145028445958355@lid",
+        "action": "ownerai:denied",
+        "command": "ia",
+        "reason": "el remitente no es el owner"
       }
     ],
     "prefixes": null,
@@ -44608,6 +44839,6 @@
     "ownerAiEnabled": false
   },
   "stats": {
-    "commandsUsed": 12141
+    "commandsUsed": 12171
   }
 }
