@@ -43290,6 +43290,17 @@
         "imageUrl": "https://nekos.best/api/v2/waifu/9c1c197c-6e40-4ded-998d-adaff1929fe1.png",
         "claimedBy": null,
         "expiresAt": 1796873444831
+      },
+      "120363432082791765@g.us": {
+        "id": "1796918958673-49274",
+        "name": "Hana",
+        "category": "Original",
+        "rarity": "Común",
+        "rarityEmoji": "⚪",
+        "value": 100,
+        "imageUrl": "https://nekos.best/api/v2/waifu/4cd1aa16-9af8-444d-a298-fded6ad77879.png",
+        "claimedBy": null,
+        "expiresAt": 1796919559099
       }
     },
     "moderationLog": [
@@ -44328,6 +44339,6 @@
     "ownerAiEnabled": false
   },
   "stats": {
-    "commandsUsed": 12009
+    "commandsUsed": 12010
   }
 }
