@@ -6070,7 +6070,7 @@
     "antiRaid": false,
     "filterWordsEnabled": false,
     "filterWords": [],
-    "muted": false,
+    "muted": true,
     "auction": null,
     "tournament": null,
     "giveaway": null,
@@ -6078,7 +6078,7 @@
     "market": [],
     "jid": "120363411466526170@g.us",
     "createdAt": 1796925005732,
-    "updatedAt": 1796925732715
+    "updatedAt": 1796925769994
   },
   "51928951083-1602893688@g.us": {
     "warns": {},
