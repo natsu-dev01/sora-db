@@ -105,7 +105,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287891296,
-      "updatedAt": 1796918779534,
+      "updatedAt": 1796918998551,
       "lastWork": 1795818503219,
       "lastFish": 1795495994682,
       "lastMine": 1795818499375,
@@ -43292,15 +43292,15 @@
         "expiresAt": 1796873444831
       },
       "120363432082791765@g.us": {
-        "id": "1796918958673-49274",
-        "name": "Hana",
-        "category": "Original",
+        "id": "1796918981801-87025",
+        "name": "Aiko",
+        "category": "Juego",
         "rarity": "Común",
         "rarityEmoji": "⚪",
         "value": 100,
-        "imageUrl": "https://nekos.best/api/v2/waifu/4cd1aa16-9af8-444d-a298-fded6ad77879.png",
+        "imageUrl": "https://nekos.best/api/v2/waifu/e9a1b6b4-d79a-4e10-9f2c-d04c48af467d.png",
         "claimedBy": null,
-        "expiresAt": 1796919559099
+        "expiresAt": 1796919582268
       }
     },
     "moderationLog": [
@@ -44339,6 +44339,6 @@
     "ownerAiEnabled": false
   },
   "stats": {
-    "commandsUsed": 12010
+    "commandsUsed": 12012
   }
 }
