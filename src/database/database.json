@@ -3212,7 +3212,7 @@
     "223506490982552@lid": {
       "jid": "223506490982552@lid",
       "name": "denji",
-      "coins": 5056,
+      "coins": 5168,
       "bank": 0,
       "xp": 18,
       "level": 1,
@@ -3224,7 +3224,17 @@
       "lastChest": 0,
       "lastInterest": 0,
       "inventory": [],
-      "characters": [],
+      "characters": [
+        {
+          "id": "1796872424398-17030",
+          "name": "Takumi",
+          "category": "Anime",
+          "rarity": "Épico",
+          "value": 450,
+          "imageUrl": "https://nekos.best/api/v2/waifu/76749eca-1ada-4a19-ad67-5e3711500dba.png",
+          "claimedAt": 1796872442568
+        }
+      ],
       "stocks": {},
       "farm": null,
       "businesses": {},
@@ -3253,7 +3263,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795643199526,
-      "updatedAt": 1796352638462,
+      "updatedAt": 1796872442569,
       "lastWork": 1795879889242
     },
     "212554240508021@lid": {
@@ -42408,17 +42418,6 @@
         "claimedBy": null,
         "expiresAt": 1796570633674
       },
-      "120363415032484565@g.us": {
-        "id": "1796872424398-17030",
-        "name": "Takumi",
-        "category": "Anime",
-        "rarity": "Épico",
-        "rarityEmoji": "💜",
-        "value": 450,
-        "imageUrl": "https://nekos.best/api/v2/waifu/76749eca-1ada-4a19-ad67-5e3711500dba.png",
-        "claimedBy": null,
-        "expiresAt": 1796873025640
-      },
       "120363432082791765@g.us": {
         "id": "1796872432471-69305",
         "name": "Yumi",
@@ -43460,6 +43459,6 @@
     "ownerAiEnabled": false
   },
   "stats": {
-    "commandsUsed": 11628
+    "commandsUsed": 11629
   }
 }
