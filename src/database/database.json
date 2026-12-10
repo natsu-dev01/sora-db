@@ -42751,7 +42751,7 @@
     "253854243381431@lid": {
       "jid": "253854243381431@lid",
       "name": "Sebastian Burgos",
-      "coins": 25,
+      "coins": 80,
       "bank": 0,
       "xp": 0,
       "level": 1,
@@ -42772,6 +42772,15 @@
           "value": 100,
           "imageUrl": "https://nekos.best/api/v2/waifu/1bb53ba9-67cd-48a6-8e3d-eb9217ebf0c5.png",
           "claimedAt": 1796876260806
+        },
+        {
+          "id": "1796876289340-98833",
+          "name": "Mika",
+          "category": "Manga",
+          "rarity": "Raro",
+          "value": 220,
+          "imageUrl": "https://nekos.best/api/v2/waifu/027cd952-c4bd-42af-a839-529f8f3b2664.png",
+          "claimedAt": 1796876297142
         }
       ],
       "stocks": {},
@@ -42802,7 +42811,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1796876260805,
-      "updatedAt": 1796876260806
+      "updatedAt": 1796876297142
     }
   },
   "settings": {
@@ -43899,6 +43908,6 @@
     "ownerAiEnabled": false
   },
   "stats": {
-    "commandsUsed": 11787
+    "commandsUsed": 11790
   }
 }
