@@ -49388,6 +49388,19 @@
         "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/15/276382.jpg",
         "claimedBy": null,
         "expiresAt": 1796954586869
+      },
+      "120363424353733767@g.us": {
+        "id": "1797214316845-77254",
+        "name": "Hinata Hyuuga",
+        "category": "Anime",
+        "series": "Naruto",
+        "rarity": "Legendario",
+        "rarityEmoji": "🌟",
+        "value": 13050,
+        "favorites": 87000,
+        "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/6/278736.jpg",
+        "claimedBy": null,
+        "expiresAt": 1797214916848
       }
     },
     "moderationLog": [
@@ -50474,6 +50487,6 @@
     "ownerAiEnabled": false
   },
   "stats": {
-    "commandsUsed": 13780
+    "commandsUsed": 13781
   }
 }
