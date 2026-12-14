@@ -1319,7 +1319,7 @@
       "missions": {
         "date": "2026-12-14",
         "progress": {
-          "sticker": 1
+          "sticker": 2
         },
         "claimed": {}
       },
@@ -1355,7 +1355,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795440437055,
-      "updatedAt": 1797265827871,
+      "updatedAt": 1797266541690,
       "lastWork": 1797185048182,
       "lastCrime": 1797184996211,
       "lastMine": 1797185059121,
@@ -50934,6 +50934,6 @@
     "ownerAiEnabled": false
   },
   "stats": {
-    "commandsUsed": 13935
+    "commandsUsed": 13936
   }
 }
