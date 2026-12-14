@@ -1317,10 +1317,9 @@
       "bestStreak": 1,
       "streakShields": 0,
       "missions": {
-        "date": "2026-12-13",
+        "date": "2026-12-14",
         "progress": {
-          "ruleta": 2,
-          "sticker": 2
+          "sticker": 1
         },
         "claimed": {}
       },
@@ -1356,7 +1355,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795440437055,
-      "updatedAt": 1797200169492,
+      "updatedAt": 1797265827871,
       "lastWork": 1797185048182,
       "lastCrime": 1797184996211,
       "lastMine": 1797185059121,
@@ -50807,6 +50806,6 @@
     "ownerAiEnabled": false
   },
   "stats": {
-    "commandsUsed": 13919
+    "commandsUsed": 13920
   }
 }
