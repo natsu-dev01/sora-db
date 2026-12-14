@@ -47717,6 +47717,52 @@
       "registered": false,
       "createdAt": 1797212478722,
       "updatedAt": 1797212481737
+    },
+    "136035086381140@lid": {
+      "jid": "136035086381140@lid",
+      "name": "༺࿕༒𝓢 𝓽 𝓲 𝓬 𝓴 𝓼 ༻•༒",
+      "coins": 0,
+      "bank": 0,
+      "xp": 0,
+      "level": 1,
+      "lastDaily": 0,
+      "dailyStreak": 0,
+      "bestStreak": 0,
+      "streakShields": 0,
+      "missions": null,
+      "lastChest": 0,
+      "lastInterest": 0,
+      "inventory": [],
+      "characters": [],
+      "stocks": {},
+      "farm": null,
+      "businesses": {},
+      "insuranceUntil": 0,
+      "lastTrivia": 0,
+      "lastMemoria": 0,
+      "lastBingo": 0,
+      "lastRusa": 0,
+      "lastAhorcado": 0,
+      "lastTres": 0,
+      "lastAdivina": 0,
+      "lastMayor": 0,
+      "lastMazmorra": 0,
+      "lastPenales": 0,
+      "lastTesoro": 0,
+      "birthday": "",
+      "pet": null,
+      "loanPrincipal": 0,
+      "loanDebt": 0,
+      "loanDue": 0,
+      "premium": false,
+      "premiumSince": 0,
+      "premiumUntil": 0,
+      "creditCard": false,
+      "creditLimit": 0,
+      "creditDebt": 0,
+      "registered": false,
+      "createdAt": 1797214486445,
+      "updatedAt": 1797214486445
     }
   },
   "sessionGroups": {
@@ -49388,19 +49434,6 @@
         "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/15/276382.jpg",
         "claimedBy": null,
         "expiresAt": 1796954586869
-      },
-      "120363424353733767@g.us": {
-        "id": "1797214316845-77254",
-        "name": "Hinata Hyuuga",
-        "category": "Anime",
-        "series": "Naruto",
-        "rarity": "Legendario",
-        "rarityEmoji": "🌟",
-        "value": 13050,
-        "favorites": 87000,
-        "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/6/278736.jpg",
-        "claimedBy": null,
-        "expiresAt": 1797214916848
       }
     },
     "moderationLog": [
@@ -50487,6 +50520,6 @@
     "ownerAiEnabled": false
   },
   "stats": {
-    "commandsUsed": 13783
+    "commandsUsed": 13784
   }
 }
