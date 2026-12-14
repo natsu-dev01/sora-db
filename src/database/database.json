@@ -46214,7 +46214,7 @@
     "148262422057111@lid": {
       "jid": "148262422057111@lid",
       "name": "Ale 🍎",
-      "coins": 10032,
+      "coins": 10360,
       "bank": 0,
       "xp": 155,
       "level": 2,
@@ -46276,6 +46276,16 @@
           "value": 13315,
           "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/15/308148.jpg",
           "claimedAt": 1797201470509
+        },
+        {
+          "id": "1797280437485-68897",
+          "name": "Trunks",
+          "category": "Anime",
+          "series": "Dragon Ball Z",
+          "rarity": "Común",
+          "value": 1315,
+          "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/5/312402.jpg",
+          "claimedAt": 1797280446659
         }
       ],
       "stocks": {},
@@ -46306,7 +46316,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1797181096983,
-      "updatedAt": 1797201753319,
+      "updatedAt": 1797280446659,
       "lastCrime": 1797185006494,
       "lastWork": 1797201753318,
       "lastMine": 1797185467813,
@@ -50229,19 +50239,6 @@
         "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/15/276382.jpg",
         "claimedBy": null,
         "expiresAt": 1796954586869
-      },
-      "120363424353733767@g.us": {
-        "id": "1797280437485-68897",
-        "name": "Trunks",
-        "category": "Anime",
-        "series": "Dragon Ball Z",
-        "rarity": "Común",
-        "rarityEmoji": "⚪",
-        "value": 1315,
-        "favorites": 8767,
-        "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/5/312402.jpg",
-        "claimedBy": null,
-        "expiresAt": 1797281037488
       }
     },
     "moderationLog": [
@@ -51328,6 +51325,6 @@
     "ownerAiEnabled": false
   },
   "stats": {
-    "commandsUsed": 14052
+    "commandsUsed": 14054
   }
 }
