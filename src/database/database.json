@@ -50285,19 +50285,6 @@
         "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/15/276382.jpg",
         "claimedBy": null,
         "expiresAt": 1796954586869
-      },
-      "120363424353733767@g.us": {
-        "id": "1797281043618-21723",
-        "name": "Charmy Pappitson",
-        "category": "Anime",
-        "series": "Black Clover",
-        "rarity": "Común",
-        "rarityEmoji": "⚪",
-        "value": 1163,
-        "favorites": 7752,
-        "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/15/338850.jpg",
-        "claimedBy": null,
-        "expiresAt": 1797281643618
       }
     },
     "moderationLog": [
@@ -51384,6 +51371,6 @@
     "ownerAiEnabled": false
   },
   "stats": {
-    "commandsUsed": 14071
+    "commandsUsed": 14074
   }
 }
