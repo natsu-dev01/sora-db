@@ -48238,6 +48238,52 @@
       "registered": false,
       "createdAt": 1797279217990,
       "updatedAt": 1797279217990
+    },
+    "133088822710305@lid": {
+      "jid": "133088822710305@lid",
+      "name": "Asura",
+      "coins": 0,
+      "bank": 0,
+      "xp": 0,
+      "level": 1,
+      "lastDaily": 0,
+      "dailyStreak": 0,
+      "bestStreak": 0,
+      "streakShields": 0,
+      "missions": null,
+      "lastChest": 0,
+      "lastInterest": 0,
+      "inventory": [],
+      "characters": [],
+      "stocks": {},
+      "farm": null,
+      "businesses": {},
+      "insuranceUntil": 0,
+      "lastTrivia": 0,
+      "lastMemoria": 0,
+      "lastBingo": 0,
+      "lastRusa": 0,
+      "lastAhorcado": 0,
+      "lastTres": 0,
+      "lastAdivina": 0,
+      "lastMayor": 0,
+      "lastMazmorra": 0,
+      "lastPenales": 0,
+      "lastTesoro": 0,
+      "birthday": "",
+      "pet": null,
+      "loanPrincipal": 0,
+      "loanDebt": 0,
+      "loanDue": 0,
+      "premium": false,
+      "premiumSince": 0,
+      "premiumUntil": 0,
+      "creditCard": false,
+      "creditLimit": 0,
+      "creditDebt": 0,
+      "registered": false,
+      "createdAt": 1797280950632,
+      "updatedAt": 1797280950632
     }
   },
   "sessionGroups": {
@@ -50241,36 +50287,20 @@
         "expiresAt": 1796954586869
       },
       "120363424353733767@g.us": {
-        "id": "1797280912977-66773",
-        "name": "Naruto Uzumaki",
+        "id": "1797280978117-13533",
+        "name": "Gokuu Son",
         "category": "Anime",
-        "series": "Naruto",
+        "series": "Dragon Ball Z",
         "rarity": "Legendario",
         "rarityEmoji": "🌟",
-        "value": 13601,
-        "favorites": 90675,
-        "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/2/284121.jpg",
+        "value": 13527,
+        "favorites": 90181,
+        "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/15/72546.jpg",
         "claimedBy": null,
-        "expiresAt": 1797281512977
+        "expiresAt": 1797281578117
       }
     },
     "moderationLog": [
-      {
-        "at": 1797230640344,
-        "chat": "120363432310142560@g.us",
-        "sender": "201056042614858@lid",
-        "action": "owner:blocked",
-        "command": "reiniciar",
-        "reason": "comando exclusivo del creador"
-      },
-      {
-        "at": 1797230656571,
-        "chat": "120363432310142560@g.us",
-        "sender": "276995896258574@lid",
-        "action": "subbot:command",
-        "command": "bots",
-        "sub": ""
-      },
       {
         "at": 1797230721336,
         "chat": "120363432310142560@g.us",
@@ -51054,6 +51084,22 @@
         "action": "ownerai:denied",
         "command": "ia",
         "reason": "el remitente no es el owner"
+      },
+      {
+        "at": 1797280957165,
+        "chat": "120363424353733767@g.us",
+        "sender": "53446975692806@lid",
+        "action": "ownerai:denied",
+        "command": "ia",
+        "reason": "el remitente no es el owner"
+      },
+      {
+        "at": 1797280974926,
+        "chat": "120363424353733767@g.us",
+        "sender": "53446975692806@lid",
+        "action": "ownerai:denied",
+        "command": "ia",
+        "reason": "el remitente no es el owner"
       }
     ],
     "prefixes": null,
@@ -51338,6 +51384,6 @@
     "ownerAiEnabled": false
   },
   "stats": {
-    "commandsUsed": 14057
+    "commandsUsed": 14064
   }
 }
