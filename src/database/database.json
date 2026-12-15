@@ -12,9 +12,9 @@
       "bestStreak": 1,
       "streakShields": 1,
       "missions": {
-        "date": "2026-12-11",
+        "date": "2026-12-15",
         "progress": {
-          "sticker": 1
+          "daily": 1
         },
         "claimed": {}
       },
@@ -154,7 +154,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287891296,
-      "updatedAt": 1797352952415,
+      "updatedAt": 1797352993611,
       "lastWork": 1795818503219,
       "lastFish": 1795495994682,
       "lastMine": 1795818499375,
@@ -49853,52 +49853,6 @@
       "registered": false,
       "createdAt": 1797352679119,
       "updatedAt": 1797352679119
-    },
-    "120363413611787287@g.us": {
-      "jid": "120363413611787287@g.us",
-      "name": "",
-      "coins": 0,
-      "bank": 0,
-      "xp": 0,
-      "level": 1,
-      "lastDaily": 0,
-      "dailyStreak": 0,
-      "bestStreak": 0,
-      "streakShields": 0,
-      "missions": null,
-      "lastChest": 0,
-      "lastInterest": 0,
-      "inventory": [],
-      "characters": [],
-      "stocks": {},
-      "farm": null,
-      "businesses": {},
-      "insuranceUntil": 0,
-      "lastTrivia": 0,
-      "lastMemoria": 0,
-      "lastBingo": 0,
-      "lastRusa": 0,
-      "lastAhorcado": 0,
-      "lastTres": 0,
-      "lastAdivina": 0,
-      "lastMayor": 0,
-      "lastMazmorra": 0,
-      "lastPenales": 0,
-      "lastTesoro": 0,
-      "birthday": "",
-      "pet": null,
-      "loanPrincipal": 0,
-      "loanDebt": 0,
-      "loanDue": 0,
-      "premium": false,
-      "premiumSince": 0,
-      "premiumUntil": 0,
-      "creditCard": false,
-      "creditLimit": 0,
-      "creditDebt": 0,
-      "registered": false,
-      "createdAt": 1797352864465,
-      "updatedAt": 1797352864465
     }
   },
   "sessionGroups": {
@@ -53565,6 +53519,6 @@
     "botTheme": "normal"
   },
   "stats": {
-    "commandsUsed": 14657
+    "commandsUsed": 14660
   }
 }
