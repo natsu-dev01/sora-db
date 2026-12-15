@@ -4573,7 +4573,7 @@
     "jid": "120363436365409920@g.us",
     "welcome": false,
     "bye": false,
-    "antilink": false,
+    "antilink": true,
     "antiCall": false,
     "antiCallSet": false,
     "deleteGroupStatus": false,
@@ -4597,7 +4597,7 @@
     "prediction": null,
     "market": [],
     "createdAt": 1796577161492,
-    "updatedAt": 1796577161492
+    "updatedAt": 1797312604557
   },
   "83425847455883@lid": {
     "warns": {},
