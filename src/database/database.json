@@ -154,7 +154,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287891296,
-      "updatedAt": 1797352755535,
+      "updatedAt": 1797352824788,
       "lastWork": 1795818503219,
       "lastFish": 1795495994682,
       "lastMine": 1795818499375,
@@ -52339,6 +52339,36 @@
       "market": [],
       "createdAt": 1797351157588,
       "updatedAt": 1797351157588
+    },
+    "120363431772070519@g.us::jb:584142600504": {
+      "jid": "120363431772070519@g.us",
+      "welcome": false,
+      "bye": false,
+      "antilink": false,
+      "antiCall": false,
+      "antiCallSet": true,
+      "deleteGroupStatus": false,
+      "antiFlood": false,
+      "antiRaid": false,
+      "filterWordsEnabled": false,
+      "filterWords": [],
+      "muted": false,
+      "warns": {},
+      "bans": [],
+      "warnLimit": 3,
+      "floodLimit": 8,
+      "raidLimit": 5,
+      "welcomeMsg": "",
+      "byeMsg": "",
+      "desc": "",
+      "rules": "",
+      "auction": null,
+      "tournament": null,
+      "giveaway": null,
+      "prediction": null,
+      "market": [],
+      "createdAt": 1797352837466,
+      "updatedAt": 1797352837466
     }
   },
   "settings": {
@@ -52404,22 +52434,6 @@
       }
     },
     "moderationLog": [
-      {
-        "at": 1797305933822,
-        "chat": "120363414126716686@g.us",
-        "sender": "200614415974614@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
-      {
-        "at": 1797306059988,
-        "chat": "120363436365409920@g.us",
-        "sender": "30374763741439@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
       {
         "at": 1797306154820,
         "chat": "120363436365409920@g.us",
@@ -53205,6 +53219,20 @@
         "sender": "276995896258574@lid",
         "action": "owner:command",
         "command": "diceñobot"
+      },
+      {
+        "at": 1797352800838,
+        "chat": "120363432310142560@g.us",
+        "sender": "276995896258574@lid",
+        "action": "owner:command",
+        "command": "diceñobot"
+      },
+      {
+        "at": 1797352825301,
+        "chat": "120363432310142560@g.us",
+        "sender": "276995896258574@lid",
+        "action": "owner:command",
+        "command": "diceñobot"
       }
     ],
     "prefixes": null,
@@ -53491,6 +53519,6 @@
     "botTheme": "normal"
   },
   "stats": {
-    "commandsUsed": 14643
+    "commandsUsed": 14647
   }
 }
