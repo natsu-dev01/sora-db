@@ -53036,12 +53036,7 @@
     ],
     "maintenance": false,
     "ownerAiEnabled": false,
-    "afk": {
-      "276995896258574@lid": {
-        "text": "dormir mas tarde debo meter pinga a yuki",
-        "at": 1797313575308
-      }
-    }
+    "afk": {}
   },
   "stats": {
     "commandsUsed": 14537
