@@ -154,7 +154,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287891296,
-      "updatedAt": 1797352056742,
+      "updatedAt": 1797352124439,
       "lastWork": 1795818503219,
       "lastFish": 1795495994682,
       "lastMine": 1795818499375,
@@ -52359,30 +52359,6 @@
     },
     "moderationLog": [
       {
-        "at": 1797305004537,
-        "chat": "120363436365409920@g.us",
-        "sender": "30374763741439@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
-      {
-        "at": 1797305026663,
-        "chat": "120363431774564544@g.us",
-        "sender": "228815120908379@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
-      {
-        "at": 1797305118049,
-        "chat": "120363436365409920@g.us",
-        "sender": "30374763741439@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
-      {
         "at": 1797305923359,
         "chat": "120363414126716686@g.us",
         "sender": "200614415974614@lid",
@@ -53162,6 +53138,28 @@
         "sender": "276995896258574@lid",
         "action": "owner:command",
         "command": "diagnostico"
+      },
+      {
+        "at": 1797352090079,
+        "chat": "120363432310142560@g.us",
+        "sender": "276995896258574@lid",
+        "action": "owner:command",
+        "command": "cmd"
+      },
+      {
+        "at": 1797352099184,
+        "chat": "276995896258574@lid",
+        "sender": "276995896258574@lid",
+        "action": "owner:command",
+        "command": "cmd"
+      },
+      {
+        "at": 1797352107900,
+        "chat": "120363432833244872@g.us",
+        "sender": "272834391732458@lid",
+        "action": "ownerai:denied",
+        "command": "ia",
+        "reason": "el remitente no es el owner"
       }
     ],
     "prefixes": null,
@@ -53448,6 +53446,6 @@
     "botTheme": "normal"
   },
   "stats": {
-    "commandsUsed": 14625
+    "commandsUsed": 14629
   }
 }
