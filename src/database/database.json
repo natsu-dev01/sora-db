@@ -1308,18 +1308,18 @@
     "250676605112502@lid": {
       "jid": "250676605112502@lid",
       "name": "ℒ",
-      "coins": 8,
+      "coins": 62,
       "bank": 0,
-      "xp": 124,
+      "xp": 134,
       "level": 2,
       "lastDaily": 1797185387366,
       "dailyStreak": 1,
       "bestStreak": 1,
       "streakShields": 0,
       "missions": {
-        "date": "2026-12-14",
+        "date": "2026-12-15",
         "progress": {
-          "sticker": 2
+          "work": 1
         },
         "claimed": {}
       },
@@ -1355,8 +1355,8 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795440437055,
-      "updatedAt": 1797266541690,
-      "lastWork": 1797185048182,
+      "updatedAt": 1797315221923,
+      "lastWork": 1797315221904,
       "lastCrime": 1797184996211,
       "lastMine": 1797185059121,
       "lastFish": 1797185184707,
@@ -52845,6 +52845,6 @@
     }
   },
   "stats": {
-    "commandsUsed": 14458
+    "commandsUsed": 14459
   }
 }
