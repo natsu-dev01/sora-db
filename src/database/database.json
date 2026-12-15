@@ -154,7 +154,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287891296,
-      "updatedAt": 1797370620118,
+      "updatedAt": 1797372375518,
       "lastWork": 1795818503219,
       "lastFish": 1795495994682,
       "lastMine": 1795818499375,
@@ -53824,6 +53824,6 @@
     "botTheme": "navidad"
   },
   "stats": {
-    "commandsUsed": 14781
+    "commandsUsed": 14782
   }
 }
