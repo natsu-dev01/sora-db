@@ -51794,7 +51794,7 @@
       "warns": {
         "205011757846727@lid": 1,
         "250676605112502@lid": 1,
-        "228509842690218@lid": 1,
+        "228509842690218@lid": 2,
         "187828147322992@lid": 2
       },
       "bans": [],
@@ -51811,7 +51811,7 @@
       "prediction": null,
       "market": [],
       "createdAt": 1797314711759,
-      "updatedAt": 1797321361456
+      "updatedAt": 1797321482259
     },
     "120363431555858563@g.us::jb:595972300135": {
       "jid": "120363431555858563@g.us",
@@ -51907,22 +51907,6 @@
       }
     },
     "moderationLog": [
-      {
-        "at": 1797302260875,
-        "chat": "120363436365409920@g.us",
-        "sender": "30374763741439@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
-      {
-        "at": 1797302464095,
-        "chat": "120363436365409920@g.us",
-        "sender": "30374763741439@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
       {
         "at": 1797302515599,
         "chat": "120363436365409920@g.us",
@@ -52715,6 +52699,23 @@
         "action": "ownerai:denied",
         "command": "ia",
         "reason": "el remitente no es el owner"
+      },
+      {
+        "at": 1797321482259,
+        "chat": "120363414175448824@g.us",
+        "sender": "205011757846727@lid",
+        "action": "warn",
+        "target": "228509842690218@lid",
+        "count": 2,
+        "reason": ""
+      },
+      {
+        "at": 1797321489819,
+        "chat": "120363414175448824@g.us",
+        "sender": "228509842690218@lid",
+        "action": "ownerai:denied",
+        "command": "ia",
+        "reason": "el remitente no es el owner"
       }
     ],
     "prefixes": null,
@@ -53005,6 +53006,6 @@
     }
   },
   "stats": {
-    "commandsUsed": 14511
+    "commandsUsed": 14512
   }
 }
