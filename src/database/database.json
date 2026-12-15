@@ -51509,7 +51509,7 @@
       "antiRaid": false,
       "filterWordsEnabled": false,
       "filterWords": [],
-      "muted": false,
+      "muted": true,
       "warns": {
         "141580023398638@lid": 1
       },
@@ -51527,7 +51527,7 @@
       "prediction": null,
       "market": [],
       "createdAt": 1797202233170,
-      "updatedAt": 1797282419581
+      "updatedAt": 1797372752267
     },
     "120363163270358575@g.us::jb:51964146045": {
       "jid": "120363163270358575@g.us",
@@ -53824,6 +53824,6 @@
     "botTheme": "navidad"
   },
   "stats": {
-    "commandsUsed": 14783
+    "commandsUsed": 14784
   }
 }
