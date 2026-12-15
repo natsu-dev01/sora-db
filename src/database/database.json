@@ -6325,15 +6325,21 @@
     "108397089292482@lid": {
       "jid": "108397089292482@lid",
       "name": "Mati",
-      "coins": 0,
+      "coins": 194,
       "bank": 0,
-      "xp": 0,
+      "xp": 16,
       "level": 1,
       "lastDaily": 0,
       "dailyStreak": 0,
       "bestStreak": 0,
       "streakShields": 0,
-      "missions": null,
+      "missions": {
+        "date": "2026-12-15",
+        "progress": {
+          "work": 1
+        },
+        "claimed": {}
+      },
       "lastChest": 0,
       "lastInterest": 0,
       "inventory": [],
@@ -6366,7 +6372,8 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795665012381,
-      "updatedAt": 1795665012381
+      "updatedAt": 1797338080377,
+      "lastWork": 1797338080193
     },
     "4376571682909@lid": {
       "jid": "4376571682909@lid",
@@ -53036,6 +53043,6 @@
     }
   },
   "stats": {
-    "commandsUsed": 14518
+    "commandsUsed": 14519
   }
 }
