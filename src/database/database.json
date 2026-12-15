@@ -1308,8 +1308,8 @@
     "250676605112502@lid": {
       "jid": "250676605112502@lid",
       "name": "ℒ",
-      "coins": 196,
-      "bank": 0,
+      "coins": 166,
+      "bank": 30,
       "xp": 142,
       "level": 2,
       "lastDaily": 1797185387366,
@@ -1355,7 +1355,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795440437055,
-      "updatedAt": 1797315269702,
+      "updatedAt": 1797315477592,
       "lastWork": 1797315221904,
       "lastCrime": 1797184996211,
       "lastMine": 1797185059121,
@@ -49367,14 +49367,20 @@
       "jid": "205011757846727@lid",
       "name": "M",
       "coins": 0,
-      "bank": 0,
-      "xp": 0,
+      "bank": 420,
+      "xp": 10,
       "level": 1,
       "lastDaily": 0,
       "dailyStreak": 0,
       "bestStreak": 0,
       "streakShields": 0,
-      "missions": null,
+      "missions": {
+        "date": "2026-12-15",
+        "progress": {
+          "work": 1
+        },
+        "claimed": {}
+      },
       "lastChest": 0,
       "lastInterest": 0,
       "inventory": [],
@@ -49407,8 +49413,9 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1797315245838,
-      "updatedAt": 1797315245839,
-      "lastCrime": 1797315245839
+      "updatedAt": 1797315475787,
+      "lastCrime": 1797315440647,
+      "lastWork": 1797315444048
     },
     "22321565794320@lid": {
       "jid": "22321565794320@lid",
@@ -52945,6 +52952,6 @@
     }
   },
   "stats": {
-    "commandsUsed": 14469
+    "commandsUsed": 14475
   }
 }
