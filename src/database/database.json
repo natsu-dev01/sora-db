@@ -31974,9 +31974,9 @@
     "101567957090339@lid": {
       "jid": "101567957090339@lid",
       "name": "braian",
-      "coins": 101,
+      "coins": 151,
       "bank": 0,
-      "xp": 19,
+      "xp": 27,
       "level": 1,
       "lastDaily": 0,
       "dailyStreak": 0,
@@ -32015,8 +32015,8 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1796389707532,
-      "updatedAt": 1797209718525,
-      "lastFish": 1797209718524
+      "updatedAt": 1797369953714,
+      "lastFish": 1797369953710
     },
     "32551825596472@lid": {
       "jid": "32551825596472@lid",
@@ -53778,6 +53778,6 @@
     "botTheme": "navidad"
   },
   "stats": {
-    "commandsUsed": 14758
+    "commandsUsed": 14760
   }
 }
