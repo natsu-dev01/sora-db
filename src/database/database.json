@@ -1308,9 +1308,9 @@
     "250676605112502@lid": {
       "jid": "250676605112502@lid",
       "name": "ℒ",
-      "coins": 166,
+      "coins": 1992,
       "bank": 30,
-      "xp": 142,
+      "xp": 153,
       "level": 2,
       "lastDaily": 1797185387366,
       "dailyStreak": 1,
@@ -1355,7 +1355,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795440437055,
-      "updatedAt": 1797315477592,
+      "updatedAt": 1797339938345,
       "lastWork": 1797315221904,
       "lastCrime": 1797184996211,
       "lastMine": 1797185059121,
@@ -1366,7 +1366,8 @@
         "startedAt": 1797185336115,
         "maturesAt": 1797188936115
       },
-      "lastSuerte": 1797315269702
+      "lastSuerte": 1797339936059,
+      "lastBono": 1797339938345
     },
     "201705287356573@lid": {
       "jid": "201705287356573@lid",
@@ -53043,6 +53044,6 @@
     }
   },
   "stats": {
-    "commandsUsed": 14528
+    "commandsUsed": 14530
   }
 }
