@@ -49372,9 +49372,9 @@
     "205011757846727@lid": {
       "jid": "205011757846727@lid",
       "name": "M",
-      "coins": 0,
+      "coins": 67,
       "bank": 420,
-      "xp": 10,
+      "xp": 34,
       "level": 1,
       "lastDaily": 0,
       "dailyStreak": 0,
@@ -49383,7 +49383,7 @@
       "missions": {
         "date": "2026-12-15",
         "progress": {
-          "work": 1
+          "work": 2
         },
         "claimed": {}
       },
@@ -49419,9 +49419,9 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1797315245838,
-      "updatedAt": 1797315475787,
+      "updatedAt": 1797316137729,
       "lastCrime": 1797315440647,
-      "lastWork": 1797315444048
+      "lastWork": 1797316137510
     },
     "22321565794320@lid": {
       "jid": "22321565794320@lid",
@@ -51802,6 +51802,36 @@
       "market": [],
       "createdAt": 1797314711759,
       "updatedAt": 1797315089744
+    },
+    "120363431555858563@g.us::jb:595972300135": {
+      "jid": "120363431555858563@g.us",
+      "welcome": false,
+      "bye": false,
+      "antilink": false,
+      "antiCall": false,
+      "antiCallSet": true,
+      "deleteGroupStatus": false,
+      "antiFlood": false,
+      "antiRaid": false,
+      "filterWordsEnabled": false,
+      "filterWords": [],
+      "muted": false,
+      "warns": {},
+      "bans": [],
+      "warnLimit": 3,
+      "floodLimit": 8,
+      "raidLimit": 5,
+      "welcomeMsg": "",
+      "byeMsg": "",
+      "desc": "",
+      "rules": "",
+      "auction": null,
+      "tournament": null,
+      "giveaway": null,
+      "prediction": null,
+      "market": [],
+      "createdAt": 1797316137453,
+      "updatedAt": 1797316137453
     }
   },
   "settings": {
@@ -52958,6 +52988,6 @@
     }
   },
   "stats": {
-    "commandsUsed": 14476
+    "commandsUsed": 14477
   }
 }
