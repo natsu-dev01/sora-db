@@ -32531,9 +32531,9 @@
     "145028445958355@lid": {
       "jid": "145028445958355@lid",
       "name": "terriblemente hermosos.🌻",
-      "coins": 186,
+      "coins": 234,
       "bank": 3434,
-      "xp": 353,
+      "xp": 362,
       "level": 4,
       "lastDaily": 1797290694795,
       "dailyStreak": 2,
@@ -32625,11 +32625,11 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1796413915939,
-      "updatedAt": 1797303611243,
+      "updatedAt": 1797303616378,
       "lastWork": 1797303603657,
       "lastFish": 1797303609520,
       "lastMine": 1797303611243,
-      "lastHunt": 1797292570898
+      "lastHunt": 1797303616378
     },
     "249306342768715@lid": {
       "jid": "249306342768715@lid",
@@ -52432,6 +52432,6 @@
     "ownerAiEnabled": false
   },
   "stats": {
-    "commandsUsed": 14355
+    "commandsUsed": 14356
   }
 }
