@@ -51671,7 +51671,8 @@
       "filterWords": [],
       "muted": false,
       "warns": {
-        "205011757846727@lid": 1
+        "205011757846727@lid": 1,
+        "250676605112502@lid": 1
       },
       "bans": [],
       "warnLimit": 3,
@@ -51687,7 +51688,7 @@
       "prediction": null,
       "market": [],
       "createdAt": 1797314711759,
-      "updatedAt": 1797315047058
+      "updatedAt": 1797315089744
     }
   },
   "settings": {
@@ -51753,14 +51754,6 @@
       }
     },
     "moderationLog": [
-      {
-        "at": 1797297688772,
-        "chat": "120363432310142560@g.us",
-        "sender": "182250914193570@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
       {
         "at": 1797297699479,
         "chat": "120363432310142560@g.us",
@@ -52553,6 +52546,15 @@
         "action": "ownerai:denied",
         "command": "ia",
         "reason": "el remitente no es el owner"
+      },
+      {
+        "at": 1797315089744,
+        "chat": "120363414175448824@g.us",
+        "sender": "228509842690218@lid",
+        "action": "warn",
+        "target": "250676605112502@lid",
+        "count": 1,
+        "reason": "muy guapo"
       }
     ],
     "prefixes": null,
@@ -52843,6 +52845,6 @@
     }
   },
   "stats": {
-    "commandsUsed": 14457
+    "commandsUsed": 14458
   }
 }
