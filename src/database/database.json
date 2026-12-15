@@ -49319,8 +49319,8 @@
     "228509842690218@lid": {
       "jid": "228509842690218@lid",
       "name": "Ang°",
-      "coins": 877,
-      "bank": 0,
+      "coins": 0,
+      "bank": 908,
       "xp": 43,
       "level": 1,
       "lastDaily": 0,
@@ -49366,16 +49366,17 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1797315047057,
-      "updatedAt": 1797316195283,
+      "updatedAt": 1797316223714,
       "lastWork": 1797316152644,
       "lastCrime": 1797316180206,
-      "lastBono": 1797316189834
+      "lastBono": 1797316189834,
+      "lastRob": 1797316209213
     },
     "205011757846727@lid": {
       "jid": "205011757846727@lid",
       "name": "M",
-      "coins": 50,
-      "bank": 792,
+      "coins": 0,
+      "bank": 811,
       "xp": 34,
       "level": 1,
       "lastDaily": 0,
@@ -49421,7 +49422,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1797315245838,
-      "updatedAt": 1797316195283,
+      "updatedAt": 1797316209706,
       "lastCrime": 1797316158718,
       "lastWork": 1797316137510,
       "lastRob": 1797316195282
@@ -51901,14 +51902,6 @@
     },
     "moderationLog": [
       {
-        "at": 1797298143593,
-        "chat": "120363431774564544@g.us",
-        "sender": "147906476691559@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
-      {
         "at": 1797298222474,
         "chat": "120363414126716686@g.us",
         "sender": "200614415974614@lid",
@@ -52701,6 +52694,14 @@
         "action": "ownerai:denied",
         "command": "ia",
         "reason": "el remitente no es el owner"
+      },
+      {
+        "at": 1797316214232,
+        "chat": "120363431555858563@g.us",
+        "sender": "228509842690218@lid",
+        "action": "ownerai:denied",
+        "command": "ia",
+        "reason": "el remitente no es el owner"
       }
     ],
     "prefixes": null,
@@ -52991,6 +52992,6 @@
     }
   },
   "stats": {
-    "commandsUsed": 14488
+    "commandsUsed": 14494
   }
 }
