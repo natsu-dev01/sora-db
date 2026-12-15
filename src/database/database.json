@@ -49326,7 +49326,7 @@
     "228509842690218@lid": {
       "jid": "228509842690218@lid",
       "name": "Ang°",
-      "coins": 563,
+      "coins": 0,
       "bank": 0,
       "xp": 62,
       "level": 1,
@@ -49373,14 +49373,14 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1797315047057,
-      "updatedAt": 1797339761379,
+      "updatedAt": 1797339857816,
       "lastWork": 1797339753210,
       "lastCrime": 1797339756731,
       "lastBono": 1797339761379,
       "lastRob": 1797316209213,
       "vault": {
-        "amount": 908,
-        "since": 1797316300542
+        "amount": 1525,
+        "since": 1797339857816
       }
     },
     "205011757846727@lid": {
@@ -53043,6 +53043,6 @@
     }
   },
   "stats": {
-    "commandsUsed": 14527
+    "commandsUsed": 14528
   }
 }
