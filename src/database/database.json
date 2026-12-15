@@ -44208,15 +44208,21 @@
     "81634829303989@lid": {
       "jid": "81634829303989@lid",
       "name": "Leandro",
-      "coins": 0,
+      "coins": 85,
       "bank": 0,
-      "xp": 38,
+      "xp": 49,
       "level": 1,
       "lastDaily": 1797185467495,
       "dailyStreak": 1,
       "bestStreak": 1,
       "streakShields": 0,
-      "missions": null,
+      "missions": {
+        "date": "2026-12-15",
+        "progress": {
+          "work": 1
+        },
+        "claimed": {}
+      },
       "lastChest": 0,
       "lastInterest": 0,
       "inventory": [],
@@ -44249,8 +44255,8 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1796932888956,
-      "updatedAt": 1797185648045,
-      "lastWork": 1797185446920,
+      "updatedAt": 1797315534515,
+      "lastWork": 1797315534499,
       "lastCrime": 1797185448847,
       "lastMine": 1797185453843,
       "lastSuerte": 1797185633803
@@ -52952,6 +52958,6 @@
     }
   },
   "stats": {
-    "commandsUsed": 14475
+    "commandsUsed": 14476
   }
 }
