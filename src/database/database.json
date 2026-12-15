@@ -49263,6 +49263,52 @@
       "registered": false,
       "createdAt": 1797308935407,
       "updatedAt": 1797308935407
+    },
+    "266528557645971@lid": {
+      "jid": "266528557645971@lid",
+      "name": "♧𝕸𝖊𝖓𝖉𝖔𝖟𝖆👹",
+      "coins": 0,
+      "bank": 0,
+      "xp": 0,
+      "level": 1,
+      "lastDaily": 0,
+      "dailyStreak": 0,
+      "bestStreak": 0,
+      "streakShields": 0,
+      "missions": null,
+      "lastChest": 0,
+      "lastInterest": 0,
+      "inventory": [],
+      "characters": [],
+      "stocks": {},
+      "farm": null,
+      "businesses": {},
+      "insuranceUntil": 0,
+      "lastTrivia": 0,
+      "lastMemoria": 0,
+      "lastBingo": 0,
+      "lastRusa": 0,
+      "lastAhorcado": 0,
+      "lastTres": 0,
+      "lastAdivina": 0,
+      "lastMayor": 0,
+      "lastMazmorra": 0,
+      "lastPenales": 0,
+      "lastTesoro": 0,
+      "birthday": "",
+      "pet": null,
+      "loanPrincipal": 0,
+      "loanDebt": 0,
+      "loanDue": 0,
+      "premium": false,
+      "premiumSince": 0,
+      "premiumUntil": 0,
+      "creditCard": false,
+      "creditLimit": 0,
+      "creditDebt": 0,
+      "registered": false,
+      "createdAt": 1797312125059,
+      "updatedAt": 1797312125059
     }
   },
   "sessionGroups": {
@@ -51474,6 +51520,36 @@
       "market": [],
       "createdAt": 1797294027075,
       "updatedAt": 1797294027075
+    },
+    "266528557645971@lid::jb:51949750455": {
+      "jid": "266528557645971@lid",
+      "welcome": false,
+      "bye": false,
+      "antilink": false,
+      "antiCall": false,
+      "antiCallSet": true,
+      "deleteGroupStatus": false,
+      "antiFlood": false,
+      "antiRaid": false,
+      "filterWordsEnabled": false,
+      "filterWords": [],
+      "muted": false,
+      "warns": {},
+      "bans": [],
+      "warnLimit": 3,
+      "floodLimit": 8,
+      "raidLimit": 5,
+      "welcomeMsg": "",
+      "byeMsg": "",
+      "desc": "",
+      "rules": "",
+      "auction": null,
+      "tournament": null,
+      "giveaway": null,
+      "prediction": null,
+      "market": [],
+      "createdAt": 1797312128480,
+      "updatedAt": 1797312128480
     }
   },
   "settings": {
@@ -52622,6 +52698,6 @@
     "ownerAiEnabled": false
   },
   "stats": {
-    "commandsUsed": 14412
+    "commandsUsed": 14413
   }
 }
