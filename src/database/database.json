@@ -154,7 +154,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287891296,
-      "updatedAt": 1797313473330,
+      "updatedAt": 1797313536081,
       "lastWork": 1795818503219,
       "lastFish": 1795495994682,
       "lastMine": 1795818499375,
@@ -52725,9 +52725,15 @@
       }
     ],
     "maintenance": false,
-    "ownerAiEnabled": false
+    "ownerAiEnabled": false,
+    "afk": {
+      "276995896258574@lid": {
+        "text": "domir",
+        "at": 1797313524116
+      }
+    }
   },
   "stats": {
-    "commandsUsed": 14441
+    "commandsUsed": 14444
   }
 }
