@@ -154,7 +154,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287891296,
-      "updatedAt": 1797349811106,
+      "updatedAt": 1797351674421,
       "lastWork": 1795818503219,
       "lastFish": 1795495994682,
       "lastMine": 1795818499375,
@@ -53449,6 +53449,6 @@
     "botTheme": "normal"
   },
   "stats": {
-    "commandsUsed": 14614
+    "commandsUsed": 14615
   }
 }
