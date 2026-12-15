@@ -154,7 +154,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287891296,
-      "updatedAt": 1797377328493,
+      "updatedAt": 1797377635691,
       "lastWork": 1795818503219,
       "lastFish": 1795495994682,
       "lastMine": 1795818499375,
@@ -52725,22 +52725,6 @@
     },
     "moderationLog": [
       {
-        "at": 1797311382745,
-        "chat": "120363432310142560@g.us",
-        "sender": "108366370189346@lid",
-        "action": "subbot:command",
-        "command": "jadibot",
-        "sub": "51"
-      },
-      {
-        "at": 1797311400950,
-        "chat": "120363432310142560@g.us",
-        "sender": "116003644133628@lid",
-        "action": "subbot:command",
-        "command": "bots",
-        "sub": ""
-      },
-      {
         "at": 1797311530271,
         "chat": "120363432310142560@g.us",
         "sender": "276995896258574@lid",
@@ -53520,6 +53504,21 @@
         "sender": "276995896258574@lid",
         "action": "owner:command",
         "command": "backup"
+      },
+      {
+        "at": 1797377547638,
+        "chat": "120363432844466649@g.us",
+        "sender": "276995896258574@lid",
+        "action": "owner:command",
+        "command": "dbsync"
+      },
+      {
+        "at": 1797377602381,
+        "chat": "120363432310142560@g.us",
+        "sender": "276995896258574@lid",
+        "action": "subbot:command",
+        "command": "bots",
+        "sub": ""
       }
     ],
     "prefixes": null,
@@ -53806,6 +53805,6 @@
     "botTheme": "navidad"
   },
   "stats": {
-    "commandsUsed": 14813
+    "commandsUsed": 14818
   }
 }
