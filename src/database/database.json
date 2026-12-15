@@ -34035,9 +34035,9 @@
     "5747236712468@lid": {
       "jid": "5747236712468@lid",
       "name": "Jair",
-      "coins": 0,
+      "coins": 36,
       "bank": 0,
-      "xp": 0,
+      "xp": 7,
       "level": 1,
       "lastDaily": 0,
       "dailyStreak": 0,
@@ -34076,7 +34076,8 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1796434909274,
-      "updatedAt": 1796434909274
+      "updatedAt": 1797303695344,
+      "lastFish": 1797303695344
     },
     "93454612832270@lid": {
       "jid": "93454612832270@lid",
@@ -52432,6 +52433,6 @@
     "ownerAiEnabled": false
   },
   "stats": {
-    "commandsUsed": 14358
+    "commandsUsed": 14363
   }
 }
