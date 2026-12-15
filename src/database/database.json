@@ -154,7 +154,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287891296,
-      "updatedAt": 1797349540229,
+      "updatedAt": 1797349575723,
       "lastWork": 1795818503219,
       "lastFish": 1795495994682,
       "lastMine": 1795818499375,
@@ -52022,22 +52022,6 @@
     },
     "moderationLog": [
       {
-        "at": 1797303394396,
-        "chat": "120363436365409920@g.us",
-        "sender": "30374763741439@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
-      {
-        "at": 1797303554130,
-        "chat": "120363436365409920@g.us",
-        "sender": "30374763741439@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
-      {
         "at": 1797303641314,
         "chat": "120363436365409920@g.us",
         "sender": "30374763741439@lid",
@@ -52829,6 +52813,20 @@
         "sender": "276995896258574@lid",
         "action": "owner:command",
         "command": "listpremium"
+      },
+      {
+        "at": 1797349556418,
+        "chat": "120363432844466649@g.us",
+        "sender": "276995896258574@lid",
+        "action": "owner:command",
+        "command": "diceñobot"
+      },
+      {
+        "at": 1797349570696,
+        "chat": "120363432844466649@g.us",
+        "sender": "276995896258574@lid",
+        "action": "owner:command",
+        "command": "diceñobot"
       }
     ],
     "prefixes": null,
@@ -53111,9 +53109,10 @@
     ],
     "maintenance": false,
     "ownerAiEnabled": false,
-    "afk": {}
+    "afk": {},
+    "botTheme": "navidad"
   },
   "stats": {
-    "commandsUsed": 14572
+    "commandsUsed": 14576
   }
 }
