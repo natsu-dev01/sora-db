@@ -51488,38 +51488,6 @@
     },
     "moderationLog": [
       {
-        "at": 1797278223555,
-        "chat": "120363432751873894@g.us",
-        "sender": "231245384556724@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
-      {
-        "at": 1797278229055,
-        "chat": "120363432310142560@g.us",
-        "sender": "276995896258574@lid",
-        "action": "subbot:command",
-        "command": "bots",
-        "sub": ""
-      },
-      {
-        "at": 1797278305322,
-        "chat": "120363431774564544@g.us",
-        "sender": "228815120908379@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
-      {
-        "at": 1797278473158,
-        "chat": "120363412242219497@g.us",
-        "sender": "224928242643182@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
-      {
         "at": 1797278656932,
         "chat": "120363414362862097@g.us",
         "sender": "250676605112502@lid",
@@ -52282,6 +52250,38 @@
       },
       {
         "at": 1797306059988,
+        "chat": "120363436365409920@g.us",
+        "sender": "30374763741439@lid",
+        "action": "ownerai:denied",
+        "command": "ia",
+        "reason": "el remitente no es el owner"
+      },
+      {
+        "at": 1797306154820,
+        "chat": "120363436365409920@g.us",
+        "sender": "253076871090300@lid",
+        "action": "ownerai:denied",
+        "command": "ia",
+        "reason": "el remitente no es el owner"
+      },
+      {
+        "at": 1797306162922,
+        "chat": "120363436365409920@g.us",
+        "sender": "204977465225461@lid",
+        "action": "ownerai:denied",
+        "command": "ia",
+        "reason": "el remitente no es el owner"
+      },
+      {
+        "at": 1797306163398,
+        "chat": "120363436365409920@g.us",
+        "sender": "30374763741439@lid",
+        "action": "ownerai:denied",
+        "command": "ia",
+        "reason": "el remitente no es el owner"
+      },
+      {
+        "at": 1797306181211,
         "chat": "120363436365409920@g.us",
         "sender": "30374763741439@lid",
         "action": "ownerai:denied",
