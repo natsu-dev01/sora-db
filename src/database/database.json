@@ -51795,7 +51795,7 @@
         "205011757846727@lid": 1,
         "250676605112502@lid": 1,
         "228509842690218@lid": 1,
-        "187828147322992@lid": 1
+        "187828147322992@lid": 2
       },
       "bans": [],
       "warnLimit": 3,
@@ -51811,7 +51811,7 @@
       "prediction": null,
       "market": [],
       "createdAt": 1797314711759,
-      "updatedAt": 1797318156328
+      "updatedAt": 1797321361456
     },
     "120363431555858563@g.us::jb:595972300135": {
       "jid": "120363431555858563@g.us",
@@ -51907,14 +51907,6 @@
       }
     },
     "moderationLog": [
-      {
-        "at": 1797302110866,
-        "chat": "120363436365409920@g.us",
-        "sender": "253076871090300@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
       {
         "at": 1797302112153,
         "chat": "120363436365409920@g.us",
@@ -52713,6 +52705,15 @@
         "command": "ban",
         "target": "228509842690218@lid",
         "reason": "administrador del grupo"
+      },
+      {
+        "at": 1797321361456,
+        "chat": "120363414175448824@g.us",
+        "sender": "228509842690218@lid",
+        "action": "warn",
+        "target": "187828147322992@lid",
+        "count": 2,
+        "reason": "duerma"
       }
     ],
     "prefixes": null,
@@ -53003,6 +53004,6 @@
     }
   },
   "stats": {
-    "commandsUsed": 14510
+    "commandsUsed": 14511
   }
 }
