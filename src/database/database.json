@@ -3,10 +3,10 @@
     "276995896258574@lid": {
       "jid": "276995896258574@lid",
       "name": "Manuel VG",
-      "coins": 1000003537,
+      "coins": 1000018412,
       "bank": 2000150844,
-      "xp": 180,
-      "level": 2,
+      "xp": 1180,
+      "level": 12,
       "lastDaily": 1797352952415,
       "dailyStreak": 1,
       "bestStreak": 1,
@@ -154,7 +154,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287891296,
-      "updatedAt": 1797462166011,
+      "updatedAt": 1797462907751,
       "lastWork": 1795818503219,
       "lastFish": 1795495994682,
       "lastMine": 1795818499375,
@@ -171,7 +171,8 @@
         "precio": 1,
         "moneda": "USD",
         "at": 1797436208191
-      }
+      },
+      "lastMonthlyAt": 1797462907751
     },
     "217540747858162@lid": {
       "jid": "217540747858162@lid",
@@ -55242,6 +55243,6 @@
     "principalNumbers": "[\"51912388063\"]"
   },
   "stats": {
-    "commandsUsed": 15085
+    "commandsUsed": 15086
   }
 }
