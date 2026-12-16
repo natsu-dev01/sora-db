@@ -154,7 +154,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287891296,
-      "updatedAt": 1797437368195,
+      "updatedAt": 1797437437774,
       "lastWork": 1795818503219,
       "lastFish": 1795495994682,
       "lastMine": 1795818499375,
@@ -53418,13 +53418,6 @@
     },
     "moderationLog": [
       {
-        "at": 1797377291596,
-        "chat": "120363432844466649@g.us",
-        "sender": "276995896258574@lid",
-        "action": "owner:command",
-        "command": "setsoporte"
-      },
-      {
         "at": 1797377329802,
         "chat": "120363432844466649@g.us",
         "sender": "276995896258574@lid",
@@ -54211,6 +54204,13 @@
         "action": "subbot:command",
         "command": "bots",
         "sub": ""
+      },
+      {
+        "at": 1797437437788,
+        "chat": "120363415070996818@g.us",
+        "sender": "276995896258574@lid",
+        "action": "owner:command",
+        "command": "reiniciar"
       }
     ],
     "prefixes": null,
@@ -54498,6 +54498,6 @@
     "principalNumbers": "[\"51912388063\"]"
   },
   "stats": {
-    "commandsUsed": 15016
+    "commandsUsed": 15017
   }
 }
