@@ -53030,22 +53030,6 @@
     },
     "moderationLog": [
       {
-        "at": 1797315249928,
-        "chat": "120363414175448824@g.us",
-        "sender": "228509842690218@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
-      {
-        "at": 1797315256915,
-        "chat": "120363414175448824@g.us",
-        "sender": "205011757846727@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
-      {
         "at": 1797315260925,
         "chat": "120363414175448824@g.us",
         "sender": "228509842690218@lid",
@@ -53822,6 +53806,21 @@
         "action": "ownerai:denied",
         "command": "ia",
         "reason": "el remitente no es el owner"
+      },
+      {
+        "at": 1797394812551,
+        "chat": "120363432630962639@g.us",
+        "sender": "60069865595077@lid",
+        "action": "ownerai:denied",
+        "command": "ia",
+        "reason": "el remitente no es el owner"
+      },
+      {
+        "at": 1797394841224,
+        "chat": "120363432630962639@g.us",
+        "sender": "60069865595077@lid",
+        "action": "kick",
+        "target": "4437103923279@lid"
       }
     ],
     "prefixes": null,
@@ -54108,6 +54107,6 @@
     "botTheme": "navidad"
   },
   "stats": {
-    "commandsUsed": 14935
+    "commandsUsed": 14939
   }
 }
