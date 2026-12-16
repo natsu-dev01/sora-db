@@ -16915,9 +16915,9 @@
     "60069865595077@lid": {
       "jid": "60069865595077@lid",
       "name": ".",
-      "coins": 0,
+      "coins": 42,
       "bank": 0,
-      "xp": 0,
+      "xp": 9,
       "level": 1,
       "lastDaily": 0,
       "dailyStreak": 0,
@@ -16962,7 +16962,8 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795822523702,
-      "updatedAt": 1795842048611
+      "updatedAt": 1797394767974,
+      "lastMine": 1797394767973
     },
     "148395482169586@lid": {
       "jid": "148395482169586@lid",
@@ -54107,6 +54108,6 @@
     "botTheme": "navidad"
   },
   "stats": {
-    "commandsUsed": 14934
+    "commandsUsed": 14935
   }
 }
