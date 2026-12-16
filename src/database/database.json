@@ -53718,6 +53718,36 @@
       "market": [],
       "createdAt": 1797457542890,
       "updatedAt": 1797457542890
+    },
+    "120363415070996818@g.us::jb:573023340153": {
+      "jid": "120363415070996818@g.us",
+      "welcome": true,
+      "bye": true,
+      "antilink": false,
+      "antiCall": false,
+      "antiCallSet": true,
+      "deleteGroupStatus": false,
+      "antiFlood": false,
+      "antiRaid": false,
+      "filterWordsEnabled": false,
+      "filterWords": [],
+      "muted": false,
+      "warns": {},
+      "bans": [],
+      "warnLimit": 3,
+      "floodLimit": 8,
+      "raidLimit": 5,
+      "welcomeMsg": "",
+      "byeMsg": "",
+      "desc": "",
+      "rules": "",
+      "auction": null,
+      "tournament": null,
+      "giveaway": null,
+      "prediction": null,
+      "market": [],
+      "createdAt": 1797457551075,
+      "updatedAt": 1797457551075
     }
   },
   "settings": {
@@ -53783,14 +53813,6 @@
       }
     },
     "moderationLog": [
-      {
-        "at": 1797399745460,
-        "chat": "120363408645039107@g.us",
-        "sender": "176102635008218@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
       {
         "at": 1797399745840,
         "chat": "120363408645039107@g.us",
@@ -54580,6 +54602,14 @@
         "action": "subbot:command",
         "command": "jadibot",
         "sub": "generar"
+      },
+      {
+        "at": 1797457549067,
+        "chat": "120363415070996818@g.us",
+        "sender": "176102635008218@lid",
+        "action": "subbot:command",
+        "command": "jadibot",
+        "sub": "573244585917"
       }
     ],
     "prefixes": null,
@@ -54867,6 +54897,6 @@
     "principalNumbers": "[\"51912388063\"]"
   },
   "stats": {
-    "commandsUsed": 15065
+    "commandsUsed": 15066
   }
 }
