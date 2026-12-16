@@ -50920,6 +50920,52 @@
       "registered": false,
       "createdAt": 1797458559784,
       "updatedAt": 1797458559784
+    },
+    "102066257170470@lid": {
+      "jid": "102066257170470@lid",
+      "name": "깊Yordan깊",
+      "coins": 0,
+      "bank": 0,
+      "xp": 0,
+      "level": 1,
+      "lastDaily": 0,
+      "dailyStreak": 0,
+      "bestStreak": 0,
+      "streakShields": 0,
+      "missions": null,
+      "lastChest": 0,
+      "lastInterest": 0,
+      "inventory": [],
+      "characters": [],
+      "stocks": {},
+      "farm": null,
+      "businesses": {},
+      "insuranceUntil": 0,
+      "lastTrivia": 0,
+      "lastMemoria": 0,
+      "lastBingo": 0,
+      "lastRusa": 0,
+      "lastAhorcado": 0,
+      "lastTres": 0,
+      "lastAdivina": 0,
+      "lastMayor": 0,
+      "lastMazmorra": 0,
+      "lastPenales": 0,
+      "lastTesoro": 0,
+      "birthday": "",
+      "pet": null,
+      "loanPrincipal": 0,
+      "loanDebt": 0,
+      "loanDue": 0,
+      "premium": false,
+      "premiumSince": 0,
+      "premiumUntil": 0,
+      "creditCard": false,
+      "creditLimit": 0,
+      "creditDebt": 0,
+      "registered": false,
+      "createdAt": 1797461635200,
+      "updatedAt": 1797461635200
     }
   },
   "sessionGroups": {
@@ -53929,7 +53975,7 @@
       "antiRaid": false,
       "filterWordsEnabled": false,
       "filterWords": [],
-      "muted": false,
+      "muted": true,
       "warns": {},
       "bans": [],
       "warnLimit": 3,
@@ -53945,7 +53991,7 @@
       "prediction": null,
       "market": [],
       "createdAt": 1797458517654,
-      "updatedAt": 1797458517654
+      "updatedAt": 1797461662025
     },
     "120363415172277944@g.us::jb:573023340153": {
       "jid": "120363415172277944@g.us",
@@ -54041,14 +54087,6 @@
       }
     },
     "moderationLog": [
-      {
-        "at": 1797399853713,
-        "chat": "120363415172277944@g.us",
-        "sender": "47017594228920@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
       {
         "at": 1797399860236,
         "chat": "120363415172277944@g.us",
@@ -54838,6 +54876,14 @@
         "action": "ownerai:denied",
         "command": "ia",
         "reason": "el remitente no es el owner"
+      },
+      {
+        "at": 1797461667047,
+        "chat": "120363413536861196@g.us",
+        "sender": "163312692154532@lid",
+        "action": "ownerai:denied",
+        "command": "ia",
+        "reason": "el remitente no es el owner"
       }
     ],
     "prefixes": null,
@@ -55125,6 +55171,6 @@
     "principalNumbers": "[\"51912388063\"]"
   },
   "stats": {
-    "commandsUsed": 15079
+    "commandsUsed": 15081
   }
 }
