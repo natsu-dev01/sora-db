@@ -50129,6 +50129,52 @@
       "registered": false,
       "createdAt": 1797379167652,
       "updatedAt": 1797379167652
+    },
+    "120363413611787287@g.us": {
+      "jid": "120363413611787287@g.us",
+      "name": "",
+      "coins": 0,
+      "bank": 0,
+      "xp": 0,
+      "level": 1,
+      "lastDaily": 0,
+      "dailyStreak": 0,
+      "bestStreak": 0,
+      "streakShields": 0,
+      "missions": null,
+      "lastChest": 0,
+      "lastInterest": 0,
+      "inventory": [],
+      "characters": [],
+      "stocks": {},
+      "farm": null,
+      "businesses": {},
+      "insuranceUntil": 0,
+      "lastTrivia": 0,
+      "lastMemoria": 0,
+      "lastBingo": 0,
+      "lastRusa": 0,
+      "lastAhorcado": 0,
+      "lastTres": 0,
+      "lastAdivina": 0,
+      "lastMayor": 0,
+      "lastMazmorra": 0,
+      "lastPenales": 0,
+      "lastTesoro": 0,
+      "birthday": "",
+      "pet": null,
+      "loanPrincipal": 0,
+      "loanDebt": 0,
+      "loanDue": 0,
+      "premium": false,
+      "premiumSince": 0,
+      "premiumUntil": 0,
+      "creditCard": false,
+      "creditLimit": 0,
+      "creditDebt": 0,
+      "registered": false,
+      "createdAt": 1797387186106,
+      "updatedAt": 1797387186106
     }
   },
   "sessionGroups": {
@@ -52861,14 +52907,6 @@
     },
     "moderationLog": [
       {
-        "at": 1797313795907,
-        "chat": "120363430905348301@g.us",
-        "sender": "280058509947133@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
-      {
         "at": 1797314198611,
         "chat": "120363430905348301@g.us",
         "sender": "280058509947133@lid",
@@ -53655,6 +53693,14 @@
         "action": "ownerai:denied",
         "command": "ia",
         "reason": "el remitente no es el owner"
+      },
+      {
+        "at": 1797387140235,
+        "chat": "120363413611787287@g.us",
+        "sender": "92578707988550@lid",
+        "action": "ownerai:denied",
+        "command": "ia",
+        "reason": "el remitente no es el owner"
       }
     ],
     "prefixes": null,
@@ -53941,6 +53987,6 @@
     "botTheme": "navidad"
   },
   "stats": {
-    "commandsUsed": 14869
+    "commandsUsed": 14870
   }
 }
