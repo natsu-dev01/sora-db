@@ -52801,22 +52801,6 @@
     },
     "moderationLog": [
       {
-        "at": 1797311530271,
-        "chat": "120363432310142560@g.us",
-        "sender": "276995896258574@lid",
-        "action": "subbot:command",
-        "command": "jadibot",
-        "sub": "info"
-      },
-      {
-        "at": 1797311550823,
-        "chat": "120363432310142560@g.us",
-        "sender": "276995896258574@lid",
-        "action": "subbot:command",
-        "command": "jadibot",
-        "sub": "status"
-      },
-      {
         "at": 1797311561246,
         "chat": "140776965206165@lid",
         "sender": "140776965206165@lid",
@@ -53595,6 +53579,22 @@
         "action": "subbot:command",
         "command": "bots",
         "sub": ""
+      },
+      {
+        "at": 1797380225567,
+        "chat": "120363432310142560@g.us",
+        "sender": "146553696206850@lid",
+        "action": "subbot:command",
+        "command": "bots",
+        "sub": ""
+      },
+      {
+        "at": 1797380227557,
+        "chat": "120363432310142560@g.us",
+        "sender": "146553696206850@lid",
+        "action": "subbot:command",
+        "command": "bots",
+        "sub": ""
       }
     ],
     "prefixes": null,
@@ -53881,6 +53881,6 @@
     "botTheme": "navidad"
   },
   "stats": {
-    "commandsUsed": 14834
+    "commandsUsed": 14836
   }
 }
