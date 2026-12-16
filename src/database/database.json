@@ -52953,15 +52953,6 @@
     },
     "moderationLog": [
       {
-        "at": 1797315089744,
-        "chat": "120363414175448824@g.us",
-        "sender": "228509842690218@lid",
-        "action": "warn",
-        "target": "250676605112502@lid",
-        "count": 1,
-        "reason": "muy guapo"
-      },
-      {
         "at": 1797315229998,
         "chat": "120363414175448824@g.us",
         "sender": "228509842690218@lid",
@@ -53746,6 +53737,14 @@
         "action": "subbot:command",
         "command": "bots",
         "sub": ""
+      },
+      {
+        "at": 1797392351156,
+        "chat": "120363413611787287@g.us",
+        "sender": "187119611969589@lid",
+        "action": "ownerai:denied",
+        "command": "ia",
+        "reason": "el remitente no es el owner"
       }
     ],
     "prefixes": null,
@@ -54032,6 +54031,6 @@
     "botTheme": "navidad"
   },
   "stats": {
-    "commandsUsed": 14907
+    "commandsUsed": 14908
   }
 }
