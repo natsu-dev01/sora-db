@@ -12,9 +12,9 @@
       "bestStreak": 1,
       "streakShields": 1,
       "missions": {
-        "date": "2026-12-15",
+        "date": "2026-12-16",
         "progress": {
-          "daily": 1
+          "play": 1
         },
         "claimed": {}
       },
@@ -154,7 +154,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287891296,
-      "updatedAt": 1797433878263,
+      "updatedAt": 1797434098408,
       "lastWork": 1795818503219,
       "lastFish": 1795495994682,
       "lastMine": 1795818499375,
@@ -54490,6 +54490,6 @@
     "botTheme": "navidad"
   },
   "stats": {
-    "commandsUsed": 14984
+    "commandsUsed": 14986
   }
 }
