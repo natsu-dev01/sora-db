@@ -154,7 +154,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287891296,
-      "updatedAt": 1797436176443,
+      "updatedAt": 1797436208191,
       "lastWork": 1795818503219,
       "lastFish": 1795495994682,
       "lastMine": 1795818499375,
@@ -163,7 +163,15 @@
       "furniture": [
         8
       ],
-      "furnitureBonus": 45000
+      "furnitureBonus": 45000,
+      "pendingCompra": {
+        "planId": "semanal",
+        "nombre": "Semanal",
+        "dias": 7,
+        "precio": 1,
+        "moneda": "USD",
+        "at": 1797436208191
+      }
     },
     "217540747858162@lid": {
       "jid": "217540747858162@lid",
@@ -54489,6 +54497,6 @@
     "botTheme": "navidad"
   },
   "stats": {
-    "commandsUsed": 15001
+    "commandsUsed": 15002
   }
 }
