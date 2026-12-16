@@ -52765,6 +52765,36 @@
       "market": [],
       "createdAt": 1797380967287,
       "updatedAt": 1797380967287
+    },
+    "120363415070996818@g.us::jb:5493884347938": {
+      "jid": "120363415070996818@g.us",
+      "welcome": false,
+      "bye": false,
+      "antilink": false,
+      "antiCall": false,
+      "antiCallSet": true,
+      "deleteGroupStatus": false,
+      "antiFlood": false,
+      "antiRaid": false,
+      "filterWordsEnabled": false,
+      "filterWords": [],
+      "muted": false,
+      "warns": {},
+      "bans": [],
+      "warnLimit": 3,
+      "floodLimit": 8,
+      "raidLimit": 5,
+      "welcomeMsg": "",
+      "byeMsg": "",
+      "desc": "",
+      "rules": "",
+      "auction": null,
+      "tournament": null,
+      "giveaway": null,
+      "prediction": null,
+      "market": [],
+      "createdAt": 1797385687252,
+      "updatedAt": 1797385687252
     }
   },
   "settings": {
@@ -52830,22 +52860,6 @@
       }
     },
     "moderationLog": [
-      {
-        "at": 1797313348702,
-        "chat": "120363430905348301@g.us",
-        "sender": "280058509947133@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
-      {
-        "at": 1797313428192,
-        "chat": "120363432310142560@g.us",
-        "sender": "276995896258574@lid",
-        "action": "subbot:command",
-        "command": "bots",
-        "sub": ""
-      },
       {
         "at": 1797313609939,
         "chat": "120363430905348301@g.us",
@@ -53625,6 +53639,22 @@
         "action": "ownerai:denied",
         "command": "ia",
         "reason": "el remitente no es el owner"
+      },
+      {
+        "at": 1797385713190,
+        "chat": "120363415070996818@g.us",
+        "sender": "176102635008218@lid",
+        "action": "subbot:command",
+        "command": "jadibot",
+        "sub": "generar"
+      },
+      {
+        "at": 1797385713737,
+        "chat": "120363415070996818@g.us",
+        "sender": "176102635008218@lid",
+        "action": "subbot:command",
+        "command": "jadibot",
+        "sub": "generar"
       }
     ],
     "prefixes": null,
@@ -53911,6 +53941,6 @@
     "botTheme": "navidad"
   },
   "stats": {
-    "commandsUsed": 14861
+    "commandsUsed": 14863
   }
 }
