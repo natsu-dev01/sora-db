@@ -53352,6 +53352,36 @@
       "market": [],
       "createdAt": 1797433345101,
       "updatedAt": 1797433345101
+    },
+    "120363415070996818@g.us::jb:51912388063": {
+      "jid": "120363415070996818@g.us",
+      "welcome": true,
+      "bye": true,
+      "antilink": false,
+      "antiCall": false,
+      "antiCallSet": true,
+      "deleteGroupStatus": false,
+      "antiFlood": false,
+      "antiRaid": false,
+      "filterWordsEnabled": false,
+      "filterWords": [],
+      "muted": false,
+      "warns": {},
+      "bans": [],
+      "warnLimit": 3,
+      "floodLimit": 8,
+      "raidLimit": 5,
+      "welcomeMsg": "",
+      "byeMsg": "",
+      "desc": "",
+      "rules": "",
+      "auction": null,
+      "tournament": null,
+      "giveaway": null,
+      "prediction": null,
+      "market": [],
+      "createdAt": 1797440833345,
+      "updatedAt": 1797440833345
     }
   },
   "settings": {
@@ -54499,6 +54529,6 @@
     "principalNumbers": "[\"51912388063\"]"
   },
   "stats": {
-    "commandsUsed": 15026
+    "commandsUsed": 15027
   }
 }
