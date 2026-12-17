@@ -32425,7 +32425,13 @@
       "dailyStreak": 0,
       "bestStreak": 0,
       "streakShields": 0,
-      "missions": null,
+      "missions": {
+        "date": "2026-12-16",
+        "progress": {
+          "play": 1
+        },
+        "claimed": {}
+      },
       "lastChest": 0,
       "lastInterest": 0,
       "inventory": [],
@@ -32458,7 +32464,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1796407324123,
-      "updatedAt": 1796407324123
+      "updatedAt": 1797473084729
     },
     "111996154425484@lid": {
       "jid": "111996154425484@lid",
@@ -55915,9 +55921,10 @@
     "ownerAiEnabled": false,
     "afk": {},
     "botTheme": "navidad",
-    "principalNumbers": "[\"51912388063\"]"
+    "principalNumbers": "[\"51912388063\"]",
+    "lidOwners": "[]"
   },
   "stats": {
-    "commandsUsed": 15202
+    "commandsUsed": 15203
   }
 }
