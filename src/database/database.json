@@ -55921,10 +55921,9 @@
     "ownerAiEnabled": false,
     "afk": {},
     "botTheme": "navidad",
-    "principalNumbers": "[\"51912388063\"]",
-    "lidOwners": "[]"
+    "principalNumbers": "[\"51912388063\"]"
   },
   "stats": {
-    "commandsUsed": 15203
+    "commandsUsed": 15205
   }
 }
