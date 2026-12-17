@@ -31735,7 +31735,7 @@
       "bestStreak": 0,
       "streakShields": 0,
       "missions": {
-        "date": "2026-12-17",
+        "date": "2026-12-16",
         "progress": {
           "play": 1
         },
@@ -31773,7 +31773,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1796356385339,
-      "updatedAt": 1797531357666
+      "updatedAt": 1797470055975
     },
     "250500394053760@lid": {
       "jid": "250500394053760@lid",
@@ -55530,36 +55530,6 @@
       "market": [],
       "createdAt": 1797506693087,
       "updatedAt": 1797506693087
-    },
-    "120363416393668492@g.us::jb:51949750455": {
-      "jid": "120363416393668492@g.us",
-      "welcome": true,
-      "bye": true,
-      "antilink": false,
-      "antiCall": false,
-      "antiCallSet": true,
-      "deleteGroupStatus": false,
-      "antiFlood": false,
-      "antiRaid": false,
-      "filterWordsEnabled": false,
-      "filterWords": [],
-      "muted": false,
-      "warns": {},
-      "bans": [],
-      "warnLimit": 3,
-      "floodLimit": 8,
-      "raidLimit": 5,
-      "welcomeMsg": "",
-      "byeMsg": "",
-      "desc": "",
-      "rules": "",
-      "auction": null,
-      "tournament": null,
-      "giveaway": null,
-      "prediction": null,
-      "market": [],
-      "createdAt": 1797530949380,
-      "updatedAt": 1797530949380
     }
   },
   "settings": {
@@ -56712,6 +56682,6 @@
     "lidOwners": "[\"276995896258574\"]"
   },
   "stats": {
-    "commandsUsed": 15360
+    "commandsUsed": 15358
   }
 }
