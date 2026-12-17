@@ -154,7 +154,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287891296,
-      "updatedAt": 1797520750038,
+      "updatedAt": 1797520771133,
       "lastWork": 1795818503219,
       "lastFish": 1795495994682,
       "lastMine": 1795818499375,
@@ -52157,6 +52157,52 @@
       "registered": false,
       "createdAt": 1797513678223,
       "updatedAt": 1797513678223
+    },
+    "245612821925961@lid": {
+      "jid": "245612821925961@lid",
+      "name": "",
+      "coins": 0,
+      "bank": 0,
+      "xp": 0,
+      "level": 1,
+      "lastDaily": 0,
+      "dailyStreak": 0,
+      "bestStreak": 0,
+      "streakShields": 0,
+      "missions": null,
+      "lastChest": 0,
+      "lastInterest": 0,
+      "inventory": [],
+      "characters": [],
+      "stocks": {},
+      "farm": null,
+      "businesses": {},
+      "insuranceUntil": 0,
+      "lastTrivia": 0,
+      "lastMemoria": 0,
+      "lastBingo": 0,
+      "lastRusa": 0,
+      "lastAhorcado": 0,
+      "lastTres": 0,
+      "lastAdivina": 0,
+      "lastMayor": 0,
+      "lastMazmorra": 0,
+      "lastPenales": 0,
+      "lastTesoro": 0,
+      "birthday": "",
+      "pet": null,
+      "loanPrincipal": 0,
+      "loanDebt": 0,
+      "loanDue": 0,
+      "premium": false,
+      "premiumSince": 0,
+      "premiumUntil": 0,
+      "creditCard": false,
+      "creditLimit": 0,
+      "creditDebt": 0,
+      "registered": false,
+      "createdAt": 1797519450169,
+      "updatedAt": 1797519450169
     }
   },
   "sessionGroups": {
@@ -55590,14 +55636,6 @@
     },
     "moderationLog": [
       {
-        "at": 1797470444705,
-        "chat": "120363415070996818@g.us",
-        "sender": "176102635008218@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
-      {
         "at": 1797470458447,
         "chat": "120363415070996818@g.us",
         "sender": "176102635008218@lid",
@@ -56383,7 +56421,15 @@
         "reason": "el remitente no es el owner"
       },
       {
-        "at": 1797519986643,
+        "at": 1797519622220,
+        "chat": "120363413611787287@g.us",
+        "sender": "94704666452124@lid",
+        "action": "ownerai:denied",
+        "command": "ia",
+        "reason": "el remitente no es el owner"
+      },
+      {
+        "at": 1797519987063,
         "chat": "120363413374922544@g.us",
         "sender": "276995896258574@lid",
         "action": "subbot:command",
@@ -56677,6 +56723,6 @@
     "lidOwners": "[\"276995896258574\"]"
   },
   "stats": {
-    "commandsUsed": 15340
+    "commandsUsed": 15345
   }
 }
