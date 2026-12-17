@@ -154,7 +154,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287891296,
-      "updatedAt": 1797468476455,
+      "updatedAt": 1797468523522,
       "lastWork": 1795818503219,
       "lastFish": 1795495994682,
       "lastMine": 1795818499375,
@@ -53673,7 +53673,7 @@
           ],
           "reason": "",
           "by": "276995896258574@lid",
-          "at": 1797462166012
+          "at": 1797468523523
         }
       ],
       "warnLimit": 3,
@@ -53689,7 +53689,7 @@
       "prediction": null,
       "market": [],
       "createdAt": 1797385687252,
-      "updatedAt": 1797462166012
+      "updatedAt": 1797468523523
     },
     "208465247084736@lid::jb:51949750455": {
       "jid": "208465247084736@lid",
@@ -54265,22 +54265,6 @@
       }
     },
     "moderationLog": [
-      {
-        "at": 1797400069971,
-        "chat": "120363415172277944@g.us",
-        "sender": "176102635008218@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
-      {
-        "at": 1797400070130,
-        "chat": "120363415172277944@g.us",
-        "sender": "123773021896913@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
       {
         "at": 1797400070323,
         "chat": "120363415172277944@g.us",
@@ -55061,6 +55045,22 @@
         "action": "subbot:command",
         "command": "jadibot",
         "sub": "573244585917"
+      },
+      {
+        "at": 1797468488020,
+        "chat": "120363415070996818@g.us",
+        "sender": "276995896258574@lid",
+        "action": "ban",
+        "target": "227500793835532@lid",
+        "reason": ""
+      },
+      {
+        "at": 1797468523523,
+        "chat": "120363415070996818@g.us",
+        "sender": "276995896258574@lid",
+        "action": "ban",
+        "target": "227500793835532@lid",
+        "reason": ""
       }
     ],
     "prefixes": null,
@@ -55348,6 +55348,6 @@
     "principalNumbers": "[\"51912388063\"]"
   },
   "stats": {
-    "commandsUsed": 15110
+    "commandsUsed": 15112
   }
 }
