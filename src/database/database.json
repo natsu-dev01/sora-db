@@ -50976,7 +50976,7 @@
     },
     "163312692154532@lid": {
       "jid": "163312692154532@lid",
-      "name": "",
+      "name": "❌️Bastardo👑",
       "coins": 0,
       "bank": 0,
       "xp": 0,
@@ -51018,7 +51018,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1797464297300,
-      "updatedAt": 1797464297300
+      "updatedAt": 1797472623560
     },
     "232826721054765@lid": {
       "jid": "232826721054765@lid",
@@ -54757,14 +54757,6 @@
     },
     "moderationLog": [
       {
-        "at": 1797468649149,
-        "chat": "120363432310142560@g.us",
-        "sender": "276995896258574@lid",
-        "action": "subbot:command",
-        "command": "bots",
-        "sub": ""
-      },
-      {
         "at": 1797468876202,
         "chat": "120363415070996818@g.us",
         "sender": "176102635008218@lid",
@@ -55555,6 +55547,14 @@
         "action": "ownerai:denied",
         "command": "ia",
         "reason": "el remitente no es el owner"
+      },
+      {
+        "at": 1797472626664,
+        "chat": "120363405079498012@g.us",
+        "sender": "138049493168247@lid",
+        "action": "subbot:command",
+        "command": "jadibot",
+        "sub": "generar"
       }
     ],
     "prefixes": null,
@@ -55842,6 +55842,6 @@
     "principalNumbers": "[\"51912388063\"]"
   },
   "stats": {
-    "commandsUsed": 15192
+    "commandsUsed": 15194
   }
 }
