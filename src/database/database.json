@@ -154,7 +154,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287891296,
-      "updatedAt": 1797471728062,
+      "updatedAt": 1797472285089,
       "lastWork": 1795818503219,
       "lastFish": 1795495994682,
       "lastMine": 1795818499375,
@@ -51352,6 +51352,52 @@
       "registered": false,
       "createdAt": 1797472137352,
       "updatedAt": 1797472137352
+    },
+    "13882106110188@lid": {
+      "jid": "13882106110188@lid",
+      "name": "No Easy Way out que signi",
+      "coins": 0,
+      "bank": 0,
+      "xp": 0,
+      "level": 1,
+      "lastDaily": 0,
+      "dailyStreak": 0,
+      "bestStreak": 0,
+      "streakShields": 0,
+      "missions": null,
+      "lastChest": 0,
+      "lastInterest": 0,
+      "inventory": [],
+      "characters": [],
+      "stocks": {},
+      "farm": null,
+      "businesses": {},
+      "insuranceUntil": 0,
+      "lastTrivia": 0,
+      "lastMemoria": 0,
+      "lastBingo": 0,
+      "lastRusa": 0,
+      "lastAhorcado": 0,
+      "lastTres": 0,
+      "lastAdivina": 0,
+      "lastMayor": 0,
+      "lastMazmorra": 0,
+      "lastPenales": 0,
+      "lastTesoro": 0,
+      "birthday": "",
+      "pet": null,
+      "loanPrincipal": 0,
+      "loanDebt": 0,
+      "loanDue": 0,
+      "premium": false,
+      "premiumSince": 0,
+      "premiumUntil": 0,
+      "creditCard": false,
+      "creditLimit": 0,
+      "creditDebt": 0,
+      "registered": false,
+      "createdAt": 1797472229548,
+      "updatedAt": 1797472229548
     }
   },
   "sessionGroups": {
@@ -54665,14 +54711,6 @@
     },
     "moderationLog": [
       {
-        "at": 1797465863264,
-        "chat": "120363434841630066@g.us",
-        "sender": "171026050744374@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
-      {
         "at": 1797465885414,
         "chat": "120363434841630066@g.us",
         "sender": "255576558854180@lid",
@@ -55463,6 +55501,14 @@
         "action": "subbot:command",
         "command": "jadibot",
         "sub": "+573244585917"
+      },
+      {
+        "at": 1797472276162,
+        "chat": "120363432310142560@g.us",
+        "sender": "276995896258574@lid",
+        "action": "subbot:command",
+        "command": "bots",
+        "sub": ""
       }
     ],
     "prefixes": null,
@@ -55750,6 +55796,6 @@
     "principalNumbers": "[\"51912388063\"]"
   },
   "stats": {
-    "commandsUsed": 15181
+    "commandsUsed": 15184
   }
 }
