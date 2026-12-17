@@ -51844,7 +51844,7 @@
     },
     "219760776200277@lid": {
       "jid": "219760776200277@lid",
-      "name": "",
+      "name": "𝒮𝑜𝓁𝑜-𝒟𝒶𝓎𝒶𝓃𝒶.💚",
       "coins": 0,
       "bank": 0,
       "xp": 0,
@@ -51886,7 +51886,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1797477662776,
-      "updatedAt": 1797477662776
+      "updatedAt": 1797536210612
     },
     "188524099801294@lid": {
       "jid": "188524099801294@lid",
@@ -52163,6 +52163,98 @@
       "registered": false,
       "createdAt": 1797513678223,
       "updatedAt": 1797513678223
+    },
+    "89129329139814@lid": {
+      "jid": "89129329139814@lid",
+      "name": "",
+      "coins": 0,
+      "bank": 0,
+      "xp": 0,
+      "level": 1,
+      "lastDaily": 0,
+      "dailyStreak": 0,
+      "bestStreak": 0,
+      "streakShields": 0,
+      "missions": null,
+      "lastChest": 0,
+      "lastInterest": 0,
+      "inventory": [],
+      "characters": [],
+      "stocks": {},
+      "farm": null,
+      "businesses": {},
+      "insuranceUntil": 0,
+      "lastTrivia": 0,
+      "lastMemoria": 0,
+      "lastBingo": 0,
+      "lastRusa": 0,
+      "lastAhorcado": 0,
+      "lastTres": 0,
+      "lastAdivina": 0,
+      "lastMayor": 0,
+      "lastMazmorra": 0,
+      "lastPenales": 0,
+      "lastTesoro": 0,
+      "birthday": "",
+      "pet": null,
+      "loanPrincipal": 0,
+      "loanDebt": 0,
+      "loanDue": 0,
+      "premium": false,
+      "premiumSince": 0,
+      "premiumUntil": 0,
+      "creditCard": false,
+      "creditLimit": 0,
+      "creditDebt": 0,
+      "registered": false,
+      "createdAt": 1797536176768,
+      "updatedAt": 1797536176768
+    },
+    "63540014657546@lid": {
+      "jid": "63540014657546@lid",
+      "name": "",
+      "coins": 0,
+      "bank": 0,
+      "xp": 0,
+      "level": 1,
+      "lastDaily": 0,
+      "dailyStreak": 0,
+      "bestStreak": 0,
+      "streakShields": 0,
+      "missions": null,
+      "lastChest": 0,
+      "lastInterest": 0,
+      "inventory": [],
+      "characters": [],
+      "stocks": {},
+      "farm": null,
+      "businesses": {},
+      "insuranceUntil": 0,
+      "lastTrivia": 0,
+      "lastMemoria": 0,
+      "lastBingo": 0,
+      "lastRusa": 0,
+      "lastAhorcado": 0,
+      "lastTres": 0,
+      "lastAdivina": 0,
+      "lastMayor": 0,
+      "lastMazmorra": 0,
+      "lastPenales": 0,
+      "lastTesoro": 0,
+      "birthday": "",
+      "pet": null,
+      "loanPrincipal": 0,
+      "loanDebt": 0,
+      "loanDue": 0,
+      "premium": false,
+      "premiumSince": 0,
+      "premiumUntil": 0,
+      "creditCard": false,
+      "creditLimit": 0,
+      "creditDebt": 0,
+      "registered": false,
+      "createdAt": 1797537827145,
+      "updatedAt": 1797537827145
     }
   },
   "sessionGroups": {
@@ -55530,6 +55622,36 @@
       "market": [],
       "createdAt": 1797506693087,
       "updatedAt": 1797506693087
+    },
+    "120363416393668492@g.us::jb:51949750455": {
+      "jid": "120363416393668492@g.us",
+      "welcome": true,
+      "bye": true,
+      "antilink": false,
+      "antiCall": false,
+      "antiCallSet": true,
+      "deleteGroupStatus": false,
+      "antiFlood": false,
+      "antiRaid": false,
+      "filterWordsEnabled": false,
+      "filterWords": [],
+      "muted": false,
+      "warns": {},
+      "bans": [],
+      "warnLimit": 3,
+      "floodLimit": 8,
+      "raidLimit": 5,
+      "welcomeMsg": "",
+      "byeMsg": "",
+      "desc": "",
+      "rules": "",
+      "auction": null,
+      "tournament": null,
+      "giveaway": null,
+      "prediction": null,
+      "market": [],
+      "createdAt": 1797535840446,
+      "updatedAt": 1797535840446
     }
   },
   "settings": {
@@ -55595,22 +55717,6 @@
       }
     },
     "moderationLog": [
-      {
-        "at": 1797472109844,
-        "chat": "120363429513426942@g.us",
-        "sender": "123773021896913@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
-      {
-        "at": 1797472110084,
-        "chat": "120363429513426942@g.us",
-        "sender": "123773021896913@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
       {
         "at": 1797472147482,
         "chat": "120363429513426942@g.us",
@@ -56394,6 +56500,24 @@
         "action": "ownerai:agent-cmd",
         "command": "sh: cat /proc/loadavg",
         "reason": "ejecutado por la IA"
+      },
+      {
+        "at": 1797536352904,
+        "chat": "120363409514027628@g.us",
+        "sender": "219760776200277@lid",
+        "action": "protect:blocked",
+        "command": "expulsar",
+        "target": "123773021896913@lid",
+        "reason": "el bot"
+      },
+      {
+        "at": 1797536374008,
+        "chat": "120363409514027628@g.us",
+        "sender": "219760776200277@lid",
+        "action": "protect:blocked",
+        "command": "expulsar",
+        "target": "123773021896913@lid",
+        "reason": "el bot"
       }
     ],
     "prefixes": null,
@@ -56682,6 +56806,6 @@
     "lidOwners": "[\"276995896258574\"]"
   },
   "stats": {
-    "commandsUsed": 15368
+    "commandsUsed": 15378
   }
 }
