@@ -55248,14 +55248,6 @@
     },
     "moderationLog": [
       {
-        "at": 1797469680736,
-        "chat": "120363415172277944@g.us",
-        "sender": "123773021896913@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
-      {
         "at": 1797469681060,
         "chat": "120363415172277944@g.us",
         "sender": "176102635008218@lid",
@@ -56047,6 +56039,14 @@
         "action": "subbot:command",
         "command": "bots",
         "sub": ""
+      },
+      {
+        "at": 1797480583219,
+        "chat": "120363432833244872@g.us",
+        "sender": "171026050744374@lid",
+        "action": "ownerai:denied",
+        "command": "ia",
+        "reason": "el remitente no es el owner"
       }
     ],
     "prefixes": null,
