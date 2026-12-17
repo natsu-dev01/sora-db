@@ -44042,7 +44042,7 @@
     },
     "123773021896913@lid": {
       "jid": "123773021896913@lid",
-      "name": "卍Mikel🫩🔫卍",
+      "name": "puto",
       "coins": 0,
       "bank": 0,
       "xp": 0,
@@ -44084,7 +44084,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1796929504721,
-      "updatedAt": 1796929504721
+      "updatedAt": 1797469444358
     },
     "47017594228920@lid": {
       "jid": "47017594228920@lid",
@@ -54200,6 +54200,36 @@
       "market": [],
       "createdAt": 1797467913914,
       "updatedAt": 1797467913914
+    },
+    "120363429513426942@g.us::jb:573023340153": {
+      "jid": "120363429513426942@g.us",
+      "welcome": true,
+      "bye": true,
+      "antilink": false,
+      "antiCall": false,
+      "antiCallSet": true,
+      "deleteGroupStatus": false,
+      "antiFlood": false,
+      "antiRaid": false,
+      "filterWordsEnabled": false,
+      "filterWords": [],
+      "muted": false,
+      "warns": {},
+      "bans": [],
+      "warnLimit": 3,
+      "floodLimit": 8,
+      "raidLimit": 5,
+      "welcomeMsg": "",
+      "byeMsg": "",
+      "desc": "",
+      "rules": "",
+      "auction": null,
+      "tournament": null,
+      "giveaway": null,
+      "prediction": null,
+      "market": [],
+      "createdAt": 1797469444299,
+      "updatedAt": 1797469444299
     }
   },
   "settings": {
@@ -54265,30 +54295,6 @@
       }
     },
     "moderationLog": [
-      {
-        "at": 1797400138512,
-        "chat": "120363415172277944@g.us",
-        "sender": "123773021896913@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
-      {
-        "at": 1797400138788,
-        "chat": "120363415172277944@g.us",
-        "sender": "47017594228920@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
-      {
-        "at": 1797400138864,
-        "chat": "120363415172277944@g.us",
-        "sender": "47017594228920@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
       {
         "at": 1797400264343,
         "chat": "120363415172277944@g.us",
@@ -55061,6 +55067,30 @@
         "action": "ownerai:denied",
         "command": "ia",
         "reason": "el remitente no es el owner"
+      },
+      {
+        "at": 1797469444732,
+        "chat": "120363429513426942@g.us",
+        "sender": "123773021896913@lid",
+        "action": "ownerai:denied",
+        "command": "ia",
+        "reason": "el remitente no es el owner"
+      },
+      {
+        "at": 1797469445054,
+        "chat": "120363429513426942@g.us",
+        "sender": "176102635008218@lid",
+        "action": "ownerai:denied",
+        "command": "ia",
+        "reason": "el remitente no es el owner"
+      },
+      {
+        "at": 1797469445215,
+        "chat": "120363429513426942@g.us",
+        "sender": "123773021896913@lid",
+        "action": "ownerai:denied",
+        "command": "ia",
+        "reason": "el remitente no es el owner"
       }
     ],
     "prefixes": null,
@@ -55348,6 +55378,6 @@
     "principalNumbers": "[\"51912388063\"]"
   },
   "stats": {
-    "commandsUsed": 15119
+    "commandsUsed": 15120
   }
 }
