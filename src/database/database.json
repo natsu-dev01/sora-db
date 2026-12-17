@@ -34467,13 +34467,7 @@
       "dailyStreak": 0,
       "bestStreak": 0,
       "streakShields": 0,
-      "missions": {
-        "date": "2026-12-17",
-        "progress": {
-          "play": 1
-        },
-        "claimed": {}
-      },
+      "missions": null,
       "lastChest": 0,
       "lastInterest": 0,
       "inventory": [],
@@ -34506,7 +34500,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1796441129328,
-      "updatedAt": 1797547967320
+      "updatedAt": 1796441129328
     },
     "196821372694731@lid": {
       "jid": "196821372694731@lid",
@@ -52175,98 +52169,6 @@
       "registered": false,
       "createdAt": 1797513678223,
       "updatedAt": 1797513678223
-    },
-    "5270394671190@lid": {
-      "jid": "5270394671190@lid",
-      "name": "• 7",
-      "coins": 0,
-      "bank": 0,
-      "xp": 0,
-      "level": 1,
-      "lastDaily": 0,
-      "dailyStreak": 0,
-      "bestStreak": 0,
-      "streakShields": 0,
-      "missions": null,
-      "lastChest": 0,
-      "lastInterest": 0,
-      "inventory": [],
-      "characters": [],
-      "stocks": {},
-      "farm": null,
-      "businesses": {},
-      "insuranceUntil": 0,
-      "lastTrivia": 0,
-      "lastMemoria": 0,
-      "lastBingo": 0,
-      "lastRusa": 0,
-      "lastAhorcado": 0,
-      "lastTres": 0,
-      "lastAdivina": 0,
-      "lastMayor": 0,
-      "lastMazmorra": 0,
-      "lastPenales": 0,
-      "lastTesoro": 0,
-      "birthday": "",
-      "pet": null,
-      "loanPrincipal": 0,
-      "loanDebt": 0,
-      "loanDue": 0,
-      "premium": false,
-      "premiumSince": 0,
-      "premiumUntil": 0,
-      "creditCard": false,
-      "creditLimit": 0,
-      "creditDebt": 0,
-      "registered": false,
-      "createdAt": 1797545505630,
-      "updatedAt": 1797545505630
-    },
-    "85947295223910@lid": {
-      "jid": "85947295223910@lid",
-      "name": "Fabio",
-      "coins": 0,
-      "bank": 0,
-      "xp": 0,
-      "level": 1,
-      "lastDaily": 0,
-      "dailyStreak": 0,
-      "bestStreak": 0,
-      "streakShields": 0,
-      "missions": null,
-      "lastChest": 0,
-      "lastInterest": 0,
-      "inventory": [],
-      "characters": [],
-      "stocks": {},
-      "farm": null,
-      "businesses": {},
-      "insuranceUntil": 0,
-      "lastTrivia": 0,
-      "lastMemoria": 0,
-      "lastBingo": 0,
-      "lastRusa": 0,
-      "lastAhorcado": 0,
-      "lastTres": 0,
-      "lastAdivina": 0,
-      "lastMayor": 0,
-      "lastMazmorra": 0,
-      "lastPenales": 0,
-      "lastTesoro": 0,
-      "birthday": "",
-      "pet": null,
-      "loanPrincipal": 0,
-      "loanDebt": 0,
-      "loanDue": 0,
-      "premium": false,
-      "premiumSince": 0,
-      "premiumUntil": 0,
-      "creditCard": false,
-      "creditLimit": 0,
-      "creditDebt": 0,
-      "registered": false,
-      "createdAt": 1797547850765,
-      "updatedAt": 1797547850765
     }
   },
   "sessionGroups": {
@@ -55634,36 +55536,6 @@
       "market": [],
       "createdAt": 1797506693087,
       "updatedAt": 1797506693087
-    },
-    "140776965206165@lid::jb:593997450594": {
-      "jid": "140776965206165@lid",
-      "welcome": true,
-      "bye": true,
-      "antilink": false,
-      "antiCall": false,
-      "antiCallSet": true,
-      "deleteGroupStatus": false,
-      "antiFlood": false,
-      "antiRaid": false,
-      "filterWordsEnabled": false,
-      "filterWords": [],
-      "muted": false,
-      "warns": {},
-      "bans": [],
-      "warnLimit": 3,
-      "floodLimit": 8,
-      "raidLimit": 5,
-      "welcomeMsg": "",
-      "byeMsg": "",
-      "desc": "",
-      "rules": "",
-      "auction": null,
-      "tournament": null,
-      "giveaway": null,
-      "prediction": null,
-      "market": [],
-      "createdAt": 1797547961987,
-      "updatedAt": 1797547961987
     }
   },
   "settings": {
@@ -55729,14 +55601,6 @@
       }
     },
     "moderationLog": [
-      {
-        "at": 1797472109844,
-        "chat": "120363429513426942@g.us",
-        "sender": "123773021896913@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
       {
         "at": 1797472110084,
         "chat": "120363429513426942@g.us",
@@ -56528,6 +56392,14 @@
         "action": "ownerai:agent-cmd",
         "command": "sh: cat /proc/loadavg",
         "reason": "ejecutado por la IA"
+      },
+      {
+        "at": 1797547335500,
+        "chat": "276995896258574@lid",
+        "sender": "276995896258574@lid",
+        "action": "ownerai:agent-cmd",
+        "command": "cmd: pm2 jlist",
+        "reason": "ejecutado por la IA"
       }
     ],
     "prefixes": null,
@@ -56816,6 +56688,6 @@
     "lidOwners": "[\"276995896258574\"]"
   },
   "stats": {
-    "commandsUsed": 15399
+    "commandsUsed": 15387
   }
 }
