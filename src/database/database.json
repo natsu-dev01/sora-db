@@ -55672,14 +55672,6 @@
     },
     "moderationLog": [
       {
-        "at": 1797472109844,
-        "chat": "120363429513426942@g.us",
-        "sender": "123773021896913@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
-      {
         "at": 1797472110084,
         "chat": "120363429513426942@g.us",
         "sender": "123773021896913@lid",
@@ -56470,6 +56462,15 @@
         "action": "ownerai:agent-cmd",
         "command": "sh: cat /proc/loadavg",
         "reason": "ejecutado por la IA"
+      },
+      {
+        "at": 1797536352904,
+        "chat": "120363409514027628@g.us",
+        "sender": "219760776200277@lid",
+        "action": "protect:blocked",
+        "command": "expulsar",
+        "target": "123773021896913@lid",
+        "reason": "el bot"
       }
     ],
     "prefixes": null,
