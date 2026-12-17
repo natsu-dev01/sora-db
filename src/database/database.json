@@ -51065,6 +51065,52 @@
       "registered": false,
       "createdAt": 1797469903502,
       "updatedAt": 1797469903502
+    },
+    "54009918431422@lid": {
+      "jid": "54009918431422@lid",
+      "name": "Mathi",
+      "coins": 0,
+      "bank": 0,
+      "xp": 0,
+      "level": 1,
+      "lastDaily": 0,
+      "dailyStreak": 0,
+      "bestStreak": 0,
+      "streakShields": 0,
+      "missions": null,
+      "lastChest": 0,
+      "lastInterest": 0,
+      "inventory": [],
+      "characters": [],
+      "stocks": {},
+      "farm": null,
+      "businesses": {},
+      "insuranceUntil": 0,
+      "lastTrivia": 0,
+      "lastMemoria": 0,
+      "lastBingo": 0,
+      "lastRusa": 0,
+      "lastAhorcado": 0,
+      "lastTres": 0,
+      "lastAdivina": 0,
+      "lastMayor": 0,
+      "lastMazmorra": 0,
+      "lastPenales": 0,
+      "lastTesoro": 0,
+      "birthday": "",
+      "pet": null,
+      "loanPrincipal": 0,
+      "loanDebt": 0,
+      "loanDue": 0,
+      "premium": false,
+      "premiumSince": 0,
+      "premiumUntil": 0,
+      "creditCard": false,
+      "creditLimit": 0,
+      "creditDebt": 0,
+      "registered": false,
+      "createdAt": 1797471525107,
+      "updatedAt": 1797471525108
     }
   },
   "sessionGroups": {
@@ -54374,6 +54420,19 @@
         "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/15/276382.jpg",
         "claimedBy": null,
         "expiresAt": 1796954586869
+      },
+      "120363430763690330@g.us": {
+        "id": "1797471525784-94992",
+        "name": "Fubuki",
+        "category": "Anime",
+        "series": "One Punch Man",
+        "rarity": "Raro",
+        "rarityEmoji": "💙",
+        "value": 2686,
+        "favorites": 17904,
+        "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/10/473637.jpg",
+        "claimedBy": null,
+        "expiresAt": 1797472125787
       }
     },
     "moderationLog": [
@@ -55462,6 +55521,6 @@
     "principalNumbers": "[\"51912388063\"]"
   },
   "stats": {
-    "commandsUsed": 15159
+    "commandsUsed": 15160
   }
 }
