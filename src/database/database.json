@@ -44042,7 +44042,7 @@
     },
     "123773021896913@lid": {
       "jid": "123773021896913@lid",
-      "name": "Zairo.bot",
+      "name": "Zairox.bot",
       "coins": 0,
       "bank": 0,
       "xp": 0,
@@ -44084,7 +44084,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1796929504721,
-      "updatedAt": 1797469498567
+      "updatedAt": 1797469524852
     },
     "47017594228920@lid": {
       "jid": "47017594228920@lid",
@@ -54296,60 +54296,6 @@
     },
     "moderationLog": [
       {
-        "at": 1797432010776,
-        "chat": "63381167951909@lid",
-        "sender": "63381167951909@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
-      {
-        "at": 1797434108105,
-        "chat": "120363432310142560@g.us",
-        "sender": "276995896258574@lid",
-        "action": "owner:command",
-        "command": "listpremium"
-      },
-      {
-        "at": 1797437090006,
-        "chat": "120363432310142560@g.us",
-        "sender": "276995896258574@lid",
-        "action": "subbot:command",
-        "command": "bots",
-        "sub": ""
-      },
-      {
-        "at": 1797437437788,
-        "chat": "120363415070996818@g.us",
-        "sender": "276995896258574@lid",
-        "action": "owner:command",
-        "command": "reiniciar"
-      },
-      {
-        "at": 1797437770627,
-        "chat": "120363432844466649@g.us",
-        "sender": "276995896258574@lid",
-        "action": "subbot:command",
-        "command": "bots",
-        "sub": ""
-      },
-      {
-        "at": 1797440932700,
-        "chat": "120363415070996818@g.us",
-        "sender": "176102635008218@lid",
-        "action": "subbot:command",
-        "command": "jadibot",
-        "sub": "generar"
-      },
-      {
-        "at": 1797440997407,
-        "chat": "120363415070996818@g.us",
-        "sender": "176102635008218@lid",
-        "action": "subbot:command",
-        "command": "jadibot",
-        "sub": "generar"
-      },
-      {
         "at": 1797441064752,
         "chat": "120363415070996818@g.us",
         "sender": "176102635008218@lid",
@@ -55091,6 +55037,62 @@
         "action": "ownerai:denied",
         "command": "ia",
         "reason": "el remitente no es el owner"
+      },
+      {
+        "at": 1797469524882,
+        "chat": "120363429513426942@g.us",
+        "sender": "123773021896913@lid",
+        "action": "ownerai:denied",
+        "command": "ia",
+        "reason": "el remitente no es el owner"
+      },
+      {
+        "at": 1797469525219,
+        "chat": "120363429513426942@g.us",
+        "sender": "176102635008218@lid",
+        "action": "ownerai:denied",
+        "command": "ia",
+        "reason": "el remitente no es el owner"
+      },
+      {
+        "at": 1797469525234,
+        "chat": "120363429513426942@g.us",
+        "sender": "123773021896913@lid",
+        "action": "ownerai:denied",
+        "command": "ia",
+        "reason": "el remitente no es el owner"
+      },
+      {
+        "at": 1797469528992,
+        "chat": "120363429513426942@g.us",
+        "sender": "123773021896913@lid",
+        "action": "ownerai:denied",
+        "command": "ia",
+        "reason": "el remitente no es el owner"
+      },
+      {
+        "at": 1797469529347,
+        "chat": "120363429513426942@g.us",
+        "sender": "123773021896913@lid",
+        "action": "ownerai:denied",
+        "command": "ia",
+        "reason": "el remitente no es el owner"
+      },
+      {
+        "at": 1797469529700,
+        "chat": "120363429513426942@g.us",
+        "sender": "176102635008218@lid",
+        "action": "ownerai:denied",
+        "command": "ia",
+        "reason": "el remitente no es el owner"
+      },
+      {
+        "at": 1797469538464,
+        "chat": "120363429513426942@g.us",
+        "sender": "123773021896913@lid",
+        "action": "ownerai:denied",
+        "command": "ia",
+        "reason": "el remitente no es el owner"
       }
     ],
     "prefixes": null,
@@ -55378,6 +55380,6 @@
     "principalNumbers": "[\"51912388063\"]"
   },
   "stats": {
-    "commandsUsed": 15123
+    "commandsUsed": 15125
   }
 }
