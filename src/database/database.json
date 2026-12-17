@@ -44042,7 +44042,7 @@
     },
     "123773021896913@lid": {
       "jid": "123773021896913@lid",
-      "name": "Zairox.bot",
+      "name": "Zairko.bot",
       "coins": 0,
       "bank": 0,
       "xp": 0,
@@ -44084,7 +44084,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1796929504721,
-      "updatedAt": 1797469524852
+      "updatedAt": 1797469608624
     },
     "47017594228920@lid": {
       "jid": "47017594228920@lid",
@@ -54296,62 +54296,6 @@
     },
     "moderationLog": [
       {
-        "at": 1797441064752,
-        "chat": "120363415070996818@g.us",
-        "sender": "176102635008218@lid",
-        "action": "subbot:command",
-        "command": "jadibot",
-        "sub": "+573244585917"
-      },
-      {
-        "at": 1797441172864,
-        "chat": "120363415070996818@g.us",
-        "sender": "176102635008218@lid",
-        "action": "subbot:command",
-        "command": "jadibot",
-        "sub": "+573244585917"
-      },
-      {
-        "at": 1797443137917,
-        "chat": "167869165879488@lid",
-        "sender": "167869165879488@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
-      {
-        "at": 1797443380310,
-        "chat": "120363415070996818@g.us",
-        "sender": "176102635008218@lid",
-        "action": "subbot:command",
-        "command": "jadibot",
-        "sub": "+573244585917"
-      },
-      {
-        "at": 1797443450661,
-        "chat": "120363415070996818@g.us",
-        "sender": "176102635008218@lid",
-        "action": "subbot:command",
-        "command": "jadibot",
-        "sub": "573244585917"
-      },
-      {
-        "at": 1797444666301,
-        "chat": "120363415070996818@g.us",
-        "sender": "276995896258574@lid",
-        "action": "subbot:command",
-        "command": "bots",
-        "sub": ""
-      },
-      {
-        "at": 1797446491978,
-        "chat": "120363432247378642@g.us",
-        "sender": "65159502553186@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
-      {
         "at": 1797446493314,
         "chat": "120363432247378642@g.us",
         "sender": "65159502553186@lid",
@@ -55093,6 +55037,62 @@
         "action": "ownerai:denied",
         "command": "ia",
         "reason": "el remitente no es el owner"
+      },
+      {
+        "at": 1797469608651,
+        "chat": "120363429513426942@g.us",
+        "sender": "123773021896913@lid",
+        "action": "ownerai:denied",
+        "command": "ia",
+        "reason": "el remitente no es el owner"
+      },
+      {
+        "at": 1797469609018,
+        "chat": "120363429513426942@g.us",
+        "sender": "176102635008218@lid",
+        "action": "ownerai:denied",
+        "command": "ia",
+        "reason": "el remitente no es el owner"
+      },
+      {
+        "at": 1797469609369,
+        "chat": "120363429513426942@g.us",
+        "sender": "123773021896913@lid",
+        "action": "ownerai:denied",
+        "command": "ia",
+        "reason": "el remitente no es el owner"
+      },
+      {
+        "at": 1797469612883,
+        "chat": "120363429513426942@g.us",
+        "sender": "123773021896913@lid",
+        "action": "ownerai:denied",
+        "command": "ia",
+        "reason": "el remitente no es el owner"
+      },
+      {
+        "at": 1797469613372,
+        "chat": "120363429513426942@g.us",
+        "sender": "176102635008218@lid",
+        "action": "ownerai:denied",
+        "command": "ia",
+        "reason": "el remitente no es el owner"
+      },
+      {
+        "at": 1797469613755,
+        "chat": "120363429513426942@g.us",
+        "sender": "123773021896913@lid",
+        "action": "ownerai:denied",
+        "command": "ia",
+        "reason": "el remitente no es el owner"
+      },
+      {
+        "at": 1797469624699,
+        "chat": "120363429513426942@g.us",
+        "sender": "123773021896913@lid",
+        "action": "ownerai:denied",
+        "command": "ia",
+        "reason": "el remitente no es el owner"
       }
     ],
     "prefixes": null,
@@ -55380,6 +55380,6 @@
     "principalNumbers": "[\"51912388063\"]"
   },
   "stats": {
-    "commandsUsed": 15125
+    "commandsUsed": 15127
   }
 }
