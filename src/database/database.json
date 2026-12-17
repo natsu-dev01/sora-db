@@ -14,7 +14,7 @@
       "missions": {
         "date": "2026-12-17",
         "progress": {
-          "play": 1
+          "play": 2
         },
         "claimed": {}
       },
@@ -154,7 +154,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287891296,
-      "updatedAt": 1797514801300,
+      "updatedAt": 1797514818351,
       "lastWork": 1795818503219,
       "lastFish": 1795495994682,
       "lastMine": 1795818499375,
