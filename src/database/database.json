@@ -32541,7 +32541,13 @@
       "dailyStreak": 0,
       "bestStreak": 0,
       "streakShields": 0,
-      "missions": null,
+      "missions": {
+        "date": "2026-12-17",
+        "progress": {
+          "play": 1
+        },
+        "claimed": {}
+      },
       "lastChest": 0,
       "lastInterest": 0,
       "inventory": [],
@@ -32574,7 +32580,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1796409333269,
-      "updatedAt": 1796409333269
+      "updatedAt": 1797541543037
     },
     "145028445958355@lid": {
       "jid": "145028445958355@lid",
