@@ -154,7 +154,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287891296,
-      "updatedAt": 1797530585162,
+      "updatedAt": 1797530584640,
       "lastWork": 1795818503219,
       "lastFish": 1795495994682,
       "lastMine": 1795818499375,
@@ -22063,7 +22063,7 @@
       "missions": {
         "date": "2026-12-17",
         "progress": {
-          "play": 1
+          "play": 2
         },
         "claimed": {}
       },
@@ -22099,7 +22099,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795963319597,
-      "updatedAt": 1797530461281
+      "updatedAt": 1797530644613
     },
     "71529090011326@lid": {
       "jid": "71529090011326@lid",
@@ -52163,52 +52163,6 @@
       "registered": false,
       "createdAt": 1797513678223,
       "updatedAt": 1797513678223
-    },
-    "91105399955551@lid": {
-      "jid": "91105399955551@lid",
-      "name": "José Andrés",
-      "coins": 0,
-      "bank": 0,
-      "xp": 0,
-      "level": 1,
-      "lastDaily": 0,
-      "dailyStreak": 0,
-      "bestStreak": 0,
-      "streakShields": 0,
-      "missions": null,
-      "lastChest": 0,
-      "lastInterest": 0,
-      "inventory": [],
-      "characters": [],
-      "stocks": {},
-      "farm": null,
-      "businesses": {},
-      "insuranceUntil": 0,
-      "lastTrivia": 0,
-      "lastMemoria": 0,
-      "lastBingo": 0,
-      "lastRusa": 0,
-      "lastAhorcado": 0,
-      "lastTres": 0,
-      "lastAdivina": 0,
-      "lastMayor": 0,
-      "lastMazmorra": 0,
-      "lastPenales": 0,
-      "lastTesoro": 0,
-      "birthday": "",
-      "pet": null,
-      "loanPrincipal": 0,
-      "loanDebt": 0,
-      "loanDue": 0,
-      "premium": false,
-      "premiumSince": 0,
-      "premiumUntil": 0,
-      "creditCard": false,
-      "creditLimit": 0,
-      "creditDebt": 0,
-      "registered": false,
-      "createdAt": 1797529814861,
-      "updatedAt": 1797529814861
     }
   },
   "sessionGroups": {
@@ -56419,7 +56373,7 @@
         "reason": "el remitente no es el owner"
       },
       {
-        "at": 1797530412272,
+        "at": 1797530411692,
         "chat": "120363432310142560@g.us",
         "sender": "276995896258574@lid",
         "action": "subbot:command",
@@ -56427,7 +56381,7 @@
         "sub": ""
       },
       {
-        "at": 1797530549099,
+        "at": 1797530548728,
         "chat": "120363432310142560@g.us",
         "sender": "276995896258574@lid",
         "action": "subbot:command",
@@ -56435,7 +56389,7 @@
         "sub": "list"
       },
       {
-        "at": 1797530585162,
+        "at": 1797530584640,
         "chat": "120363432310142560@g.us",
         "sender": "276995896258574@lid",
         "action": "subbot:command",
@@ -56729,6 +56683,6 @@
     "lidOwners": "[\"276995896258574\"]"
   },
   "stats": {
-    "commandsUsed": 15359
+    "commandsUsed": 15356
   }
 }
