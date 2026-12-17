@@ -51736,10 +51736,10 @@
     "193355904508044@lid": {
       "jid": "193355904508044@lid",
       "name": "👹🗿",
-      "coins": 473,
+      "coins": 18522,
       "bank": 0,
-      "xp": 39,
-      "level": 1,
+      "xp": 1295,
+      "level": 13,
       "lastDaily": 1797477225407,
       "dailyStreak": 1,
       "bestStreak": 1,
@@ -51777,8 +51777,12 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1797477225406,
-      "updatedAt": 1797477229051,
-      "lastWork": 1797477229051
+      "updatedAt": 1797477276757,
+      "lastWork": 1797477229051,
+      "lastCrime": 1797477240739,
+      "lastFish": 1797477247541,
+      "lastMonthlyAt": 1797477268777,
+      "lastWeeklyAt": 1797477276757
     }
   },
   "sessionGroups": {
@@ -56239,6 +56243,6 @@
     "lidOwners": "[\"276995896258574\"]"
   },
   "stats": {
-    "commandsUsed": 15235
+    "commandsUsed": 15239
   }
 }
