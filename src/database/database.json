@@ -51105,7 +51105,7 @@
     "54009918431422@lid": {
       "jid": "54009918431422@lid",
       "name": "Mathi",
-      "coins": 671,
+      "coins": 972,
       "bank": 0,
       "xp": 0,
       "level": 1,
@@ -51127,6 +51127,16 @@
           "value": 2686,
           "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/10/473637.jpg",
           "claimedAt": 1797471536817
+        },
+        {
+          "id": "1797563866844-9494",
+          "name": "Winry Rockbell",
+          "category": "Anime",
+          "series": "Fullmetal Alchemist: Brotherhood",
+          "rarity": "Común",
+          "value": 1204,
+          "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/15/84336.jpg",
+          "claimedAt": 1797563874699
         }
       ],
       "stocks": {},
@@ -51157,7 +51167,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1797471525107,
-      "updatedAt": 1797471536817
+      "updatedAt": 1797563874699
     },
     "97895692906698@lid": {
       "jid": "97895692906698@lid",
@@ -57011,6 +57021,6 @@
     "lidOwners": "[\"276995896258574\"]"
   },
   "stats": {
-    "commandsUsed": 15438
+    "commandsUsed": 15440
   }
 }
