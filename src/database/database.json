@@ -154,7 +154,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287891296,
-      "updatedAt": 1797562046789,
+      "updatedAt": 1797562485829,
       "lastWork": 1795818503219,
       "lastFish": 1795495994682,
       "lastMine": 1795818499375,
@@ -55112,6 +55112,16 @@
           "reason": "",
           "by": "276995896258574@lid",
           "at": 1797468523523
+        },
+        {
+          "jid": "123773021896913@lid",
+          "aliases": [
+            "123773021896913@lid",
+            "573023340153@s.whatsapp.net"
+          ],
+          "reason": "",
+          "by": "276995896258574@lid",
+          "at": 1797562458079
         }
       ],
       "warnLimit": 3,
@@ -55127,7 +55137,7 @@
       "prediction": null,
       "market": [],
       "createdAt": 1797385687252,
-      "updatedAt": 1797468523523
+      "updatedAt": 1797562458079
     },
     "208465247084736@lid::jb:51949750455": {
       "jid": "208465247084736@lid",
@@ -55914,22 +55924,6 @@
     },
     "moderationLog": [
       {
-        "at": 1797472147482,
-        "chat": "120363429513426942@g.us",
-        "sender": "176102635008218@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
-      {
-        "at": 1797472147862,
-        "chat": "120363429513426942@g.us",
-        "sender": "123773021896913@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
-      {
         "at": 1797472147965,
         "chat": "120363429513426942@g.us",
         "sender": "123773021896913@lid",
@@ -56713,6 +56707,22 @@
         "command": "borrar",
         "target": "254971253682323@lid",
         "reason": "administrador del grupo"
+      },
+      {
+        "at": 1797562450235,
+        "chat": "120363415070996818@g.us",
+        "sender": "276995896258574@lid",
+        "action": "subbot:command",
+        "command": "bots",
+        "sub": ""
+      },
+      {
+        "at": 1797562458079,
+        "chat": "120363415070996818@g.us",
+        "sender": "276995896258574@lid",
+        "action": "ban",
+        "target": "123773021896913@lid",
+        "reason": ""
       }
     ],
     "prefixes": null,
@@ -57001,6 +57011,6 @@
     "lidOwners": "[\"276995896258574\"]"
   },
   "stats": {
-    "commandsUsed": 15424
+    "commandsUsed": 15429
   }
 }
