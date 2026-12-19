@@ -12,9 +12,9 @@
       "bestStreak": 1,
       "streakShields": 1,
       "missions": {
-        "date": "2026-12-17",
+        "date": "2026-12-19",
         "progress": {
-          "play": 2
+          "play": 1
         },
         "claimed": {}
       },
@@ -154,7 +154,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287891296,
-      "updatedAt": 1797657454243,
+      "updatedAt": 1797658041174,
       "lastWork": 1795818503219,
       "lastFish": 1795495994682,
       "lastMine": 1795818499375,
@@ -30983,7 +30983,7 @@
       "bestStreak": 0,
       "streakShields": 0,
       "missions": {
-        "date": "2026-12-17",
+        "date": "2026-12-19",
         "progress": {
           "play": 1
         },
@@ -31021,7 +31021,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1796348586626,
-      "updatedAt": 1797484087767
+      "updatedAt": 1797658055772
     },
     "246514345631747@lid": {
       "jid": "246514345631747@lid",
@@ -31219,7 +31219,13 @@
       "dailyStreak": 0,
       "bestStreak": 0,
       "streakShields": 0,
-      "missions": null,
+      "missions": {
+        "date": "2026-12-19",
+        "progress": {
+          "play": 1
+        },
+        "claimed": {}
+      },
       "lastChest": 0,
       "lastInterest": 0,
       "inventory": [],
@@ -31273,7 +31279,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1796351464750,
-      "updatedAt": 1797188721639
+      "updatedAt": 1797658025543
     },
     "43572460003452@lid": {
       "jid": "43572460003452@lid",
@@ -34479,7 +34485,13 @@
       "dailyStreak": 0,
       "bestStreak": 0,
       "streakShields": 0,
-      "missions": null,
+      "missions": {
+        "date": "2026-12-19",
+        "progress": {
+          "play": 1
+        },
+        "claimed": {}
+      },
       "lastChest": 0,
       "lastInterest": 0,
       "inventory": [],
@@ -34512,7 +34524,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1796441129328,
-      "updatedAt": 1796441129328
+      "updatedAt": 1797658009467
     },
     "196821372694731@lid": {
       "jid": "196821372694731@lid",
