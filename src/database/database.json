@@ -52846,7 +52846,7 @@
     },
     "238878078283854@lid": {
       "jid": "238878078283854@lid",
-      "name": "",
+      "name": "Snayder crespo",
       "coins": 0,
       "bank": 0,
       "xp": 0,
@@ -52888,7 +52888,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1797681196397,
-      "updatedAt": 1797681196397
+      "updatedAt": 1797681732807
     }
   },
   "sessionGroups": {
@@ -57560,6 +57560,6 @@
     "lidOwners": "[\"276995896258574\"]"
   },
   "stats": {
-    "commandsUsed": 15612
+    "commandsUsed": 15613
   }
 }
