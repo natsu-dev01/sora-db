@@ -51123,7 +51123,7 @@
     "54009918431422@lid": {
       "jid": "54009918431422@lid",
       "name": "Mathi",
-      "coins": 671,
+      "coins": 3226,
       "bank": 0,
       "xp": 0,
       "level": 1,
@@ -51145,6 +51145,16 @@
           "value": 2686,
           "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/10/473637.jpg",
           "claimedAt": 1797471536817
+        },
+        {
+          "id": "1797809960063-77731",
+          "name": "Genos",
+          "category": "Anime",
+          "series": "One Punch Man",
+          "rarity": "Épico",
+          "value": 10222,
+          "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/9/297329.jpg",
+          "claimedAt": 1797809970170
         }
       ],
       "stocks": {},
@@ -51175,7 +51185,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1797471525107,
-      "updatedAt": 1797471536817
+      "updatedAt": 1797809970171
     },
     "97895692906698@lid": {
       "jid": "97895692906698@lid",
@@ -57886,19 +57896,6 @@
         "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/15/276382.jpg",
         "claimedBy": null,
         "expiresAt": 1796954586869
-      },
-      "120363430763690330@g.us": {
-        "id": "1797809960063-77731",
-        "name": "Genos",
-        "category": "Anime",
-        "series": "One Punch Man",
-        "rarity": "Épico",
-        "rarityEmoji": "💜",
-        "value": 10222,
-        "favorites": 68148,
-        "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/9/297329.jpg",
-        "claimedBy": null,
-        "expiresAt": 1797810560068
       }
     },
     "moderationLog": [
@@ -58991,6 +58988,6 @@
     "lidOwners": "[\"276995896258574\"]"
   },
   "stats": {
-    "commandsUsed": 15822
+    "commandsUsed": 15823
   }
 }
