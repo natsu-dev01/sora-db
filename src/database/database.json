@@ -52806,7 +52806,7 @@
     },
     "277798686036074@lid": {
       "jid": "277798686036074@lid",
-      "name": "",
+      "name": "卍MIKEL卍🫩✌🏿🥀",
       "coins": 0,
       "bank": 0,
       "xp": 0,
@@ -52848,7 +52848,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1797665131371,
-      "updatedAt": 1797665131371
+      "updatedAt": 1797727947422
     },
     "238878078283854@lid": {
       "jid": "238878078283854@lid",
@@ -58306,6 +58306,6 @@
     "lidOwners": "[\"276995896258574\"]"
   },
   "stats": {
-    "commandsUsed": 15681
+    "commandsUsed": 15682
   }
 }
