@@ -12599,9 +12599,9 @@
     "277682654851196@lid": {
       "jid": "277682654851196@lid",
       "name": "adri 🙀",
-      "coins": 0,
+      "coins": 370,
       "bank": 0,
-      "xp": 0,
+      "xp": 10,
       "level": 1,
       "lastDaily": 0,
       "dailyStreak": 0,
@@ -12646,7 +12646,8 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795790466339,
-      "updatedAt": 1796598893057
+      "updatedAt": 1797971854304,
+      "lastSalary": 1797971854304
     },
     "186423508480000@lid": {
       "jid": "186423508480000@lid",
@@ -58055,6 +58056,6 @@
     "lidOwners": "[\"276995896258574\"]"
   },
   "stats": {
-    "commandsUsed": 16065
+    "commandsUsed": 16067
   }
 }
