@@ -1434,7 +1434,7 @@
     "antiCall": true,
     "antiCallSet": true,
     "deleteGroupStatus": false,
-    "antiFlood": false,
+    "antiFlood": true,
     "antiRaid": false,
     "filterWordsEnabled": false,
     "filterWords": [],
@@ -1467,7 +1467,7 @@
     "prediction": null,
     "market": [],
     "createdAt": 1795649114820,
-    "updatedAt": 1797881961497
+    "updatedAt": 1797910348791
   },
   "120363411681667668@g.us": {
     "jid": "120363411681667668@g.us",
