@@ -59490,7 +59490,7 @@
       "prediction": null,
       "market": [],
       "createdAt": 1797993625078,
-      "updatedAt": 1797993625078
+      "updatedAt": 1797994876064
     }
   },
   "settings": {
@@ -59556,22 +59556,6 @@
       }
     },
     "moderationLog": [
-      {
-        "at": 1797472849907,
-        "chat": "120363428169886332@g.us",
-        "sender": "235360550391886@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
-      {
-        "at": 1797472898191,
-        "chat": "120363415172277944@g.us",
-        "sender": "47017594228920@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
       {
         "at": 1797473046890,
         "chat": "120363405079498012@g.us",
@@ -60360,6 +60344,22 @@
         "command": "advertir",
         "target": "92578707988550@lid",
         "reason": "creador del grupo"
+      },
+      {
+        "at": 1797994862804,
+        "chat": "120363433309678302@g.us",
+        "sender": "154778239823969@lid",
+        "action": "warn",
+        "target": "243044146241576@lid",
+        "count": 1,
+        "reason": ""
+      },
+      {
+        "at": 1797994876065,
+        "chat": "120363433309678302@g.us",
+        "sender": "154778239823969@lid",
+        "action": "warn:clear",
+        "target": "243044146241576@lid"
       }
     ],
     "prefixes": null,
@@ -60648,6 +60648,6 @@
     "lidOwners": "[\"276995896258574\"]"
   },
   "stats": {
-    "commandsUsed": 16019
+    "commandsUsed": 16021
   }
 }
