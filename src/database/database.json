@@ -59976,7 +59976,7 @@
       "antiRaid": false,
       "filterWordsEnabled": false,
       "filterWords": [],
-      "muted": true,
+      "muted": false,
       "warns": {},
       "bans": [],
       "warnLimit": 3,
@@ -59992,7 +59992,7 @@
       "prediction": null,
       "market": [],
       "createdAt": 1798062171192,
-      "updatedAt": 1798063057819
+      "updatedAt": 1798063447353
     }
   },
   "settings": {
@@ -61150,6 +61150,6 @@
     "lidOwners": "[\"276995896258574\"]"
   },
   "stats": {
-    "commandsUsed": 16058
+    "commandsUsed": 16059
   }
 }
