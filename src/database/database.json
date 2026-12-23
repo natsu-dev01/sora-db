@@ -48639,7 +48639,7 @@
       "lastRusa": 0,
       "lastAhorcado": 0,
       "lastTres": 0,
-      "lastAdivina": 0,
+      "lastAdivina": 1798048515010,
       "lastMayor": 0,
       "lastMazmorra": 0,
       "lastPenales": 0,
@@ -48657,7 +48657,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1797288733048,
-      "updatedAt": 1797288733048
+      "updatedAt": 1798048515011
     },
     "94704666452124@lid": {
       "jid": "94704666452124@lid",
@@ -60922,6 +60922,6 @@
     "lidOwners": "[\"276995896258574\"]"
   },
   "stats": {
-    "commandsUsed": 16042
+    "commandsUsed": 16043
   }
 }
