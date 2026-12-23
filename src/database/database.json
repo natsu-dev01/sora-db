@@ -53678,6 +53678,52 @@
       "registered": false,
       "createdAt": 1798004677317,
       "updatedAt": 1798004677324
+    },
+    "269140552061167@lid": {
+      "jid": "269140552061167@lid",
+      "name": "Panchita",
+      "coins": 0,
+      "bank": 0,
+      "xp": 0,
+      "level": 1,
+      "lastDaily": 0,
+      "dailyStreak": 0,
+      "bestStreak": 0,
+      "streakShields": 0,
+      "missions": null,
+      "lastChest": 0,
+      "lastInterest": 0,
+      "inventory": [],
+      "characters": [],
+      "stocks": {},
+      "farm": null,
+      "businesses": {},
+      "insuranceUntil": 0,
+      "lastTrivia": 0,
+      "lastMemoria": 0,
+      "lastBingo": 0,
+      "lastRusa": 0,
+      "lastAhorcado": 0,
+      "lastTres": 0,
+      "lastAdivina": 0,
+      "lastMayor": 0,
+      "lastMazmorra": 0,
+      "lastPenales": 0,
+      "lastTesoro": 0,
+      "birthday": "",
+      "pet": null,
+      "loanPrincipal": 0,
+      "loanDebt": 0,
+      "loanDue": 0,
+      "premium": false,
+      "premiumSince": 0,
+      "premiumUntil": 0,
+      "creditCard": false,
+      "creditLimit": 0,
+      "creditDebt": 0,
+      "registered": false,
+      "createdAt": 1798055400319,
+      "updatedAt": 1798055400320
     }
   },
   "sessionGroups": {
@@ -57111,14 +57157,6 @@
     },
     "moderationLog": [
       {
-        "at": 1797472707672,
-        "chat": "120363432144274306@g.us",
-        "sender": "163312692154532@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
-      {
         "at": 1797472716254,
         "chat": "120363432144274306@g.us",
         "sender": "163312692154532@lid",
@@ -57904,6 +57942,14 @@
         "action": "subbot:command",
         "command": "jadibot",
         "sub": "593"
+      },
+      {
+        "at": 1798055400321,
+        "chat": "120363432310142560@g.us",
+        "sender": "269140552061167@lid",
+        "action": "subbot:command",
+        "command": "jadibot",
+        "sub": "generar"
       }
     ],
     "prefixes": null,
@@ -58202,6 +58248,6 @@
     "lidOwners": "[\"276995896258574\"]"
   },
   "stats": {
-    "commandsUsed": 16201
+    "commandsUsed": 16202
   }
 }
