@@ -54014,7 +54014,13 @@
       "dailyStreak": 0,
       "bestStreak": 0,
       "streakShields": 0,
-      "missions": null,
+      "missions": {
+        "date": "2026-12-24",
+        "progress": {
+          "sticker": 1
+        },
+        "claimed": {}
+      },
       "lastChest": 0,
       "lastInterest": 0,
       "inventory": [],
@@ -54047,7 +54053,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1798146161564,
-      "updatedAt": 1798146161564
+      "updatedAt": 1798146338729
     }
   },
   "sessionGroups": {
@@ -58991,6 +58997,6 @@
     "lidOwners": "[\"276995896258574\"]"
   },
   "stats": {
-    "commandsUsed": 16332
+    "commandsUsed": 16333
   }
 }
