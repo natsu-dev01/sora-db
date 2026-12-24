@@ -58041,7 +58041,8 @@
       "filterWords": [],
       "muted": false,
       "warns": {
-        "146643705970895@lid": 1
+        "146643705970895@lid": 1,
+        "205011757846727@lid": 1
       },
       "bans": [],
       "warnLimit": 3,
@@ -58057,7 +58058,7 @@
       "prediction": null,
       "market": [],
       "createdAt": 1798144639757,
-      "updatedAt": 1798146912339
+      "updatedAt": 1798150263448
     },
     "120363432597922470@g.us::jb:573126460545": {
       "jid": "120363432597922470@g.us",
@@ -58333,14 +58334,6 @@
       }
     },
     "moderationLog": [
-      {
-        "at": 1797473869100,
-        "chat": "120363415172277944@g.us",
-        "sender": "123773021896913@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
       {
         "at": 1797473869453,
         "chat": "120363415172277944@g.us",
@@ -59130,6 +59123,15 @@
         "sender": "211583460503643@lid",
         "action": "promote",
         "target": "158377674059946@lid"
+      },
+      {
+        "at": 1798150263448,
+        "chat": "120363434040577742@g.us",
+        "sender": "228509842690218@lid",
+        "action": "warn",
+        "target": "205011757846727@lid",
+        "count": 1,
+        "reason": "vamo a plobal"
       }
     ],
     "prefixes": null,
@@ -59428,6 +59430,6 @@
     "lidOwners": "[\"276995896258574\"]"
   },
   "stats": {
-    "commandsUsed": 16353
+    "commandsUsed": 16355
   }
 }
