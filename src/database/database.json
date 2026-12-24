@@ -54196,9 +54196,9 @@
     "230352534671508@lid": {
       "jid": "230352534671508@lid",
       "name": "°ʚ🎀°루비⋆. 𐙚 ˚",
-      "coins": 483,
+      "coins": 769,
       "bank": 0,
-      "xp": 10,
+      "xp": 33,
       "level": 1,
       "lastDaily": 1798147728891,
       "dailyStreak": 1,
@@ -54237,7 +54237,9 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1798147728890,
-      "updatedAt": 1798147728891
+      "updatedAt": 1798147778880,
+      "lastCrime": 1798147762198,
+      "lastWork": 1798147778880
     }
   },
   "sessionGroups": {
@@ -59248,6 +59250,6 @@
     "lidOwners": "[\"276995896258574\"]"
   },
   "stats": {
-    "commandsUsed": 16342
+    "commandsUsed": 16345
   }
 }
