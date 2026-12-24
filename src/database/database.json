@@ -54196,7 +54196,7 @@
     "230352534671508@lid": {
       "jid": "230352534671508@lid",
       "name": "°ʚ🎀°루비⋆. 𐙚 ˚",
-      "coins": 769,
+      "coins": 1048,
       "bank": 0,
       "xp": 33,
       "level": 1,
@@ -54208,7 +54208,18 @@
       "lastChest": 0,
       "lastInterest": 0,
       "inventory": [],
-      "characters": [],
+      "characters": [
+        {
+          "id": "1798147800739-57253",
+          "name": "Kaito Kuroba",
+          "category": "Anime",
+          "series": "Detective Conan",
+          "rarity": "Común",
+          "value": 1117,
+          "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/6/279396.jpg",
+          "claimedAt": 1798147832120
+        }
+      ],
       "stocks": {},
       "farm": null,
       "businesses": {},
@@ -54237,7 +54248,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1798147728890,
-      "updatedAt": 1798147778880,
+      "updatedAt": 1798147832120,
       "lastCrime": 1798147762198,
       "lastWork": 1798147778880
     }
@@ -59250,6 +59261,6 @@
     "lidOwners": "[\"276995896258574\"]"
   },
   "stats": {
-    "commandsUsed": 16345
+    "commandsUsed": 16347
   }
 }
