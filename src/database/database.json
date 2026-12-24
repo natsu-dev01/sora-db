@@ -61282,12 +61282,7 @@
     ],
     "maintenance": false,
     "ownerAiEnabled": true,
-    "afk": {
-      "183893890207759@lid": {
-        "text": "voy a comer",
-        "at": 1798072295089
-      }
-    },
+    "afk": {},
     "botTheme": "navidad",
     "principalNumbers": "[\"51912388063\"]",
     "lidOwners": "[\"276995896258574\"]"
