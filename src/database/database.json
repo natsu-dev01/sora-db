@@ -154,7 +154,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287891296,
-      "updatedAt": 1798138281182,
+      "updatedAt": 1798112963655,
       "lastWork": 1795818503219,
       "lastFish": 1795495994682,
       "lastMine": 1795818499375,
@@ -3425,9 +3425,8 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795643199526,
-      "updatedAt": 1798138459135,
-      "lastWork": 1795879889242,
-      "renewalReminderAt": 1798388783101
+      "updatedAt": 1796925331299,
+      "lastWork": 1795879889242
     },
     "212554240508021@lid": {
       "jid": "212554240508021@lid",
@@ -4412,13 +4411,7 @@
       "dailyStreak": 0,
       "bestStreak": 0,
       "streakShields": 0,
-      "missions": {
-        "date": "2026-12-24",
-        "progress": {
-          "play": 2
-        },
-        "claimed": {}
-      },
+      "missions": null,
       "lastChest": 0,
       "lastInterest": 0,
       "inventory": [],
@@ -4451,7 +4444,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795657722626,
-      "updatedAt": 1798138972050
+      "updatedAt": 1795657722627
     },
     "47468096057372@lid": {
       "jid": "47468096057372@lid",
@@ -13160,8 +13153,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795796783102,
-      "updatedAt": 1798138460106,
-      "renewalReminderAt": 1798388783101
+      "updatedAt": 1795796783103
     },
     "258801995350101@lid": {
       "jid": "258801995350101@lid",
@@ -53824,6 +53816,52 @@
       "registered": false,
       "createdAt": 1798116963728,
       "updatedAt": 1798116963729
+    },
+    "154778239823969@lid": {
+      "jid": "154778239823969@lid",
+      "name": "Jesus",
+      "coins": 0,
+      "bank": 0,
+      "xp": 0,
+      "level": 1,
+      "lastDaily": 0,
+      "dailyStreak": 0,
+      "bestStreak": 0,
+      "streakShields": 0,
+      "missions": null,
+      "lastChest": 0,
+      "lastInterest": 0,
+      "inventory": [],
+      "characters": [],
+      "stocks": {},
+      "farm": null,
+      "businesses": {},
+      "insuranceUntil": 0,
+      "lastTrivia": 0,
+      "lastMemoria": 0,
+      "lastBingo": 0,
+      "lastRusa": 0,
+      "lastAhorcado": 0,
+      "lastTres": 0,
+      "lastAdivina": 0,
+      "lastMayor": 0,
+      "lastMazmorra": 0,
+      "lastPenales": 0,
+      "lastTesoro": 0,
+      "birthday": "",
+      "pet": null,
+      "loanPrincipal": 0,
+      "loanDebt": 0,
+      "loanDue": 0,
+      "premium": false,
+      "premiumSince": 0,
+      "premiumUntil": 0,
+      "creditCard": false,
+      "creditLimit": 0,
+      "creditDebt": 0,
+      "registered": false,
+      "createdAt": 1798139587938,
+      "updatedAt": 1798139587938
     }
   },
   "sessionGroups": {
@@ -57191,6 +57229,36 @@
       "market": [],
       "createdAt": 1797506693087,
       "updatedAt": 1797506693087
+    },
+    "120363429244933500@g.us::jb:573244585917": {
+      "jid": "120363429244933500@g.us",
+      "welcome": true,
+      "bye": true,
+      "antilink": false,
+      "antiCall": false,
+      "antiCallSet": true,
+      "deleteGroupStatus": false,
+      "antiFlood": false,
+      "antiRaid": false,
+      "filterWordsEnabled": false,
+      "filterWords": [],
+      "muted": false,
+      "warns": {},
+      "bans": [],
+      "warnLimit": 3,
+      "floodLimit": 8,
+      "raidLimit": 5,
+      "welcomeMsg": "",
+      "byeMsg": "",
+      "desc": "",
+      "rules": "",
+      "auction": null,
+      "tournament": null,
+      "giveaway": null,
+      "prediction": null,
+      "market": [],
+      "createdAt": 1798138301346,
+      "updatedAt": 1798138301346
     }
   },
   "settings": {
@@ -58347,6 +58415,6 @@
     "lidOwners": "[\"276995896258574\"]"
   },
   "stats": {
-    "commandsUsed": 16319
+    "commandsUsed": 16315
   }
 }
