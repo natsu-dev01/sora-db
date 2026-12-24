@@ -57985,30 +57985,6 @@
     },
     "moderationLog": [
       {
-        "at": 1797473302741,
-        "chat": "120363415070996818@g.us",
-        "sender": "176102635008218@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
-      {
-        "at": 1797473303410,
-        "chat": "120363415070996818@g.us",
-        "sender": "123773021896913@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
-      {
-        "at": 1797473388225,
-        "chat": "120363432144274306@g.us",
-        "sender": "123773021896913@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
-      {
         "at": 1797473406741,
         "chat": "120363432144274306@g.us",
         "sender": "50204359299210@lid",
@@ -58779,6 +58755,33 @@
         "target": "146643705970895@lid",
         "count": 1,
         "reason": ""
+      },
+      {
+        "at": 1798147035449,
+        "chat": "120363434040577742@g.us",
+        "sender": "158377674059946@lid",
+        "action": "protect:blocked",
+        "command": "advertir",
+        "target": "106228197933311@lid",
+        "reason": "el bot"
+      },
+      {
+        "at": 1798147059739,
+        "chat": "120363434040577742@g.us",
+        "sender": "106228197933311@lid",
+        "action": "protect:blocked",
+        "command": "advertir",
+        "target": "25048937177300@lid",
+        "reason": "administrador del grupo"
+      },
+      {
+        "at": 1798147061693,
+        "chat": "120363434040577742@g.us",
+        "sender": "158377674059946@lid",
+        "action": "protect:blocked",
+        "command": "advertir",
+        "target": "106228197933311@lid",
+        "reason": "el bot"
       }
     ],
     "prefixes": null,
