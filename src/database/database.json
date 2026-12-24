@@ -3425,8 +3425,9 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795643199526,
-      "updatedAt": 1796925331299,
-      "lastWork": 1795879889242
+      "updatedAt": 1798150644892,
+      "lastWork": 1795879889242,
+      "renewalReminderAt": 1798388783101
     },
     "212554240508021@lid": {
       "jid": "212554240508021@lid",
@@ -13153,7 +13154,8 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795796783102,
-      "updatedAt": 1795796783103
+      "updatedAt": 1798150645845,
+      "renewalReminderAt": 1798388783101
     },
     "258801995350101@lid": {
       "jid": "258801995350101@lid",
@@ -58039,7 +58041,7 @@
       "antiRaid": false,
       "filterWordsEnabled": false,
       "filterWords": [],
-      "muted": true,
+      "muted": false,
       "warns": {
         "146643705970895@lid": 1,
         "205011757846727@lid": 1
@@ -58058,7 +58060,7 @@
       "prediction": null,
       "market": [],
       "createdAt": 1798144639757,
-      "updatedAt": 1798150461829
+      "updatedAt": 1798150304605
     },
     "120363432597922470@g.us::jb:573126460545": {
       "jid": "120363432597922470@g.us",
@@ -59430,6 +59432,6 @@
     "lidOwners": "[\"276995896258574\"]"
   },
   "stats": {
-    "commandsUsed": 16359
+    "commandsUsed": 16356
   }
 }
