@@ -12,9 +12,9 @@
       "bestStreak": 1,
       "streakShields": 1,
       "missions": {
-        "date": "2026-12-19",
+        "date": "2026-12-24",
         "progress": {
-          "play": 2
+          "play": 1
         },
         "claimed": {}
       },
@@ -154,7 +154,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287891296,
-      "updatedAt": 1798112945034,
+      "updatedAt": 1798112963655,
       "lastWork": 1795818503219,
       "lastFish": 1795495994682,
       "lastMine": 1795818499375,
@@ -58293,6 +58293,6 @@
     "lidOwners": "[\"276995896258574\"]"
   },
   "stats": {
-    "commandsUsed": 16287
+    "commandsUsed": 16288
   }
 }
