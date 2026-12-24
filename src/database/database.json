@@ -3425,9 +3425,8 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795643199526,
-      "updatedAt": 1798150644892,
-      "lastWork": 1795879889242,
-      "renewalReminderAt": 1798388783101
+      "updatedAt": 1796925331299,
+      "lastWork": 1795879889242
     },
     "212554240508021@lid": {
       "jid": "212554240508021@lid",
@@ -13154,8 +13153,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795796783102,
-      "updatedAt": 1798150645845,
-      "renewalReminderAt": 1798388783101
+      "updatedAt": 1795796783103
     },
     "258801995350101@lid": {
       "jid": "258801995350101@lid",
@@ -32994,13 +32992,7 @@
       "dailyStreak": 0,
       "bestStreak": 0,
       "streakShields": 0,
-      "missions": {
-        "date": "2026-12-24",
-        "progress": {
-          "play": 1
-        },
-        "claimed": {}
-      },
+      "missions": null,
       "lastChest": 0,
       "lastInterest": 0,
       "inventory": [],
@@ -33033,7 +33025,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1796416929568,
-      "updatedAt": 1798150677885
+      "updatedAt": 1796416929568
     },
     "190748104388688@lid": {
       "jid": "190748104388688@lid",
@@ -58047,7 +58039,7 @@
       "antiRaid": false,
       "filterWordsEnabled": false,
       "filterWords": [],
-      "muted": false,
+      "muted": true,
       "warns": {
         "146643705970895@lid": 1,
         "205011757846727@lid": 1
@@ -58066,7 +58058,7 @@
       "prediction": null,
       "market": [],
       "createdAt": 1798144639757,
-      "updatedAt": 1798150304605
+      "updatedAt": 1798150461829
     },
     "120363432597922470@g.us::jb:573126460545": {
       "jid": "120363432597922470@g.us",
@@ -58342,14 +58334,6 @@
       }
     },
     "moderationLog": [
-      {
-        "at": 1797473869453,
-        "chat": "120363415172277944@g.us",
-        "sender": "123773021896913@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
       {
         "at": 1797473893328,
         "chat": "120363415172277944@g.us",
@@ -59140,6 +59124,15 @@
         "target": "205011757846727@lid",
         "count": 1,
         "reason": "vamo a plobal"
+      },
+      {
+        "at": 1798151815064,
+        "chat": "120363434040577742@g.us",
+        "sender": "205011757846727@lid",
+        "action": "protect:blocked",
+        "command": "ban",
+        "target": "226134474133605@lid",
+        "reason": "administrador del grupo"
       }
     ],
     "prefixes": null,
@@ -59438,6 +59431,6 @@
     "lidOwners": "[\"276995896258574\"]"
   },
   "stats": {
-    "commandsUsed": 16362
+    "commandsUsed": 16360
   }
 }
