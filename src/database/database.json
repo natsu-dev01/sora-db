@@ -154,7 +154,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287891296,
-      "updatedAt": 1798158645355,
+      "updatedAt": 1798112963655,
       "lastWork": 1795818503219,
       "lastFish": 1795495994682,
       "lastMine": 1795818499375,
@@ -54397,6 +54397,52 @@
       "registered": false,
       "createdAt": 1798150204304,
       "updatedAt": 1798150204304
+    },
+    "254967009001566@lid": {
+      "jid": "254967009001566@lid",
+      "name": "",
+      "coins": 0,
+      "bank": 0,
+      "xp": 0,
+      "level": 1,
+      "lastDaily": 0,
+      "dailyStreak": 0,
+      "bestStreak": 0,
+      "streakShields": 0,
+      "missions": null,
+      "lastChest": 0,
+      "lastInterest": 0,
+      "inventory": [],
+      "characters": [],
+      "stocks": {},
+      "farm": null,
+      "businesses": {},
+      "insuranceUntil": 0,
+      "lastTrivia": 0,
+      "lastMemoria": 0,
+      "lastBingo": 0,
+      "lastRusa": 0,
+      "lastAhorcado": 0,
+      "lastTres": 0,
+      "lastAdivina": 0,
+      "lastMayor": 0,
+      "lastMazmorra": 0,
+      "lastPenales": 0,
+      "lastTesoro": 0,
+      "birthday": "",
+      "pet": null,
+      "loanPrincipal": 0,
+      "loanDebt": 0,
+      "loanDue": 0,
+      "premium": false,
+      "premiumSince": 0,
+      "premiumUntil": 0,
+      "creditCard": false,
+      "creditLimit": 0,
+      "creditDebt": 0,
+      "registered": false,
+      "createdAt": 1798158278213,
+      "updatedAt": 1798158278213
     }
   },
   "sessionGroups": {
@@ -58277,6 +58323,36 @@
       "market": [],
       "createdAt": 1798149994992,
       "updatedAt": 1798149994992
+    },
+    "120363432097904332@g.us::jb:573126460545": {
+      "jid": "120363432097904332@g.us",
+      "welcome": true,
+      "bye": true,
+      "antilink": false,
+      "antiCall": false,
+      "antiCallSet": true,
+      "deleteGroupStatus": false,
+      "antiFlood": false,
+      "antiRaid": false,
+      "filterWordsEnabled": false,
+      "filterWords": [],
+      "muted": false,
+      "warns": {},
+      "bans": [],
+      "warnLimit": 3,
+      "floodLimit": 8,
+      "raidLimit": 5,
+      "welcomeMsg": "",
+      "byeMsg": "",
+      "desc": "",
+      "rules": "",
+      "auction": null,
+      "tournament": null,
+      "giveaway": null,
+      "prediction": null,
+      "market": [],
+      "createdAt": 1798158463069,
+      "updatedAt": 1798158463069
     }
   },
   "settings": {
@@ -58342,6 +58418,14 @@
       }
     },
     "moderationLog": [
+      {
+        "at": 1797473869453,
+        "chat": "120363415172277944@g.us",
+        "sender": "123773021896913@lid",
+        "action": "ownerai:denied",
+        "command": "ia",
+        "reason": "el remitente no es el owner"
+      },
       {
         "at": 1797473893328,
         "chat": "120363415172277944@g.us",
@@ -59132,13 +59216,6 @@
         "target": "205011757846727@lid",
         "count": 1,
         "reason": "vamo a plobal"
-      },
-      {
-        "at": 1798158645373,
-        "chat": "120363432310142560@g.us",
-        "sender": "276995896258574@lid",
-        "action": "owner:command",
-        "command": "diceñobot"
       }
     ],
     "prefixes": null,
@@ -59432,11 +59509,11 @@
     "maintenance": false,
     "ownerAiEnabled": true,
     "afk": {},
-    "botTheme": "navidad",
+    "botTheme": "normal",
     "principalNumbers": "[\"51912388063\"]",
     "lidOwners": "[\"276995896258574\"]"
   },
   "stats": {
-    "commandsUsed": 16396
+    "commandsUsed": 16393
   }
 }
