@@ -53977,18 +53977,19 @@
     "170364911018177@lid": {
       "jid": "170364911018177@lid",
       "name": "𝓐́𝓷𝓰𝓮𝓵 ✡️",
-      "coins": 4923,
+      "coins": 5260,
       "bank": 2807,
-      "xp": 330,
+      "xp": 340,
       "level": 4,
-      "lastDaily": 0,
-      "dailyStreak": 0,
-      "bestStreak": 0,
+      "lastDaily": 1798214607367,
+      "dailyStreak": 1,
+      "bestStreak": 1,
       "streakShields": 0,
       "missions": {
         "date": "2026-12-25",
         "progress": {
-          "work": 2
+          "work": 2,
+          "daily": 1
         },
         "claimed": {}
       },
@@ -54035,7 +54036,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1798144875240,
-      "updatedAt": 1798214505685,
+      "updatedAt": 1798214616160,
       "lastWork": 1798214499602,
       "lastCrime": 1798214505685
     },
@@ -54659,15 +54660,22 @@
     "207709248962606@lid": {
       "jid": "207709248962606@lid",
       "name": "౨ৎ˚₊𝑴ah𖦹 ׂ 𓈒",
-      "coins": 439,
+      "coins": 352,
       "bank": 0,
-      "xp": 36,
+      "xp": 56,
       "level": 1,
       "lastDaily": 1798164932263,
       "dailyStreak": 1,
       "bestStreak": 1,
       "streakShields": 0,
-      "missions": null,
+      "missions": {
+        "date": "2026-12-25",
+        "progress": {
+          "work": 1,
+          "daily": 1
+        },
+        "claimed": {}
+      },
       "lastChest": 0,
       "lastInterest": 0,
       "inventory": [],
@@ -54700,9 +54708,9 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1798164908215,
-      "updatedAt": 1798164932263,
-      "lastWork": 1798164908215,
-      "lastCrime": 1798164921707
+      "updatedAt": 1798214603727,
+      "lastWork": 1798214592898,
+      "lastCrime": 1798214603727
     },
     "238878078283854@lid": {
       "jid": "238878078283854@lid",
@@ -60566,6 +60574,6 @@
     "lidOwners": "[\"276995896258574\"]"
   },
   "stats": {
-    "commandsUsed": 16492
+    "commandsUsed": 16498
   }
 }
