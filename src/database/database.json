@@ -54660,7 +54660,7 @@
     "207709248962606@lid": {
       "jid": "207709248962606@lid",
       "name": "౨ৎ˚₊𝑴ah𖦹 ׂ 𓈒",
-      "coins": 617,
+      "coins": 434,
       "bank": 0,
       "xp": 85,
       "level": 1,
@@ -54708,9 +54708,9 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1798164908215,
-      "updatedAt": 1798218090888,
+      "updatedAt": 1798218096487,
       "lastWork": 1798218090673,
-      "lastCrime": 1798214603727
+      "lastCrime": 1798218096482
     },
     "238878078283854@lid": {
       "jid": "238878078283854@lid",
@@ -60574,6 +60574,6 @@
     "lidOwners": "[\"276995896258574\"]"
   },
   "stats": {
-    "commandsUsed": 16506
+    "commandsUsed": 16507
   }
 }
