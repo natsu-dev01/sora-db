@@ -49361,18 +49361,19 @@
     "228509842690218@lid": {
       "jid": "228509842690218@lid",
       "name": "Ang°",
-      "coins": 1010,
+      "coins": 1111,
       "bank": 0,
-      "xp": 62,
+      "xp": 91,
       "level": 1,
-      "lastDaily": 0,
-      "dailyStreak": 0,
-      "bestStreak": 0,
+      "lastDaily": 1798231406566,
+      "dailyStreak": 1,
+      "bestStreak": 1,
       "streakShields": 0,
       "missions": {
-        "date": "2026-12-24",
+        "date": "2026-12-25",
         "progress": {
-          "sticker": 1
+          "daily": 1,
+          "work": 1
         },
         "claimed": {}
       },
@@ -49419,9 +49420,9 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1797315047057,
-      "updatedAt": 1798164001797,
-      "lastWork": 1797339753210,
-      "lastCrime": 1797339756731,
+      "updatedAt": 1798231411387,
+      "lastWork": 1798231408607,
+      "lastCrime": 1798231411387,
       "lastBono": 1797339761379,
       "lastRob": 1797316209213,
       "vault": {
@@ -60791,6 +60792,6 @@
     "lidOwners": "[\"276995896258574\"]"
   },
   "stats": {
-    "commandsUsed": 16564
+    "commandsUsed": 16568
   }
 }
