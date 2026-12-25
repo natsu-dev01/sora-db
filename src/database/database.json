@@ -53977,7 +53977,7 @@
     "170364911018177@lid": {
       "jid": "170364911018177@lid",
       "name": "𝓐́𝓷𝓰𝓮𝓵 ✡️",
-      "coins": 1294,
+      "coins": 1097,
       "bank": 0,
       "xp": 72,
       "level": 1,
@@ -54018,9 +54018,9 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1798144875240,
-      "updatedAt": 1798164842808,
+      "updatedAt": 1798164854128,
       "lastWork": 1798164842808,
-      "lastCrime": 1798164428638
+      "lastCrime": 1798164854127
     },
     "158377674059946@lid": {
       "jid": "158377674059946@lid",
@@ -54638,6 +54638,53 @@
       "registered": false,
       "createdAt": 1798162023753,
       "updatedAt": 1798162023753
+    },
+    "207709248962606@lid": {
+      "jid": "207709248962606@lid",
+      "name": "౨ৎ˚₊𝑴ah𖦹 ׂ 𓈒",
+      "coins": 174,
+      "bank": 0,
+      "xp": 26,
+      "level": 1,
+      "lastDaily": 0,
+      "dailyStreak": 0,
+      "bestStreak": 0,
+      "streakShields": 0,
+      "missions": null,
+      "lastChest": 0,
+      "lastInterest": 0,
+      "inventory": [],
+      "characters": [],
+      "stocks": {},
+      "farm": null,
+      "businesses": {},
+      "insuranceUntil": 0,
+      "lastTrivia": 0,
+      "lastMemoria": 0,
+      "lastBingo": 0,
+      "lastRusa": 0,
+      "lastAhorcado": 0,
+      "lastTres": 0,
+      "lastAdivina": 0,
+      "lastMayor": 0,
+      "lastMazmorra": 0,
+      "lastPenales": 0,
+      "lastTesoro": 0,
+      "birthday": "",
+      "pet": null,
+      "loanPrincipal": 0,
+      "loanDebt": 0,
+      "loanDue": 0,
+      "premium": false,
+      "premiumSince": 0,
+      "premiumUntil": 0,
+      "creditCard": false,
+      "creditLimit": 0,
+      "creditDebt": 0,
+      "registered": false,
+      "createdAt": 1798164908215,
+      "updatedAt": 1798164908215,
+      "lastWork": 1798164908215
     }
   },
   "sessionGroups": {
@@ -59769,6 +59816,6 @@
     "lidOwners": "[\"276995896258574\"]"
   },
   "stats": {
-    "commandsUsed": 16403
+    "commandsUsed": 16406
   }
 }
