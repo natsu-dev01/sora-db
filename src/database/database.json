@@ -55342,9 +55342,9 @@
     "179242004381832@lid": {
       "jid": "179242004381832@lid",
       "name": "criss",
-      "coins": 0,
+      "coins": 183,
       "bank": 0,
-      "xp": 16,
+      "xp": 43,
       "level": 1,
       "lastDaily": 0,
       "dailyStreak": 0,
@@ -55353,7 +55353,7 @@
       "missions": {
         "date": "2026-12-25",
         "progress": {
-          "work": 1
+          "work": 2
         },
         "claimed": {}
       },
@@ -55389,8 +55389,8 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1798223232854,
-      "updatedAt": 1798223241322,
-      "lastWork": 1798223232854,
+      "updatedAt": 1798230806645,
+      "lastWork": 1798230806461,
       "lastCrime": 1798223241322
     },
     "25048937177300@lid": {
@@ -60770,6 +60770,6 @@
     "lidOwners": "[\"276995896258574\"]"
   },
   "stats": {
-    "commandsUsed": 16545
+    "commandsUsed": 16546
   }
 }
