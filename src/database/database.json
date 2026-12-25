@@ -53977,7 +53977,7 @@
     "170364911018177@lid": {
       "jid": "170364911018177@lid",
       "name": "𝓐́𝓷𝓰𝓮𝓵 ✡️",
-      "coins": 1085,
+      "coins": 4484,
       "bank": 2807,
       "xp": 319,
       "level": 4,
@@ -53995,7 +53995,18 @@
       "lastChest": 0,
       "lastInterest": 0,
       "inventory": [],
-      "characters": [],
+      "characters": [
+        {
+          "id": "1798213890504-63281",
+          "name": "Thorfinn",
+          "category": "Anime",
+          "series": "Vinland Saga",
+          "rarity": "Legendario",
+          "value": 13598,
+          "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/9/309871.jpg",
+          "claimedAt": 1798213911599
+        }
+      ],
       "stocks": {},
       "farm": null,
       "businesses": {},
@@ -54024,7 +54035,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1798144875240,
-      "updatedAt": 1798213841433,
+      "updatedAt": 1798213911599,
       "lastWork": 1798213833825,
       "lastCrime": 1798213841433
     },
@@ -59455,19 +59466,6 @@
         "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/15/276382.jpg",
         "claimedBy": null,
         "expiresAt": 1796954586869
-      },
-      "120363431555858563@g.us": {
-        "id": "1798213890504-63281",
-        "name": "Thorfinn",
-        "category": "Anime",
-        "series": "Vinland Saga",
-        "rarity": "Legendario",
-        "rarityEmoji": "🌟",
-        "value": 13598,
-        "favorites": 90650,
-        "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/9/309871.jpg",
-        "claimedBy": null,
-        "expiresAt": 1798214490505
       }
     },
     "moderationLog": [
@@ -60568,6 +60566,6 @@
     "lidOwners": "[\"276995896258574\"]"
   },
   "stats": {
-    "commandsUsed": 16485
+    "commandsUsed": 16486
   }
 }
