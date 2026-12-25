@@ -54972,7 +54972,7 @@
     "231327576113399@lid": {
       "jid": "231327576113399@lid",
       "name": "♤Noel♧",
-      "coins": 1960,
+      "coins": 2281,
       "bank": 0,
       "xp": 10,
       "level": 1,
@@ -55000,6 +55000,16 @@
           "value": 7793,
           "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/6/359001.jpg",
           "claimedAt": 1798183076022
+        },
+        {
+          "id": "1798213846890-22257",
+          "name": "Gaara",
+          "category": "Anime",
+          "series": "Naruto",
+          "rarity": "Común",
+          "value": 1285,
+          "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/10/293375.jpg",
+          "claimedAt": 1798213855974
         }
       ],
       "stocks": {},
@@ -55030,7 +55040,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1798174174904,
-      "updatedAt": 1798183076022,
+      "updatedAt": 1798213855974,
       "lastWork": 1798174174904,
       "lastCrime": 1798174187634
     },
@@ -59445,6 +59455,19 @@
         "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/15/276382.jpg",
         "claimedBy": null,
         "expiresAt": 1796954586869
+      },
+      "120363431555858563@g.us": {
+        "id": "1798213890504-63281",
+        "name": "Thorfinn",
+        "category": "Anime",
+        "series": "Vinland Saga",
+        "rarity": "Legendario",
+        "rarityEmoji": "🌟",
+        "value": 13598,
+        "favorites": 90650,
+        "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/9/309871.jpg",
+        "claimedBy": null,
+        "expiresAt": 1798214490505
       }
     },
     "moderationLog": [
@@ -60545,6 +60568,6 @@
     "lidOwners": "[\"276995896258574\"]"
   },
   "stats": {
-    "commandsUsed": 16482
+    "commandsUsed": 16485
   }
 }
