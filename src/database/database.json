@@ -49370,9 +49370,9 @@
       "bestStreak": 0,
       "streakShields": 0,
       "missions": {
-        "date": "2026-12-15",
+        "date": "2026-12-24",
         "progress": {
-          "work": 2
+          "sticker": 1
         },
         "claimed": {}
       },
@@ -49408,7 +49408,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1797315047057,
-      "updatedAt": 1797339857816,
+      "updatedAt": 1798163939629,
       "lastWork": 1797339753210,
       "lastCrime": 1797339756731,
       "lastBono": 1797339761379,
@@ -59758,6 +59758,6 @@
     "lidOwners": "[\"276995896258574\"]"
   },
   "stats": {
-    "commandsUsed": 16396
+    "commandsUsed": 16397
   }
 }
