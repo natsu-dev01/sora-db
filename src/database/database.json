@@ -54980,7 +54980,13 @@
       "dailyStreak": 0,
       "bestStreak": 0,
       "streakShields": 0,
-      "missions": null,
+      "missions": {
+        "date": "2026-12-24",
+        "progress": {
+          "pay": 1
+        },
+        "claimed": {}
+      },
       "lastChest": 0,
       "lastInterest": 0,
       "inventory": [],
@@ -55013,7 +55019,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1798174174904,
-      "updatedAt": 1798174187634,
+      "updatedAt": 1798174467298,
       "lastWork": 1798174174904,
       "lastCrime": 1798174187634
     },
@@ -60223,6 +60229,6 @@
     "lidOwners": "[\"276995896258574\"]"
   },
   "stats": {
-    "commandsUsed": 16437
+    "commandsUsed": 16439
   }
 }
