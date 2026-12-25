@@ -54991,18 +54991,18 @@
     "231327576113399@lid": {
       "jid": "231327576113399@lid",
       "name": "♤Noel♧",
-      "coins": 2281,
+      "coins": 2418,
       "bank": 0,
-      "xp": 10,
+      "xp": 25,
       "level": 1,
       "lastDaily": 0,
       "dailyStreak": 0,
       "bestStreak": 0,
       "streakShields": 0,
       "missions": {
-        "date": "2026-12-24",
+        "date": "2026-12-25",
         "progress": {
-          "pay": 1
+          "work": 1
         },
         "claimed": {}
       },
@@ -55059,8 +55059,8 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1798174174904,
-      "updatedAt": 1798213855974,
-      "lastWork": 1798174174904,
+      "updatedAt": 1798215023938,
+      "lastWork": 1798215023743,
       "lastCrime": 1798174187634
     },
     "92389729407096@lid": {
@@ -60574,6 +60574,6 @@
     "lidOwners": "[\"276995896258574\"]"
   },
   "stats": {
-    "commandsUsed": 16498
+    "commandsUsed": 16499
   }
 }
