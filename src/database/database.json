@@ -53978,7 +53978,7 @@
     "170364911018177@lid": {
       "jid": "170364911018177@lid",
       "name": "𝓐́𝓷𝓰𝓮𝓵 ✡️",
-      "coins": 72,
+      "coins": 0,
       "bank": 13086,
       "xp": 561,
       "level": 6,
@@ -54047,9 +54047,9 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1798144875240,
-      "updatedAt": 1798231571848,
+      "updatedAt": 1798231626754,
       "lastWork": 1798231571842,
-      "lastCrime": 1798231203611
+      "lastCrime": 1798231579585
     },
     "158377674059946@lid": {
       "jid": "158377674059946@lid",
@@ -55353,9 +55353,9 @@
     "179242004381832@lid": {
       "jid": "179242004381832@lid",
       "name": "criss",
-      "coins": 3436,
+      "coins": 3467,
       "bank": 0,
-      "xp": 43,
+      "xp": 55,
       "level": 1,
       "lastDaily": 0,
       "dailyStreak": 0,
@@ -55411,9 +55411,9 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1798223232854,
-      "updatedAt": 1798230855459,
-      "lastWork": 1798230806461,
-      "lastCrime": 1798230817308
+      "updatedAt": 1798231604925,
+      "lastWork": 1798231595752,
+      "lastCrime": 1798231604925
     },
     "25048937177300@lid": {
       "jid": "25048937177300@lid",
@@ -59681,17 +59681,17 @@
         "expiresAt": 1796954586869
       },
       "120363431555858563@g.us": {
-        "id": "1798231292228-1569",
-        "name": "Eijirou Kirishima",
+        "id": "1798231603564-68034",
+        "name": "Björn",
         "category": "Anime",
-        "series": "Boku no Hero Academia",
-        "rarity": "Común",
-        "rarityEmoji": "⚪",
-        "value": 1476,
-        "favorites": 9840,
-        "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/11/329529.jpg",
+        "series": "Vinland Saga",
+        "rarity": "Raro",
+        "rarityEmoji": "💙",
+        "value": 2442,
+        "favorites": 16282,
+        "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/15/437127.jpg",
         "claimedBy": null,
-        "expiresAt": 1798231892229
+        "expiresAt": 1798232203565
       }
     },
     "moderationLog": [
@@ -60792,6 +60792,6 @@
     "lidOwners": "[\"276995896258574\"]"
   },
   "stats": {
-    "commandsUsed": 16571
+    "commandsUsed": 16576
   }
 }
