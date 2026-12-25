@@ -53977,8 +53977,8 @@
     "170364911018177@lid": {
       "jid": "170364911018177@lid",
       "name": "𝓐́𝓷𝓰𝓮𝓵 ✡️",
-      "coins": 610,
-      "bank": 9124,
+      "coins": 0,
+      "bank": 13086,
       "xp": 545,
       "level": 6,
       "lastDaily": 1798214607367,
@@ -54006,6 +54006,16 @@
           "value": 13598,
           "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/9/309871.jpg",
           "claimedAt": 1798213911599
+        },
+        {
+          "id": "1798231272514-3385",
+          "name": "L Lawliet",
+          "category": "Anime",
+          "series": "Death Note",
+          "rarity": "Legendario",
+          "value": 13410,
+          "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/10/249647.jpg",
+          "claimedAt": 1798231286805
         }
       ],
       "stocks": {},
@@ -54036,7 +54046,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1798144875240,
-      "updatedAt": 1798231203611,
+      "updatedAt": 1798231338306,
       "lastWork": 1798231196429,
       "lastCrime": 1798231203611
     },
@@ -59670,17 +59680,17 @@
         "expiresAt": 1796954586869
       },
       "120363431555858563@g.us": {
-        "id": "1798231272514-3385",
-        "name": "L Lawliet",
+        "id": "1798231292228-1569",
+        "name": "Eijirou Kirishima",
         "category": "Anime",
-        "series": "Death Note",
-        "rarity": "Legendario",
-        "rarityEmoji": "🌟",
-        "value": 13410,
-        "favorites": 89402,
-        "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/10/249647.jpg",
+        "series": "Boku no Hero Academia",
+        "rarity": "Común",
+        "rarityEmoji": "⚪",
+        "value": 1476,
+        "favorites": 9840,
+        "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/11/329529.jpg",
         "claimedBy": null,
-        "expiresAt": 1798231872515
+        "expiresAt": 1798231892229
       }
     },
     "moderationLog": [
@@ -60781,6 +60791,6 @@
     "lidOwners": "[\"276995896258574\"]"
   },
   "stats": {
-    "commandsUsed": 16559
+    "commandsUsed": 16563
   }
 }
