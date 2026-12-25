@@ -49361,7 +49361,7 @@
     "228509842690218@lid": {
       "jid": "228509842690218@lid",
       "name": "Ang°",
-      "coins": 0,
+      "coins": 1010,
       "bank": 0,
       "xp": 62,
       "level": 1,
@@ -49379,7 +49379,18 @@
       "lastChest": 0,
       "lastInterest": 0,
       "inventory": [],
-      "characters": [],
+      "characters": [
+        {
+          "id": "1798163992189-70554",
+          "name": "Itachi Uchiha",
+          "category": "Anime",
+          "series": "Naruto: Shippuuden",
+          "rarity": "Raro",
+          "value": 4040,
+          "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/9/284122.jpg",
+          "claimedAt": 1798164001797
+        }
+      ],
       "stocks": {},
       "farm": null,
       "businesses": {},
@@ -49408,7 +49419,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1797315047057,
-      "updatedAt": 1798163939629,
+      "updatedAt": 1798164001797,
       "lastWork": 1797339753210,
       "lastCrime": 1797339756731,
       "lastBono": 1797339761379,
@@ -59758,6 +59769,6 @@
     "lidOwners": "[\"276995896258574\"]"
   },
   "stats": {
-    "commandsUsed": 16397
+    "commandsUsed": 16399
   }
 }
