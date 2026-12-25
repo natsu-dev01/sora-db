@@ -53977,7 +53977,7 @@
     "170364911018177@lid": {
       "jid": "170364911018177@lid",
       "name": "𝓐́𝓷𝓰𝓮𝓵 ✡️",
-      "coins": 310,
+      "coins": 563,
       "bank": 9124,
       "xp": 509,
       "level": 6,
@@ -54036,9 +54036,9 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1798144875240,
-      "updatedAt": 1798228996075,
+      "updatedAt": 1798229003623,
       "lastWork": 1798228995855,
-      "lastCrime": 1798226205658
+      "lastCrime": 1798229003623
     },
     "158377674059946@lid": {
       "jid": "158377674059946@lid",
@@ -59659,17 +59659,17 @@
         "expiresAt": 1796954586869
       },
       "120363431555858563@g.us": {
-        "id": "1798227843786-69193",
-        "name": "Lyza",
+        "id": "1798229014056-14939",
+        "name": "Riza Hawkeye",
         "category": "Anime",
-        "series": "Made in Abyss",
-        "rarity": "Común",
-        "rarityEmoji": "⚪",
-        "value": 1991,
-        "favorites": 13276,
-        "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/9/340725.jpg",
+        "series": "Fullmetal Alchemist: Brotherhood",
+        "rarity": "Raro",
+        "rarityEmoji": "💙",
+        "value": 2768,
+        "favorites": 18450,
+        "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/3/83615.jpg",
         "claimedBy": null,
-        "expiresAt": 1798228443787
+        "expiresAt": 1798229614056
       }
     },
     "moderationLog": [
@@ -60770,6 +60770,6 @@
     "lidOwners": "[\"276995896258574\"]"
   },
   "stats": {
-    "commandsUsed": 16536
+    "commandsUsed": 16539
   }
 }
