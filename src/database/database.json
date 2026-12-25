@@ -53966,7 +53966,7 @@
     "170364911018177@lid": {
       "jid": "170364911018177@lid",
       "name": "𝓐́𝓷𝓰𝓮𝓵 ✡️",
-      "coins": 875,
+      "coins": 4285,
       "bank": 0,
       "xp": 59,
       "level": 1,
@@ -53984,7 +53984,18 @@
       "lastChest": 0,
       "lastInterest": 0,
       "inventory": [],
-      "characters": [],
+      "characters": [
+        {
+          "id": "1798242273741-60480",
+          "name": "Eren Yeager",
+          "category": "Anime",
+          "series": "Shingeki no Kyojin",
+          "rarity": "Legendario",
+          "value": 13643,
+          "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/10/216895.jpg",
+          "claimedAt": 1798242286163
+        }
+      ],
       "stocks": {},
       "farm": null,
       "businesses": {},
@@ -54013,7 +54024,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1798144875240,
-      "updatedAt": 1798242240645,
+      "updatedAt": 1798242286163,
       "lastWork": 1798242235130,
       "lastCrime": 1798242240645
     },
@@ -58497,6 +58508,36 @@
       "market": [],
       "createdAt": 1798242138915,
       "updatedAt": 1798242138915
+    },
+    "120363413569809074@g.us::jb:573126460545": {
+      "jid": "120363413569809074@g.us",
+      "welcome": true,
+      "bye": true,
+      "antilink": false,
+      "antiCall": false,
+      "antiCallSet": true,
+      "deleteGroupStatus": false,
+      "antiFlood": false,
+      "antiRaid": false,
+      "filterWordsEnabled": false,
+      "filterWords": [],
+      "muted": false,
+      "warns": {},
+      "bans": [],
+      "warnLimit": 3,
+      "floodLimit": 8,
+      "raidLimit": 5,
+      "welcomeMsg": "",
+      "byeMsg": "",
+      "desc": "",
+      "rules": "",
+      "auction": null,
+      "tournament": null,
+      "giveaway": null,
+      "prediction": null,
+      "market": [],
+      "createdAt": 1798242292922,
+      "updatedAt": 1798242292922
     }
   },
   "settings": {
@@ -58559,19 +58600,6 @@
         "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/15/276382.jpg",
         "claimedBy": null,
         "expiresAt": 1796954586869
-      },
-      "120363431555858563@g.us": {
-        "id": "1798241343027-55520",
-        "name": "Angel Devil",
-        "category": "Anime",
-        "series": "Chainsaw Man",
-        "rarity": "Común",
-        "rarityEmoji": "⚪",
-        "value": 1285,
-        "favorites": 8569,
-        "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/13/586726.jpg",
-        "claimedBy": null,
-        "expiresAt": 1798241943033
       }
     },
     "moderationLog": [
@@ -59670,6 +59698,6 @@
     "lidOwners": "[\"276995896258574\"]"
   },
   "stats": {
-    "commandsUsed": 16538
+    "commandsUsed": 16541
   }
 }
