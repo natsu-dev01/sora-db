@@ -59659,17 +59659,17 @@
         "expiresAt": 1796954586869
       },
       "120363431555858563@g.us": {
-        "id": "1798229014056-14939",
-        "name": "Riza Hawkeye",
+        "id": "1798230513860-75360",
+        "name": "Metal Bat",
         "category": "Anime",
-        "series": "Fullmetal Alchemist: Brotherhood",
-        "rarity": "Raro",
-        "rarityEmoji": "💙",
-        "value": 2768,
-        "favorites": 18450,
-        "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/3/83615.jpg",
+        "series": "One Punch Man",
+        "rarity": "Común",
+        "rarityEmoji": "⚪",
+        "value": 1228,
+        "favorites": 8188,
+        "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/12/296538.jpg",
         "claimedBy": null,
-        "expiresAt": 1798229614056
+        "expiresAt": 1798231113861
       }
     },
     "moderationLog": [
@@ -60770,6 +60770,6 @@
     "lidOwners": "[\"276995896258574\"]"
   },
   "stats": {
-    "commandsUsed": 16541
+    "commandsUsed": 16543
   }
 }
