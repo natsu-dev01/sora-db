@@ -55342,7 +55342,7 @@
     "179242004381832@lid": {
       "jid": "179242004381832@lid",
       "name": "criss",
-      "coins": 183,
+      "coins": 3436,
       "bank": 0,
       "xp": 43,
       "level": 1,
@@ -55360,7 +55360,18 @@
       "lastChest": 0,
       "lastInterest": 0,
       "inventory": [],
-      "characters": [],
+      "characters": [
+        {
+          "id": "1798230829651-92068",
+          "name": "Asuka Langley Souryuu",
+          "category": "Anime",
+          "series": "Neon Genesis Evangelion",
+          "rarity": "Legendario",
+          "value": 13394,
+          "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/12/79465.jpg",
+          "claimedAt": 1798230855459
+        }
+      ],
       "stocks": {},
       "farm": null,
       "businesses": {},
@@ -55389,9 +55400,9 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1798223232854,
-      "updatedAt": 1798230806645,
+      "updatedAt": 1798230855459,
       "lastWork": 1798230806461,
-      "lastCrime": 1798223241322
+      "lastCrime": 1798230817308
     },
     "25048937177300@lid": {
       "jid": "25048937177300@lid",
@@ -59657,19 +59668,6 @@
         "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/15/276382.jpg",
         "claimedBy": null,
         "expiresAt": 1796954586869
-      },
-      "120363431555858563@g.us": {
-        "id": "1798230513860-75360",
-        "name": "Metal Bat",
-        "category": "Anime",
-        "series": "One Punch Man",
-        "rarity": "Común",
-        "rarityEmoji": "⚪",
-        "value": 1228,
-        "favorites": 8188,
-        "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/12/296538.jpg",
-        "claimedBy": null,
-        "expiresAt": 1798231113861
       }
     },
     "moderationLog": [
@@ -60770,6 +60768,6 @@
     "lidOwners": "[\"276995896258574\"]"
   },
   "stats": {
-    "commandsUsed": 16546
+    "commandsUsed": 16549
   }
 }
