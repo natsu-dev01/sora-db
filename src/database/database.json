@@ -54972,7 +54972,7 @@
     "231327576113399@lid": {
       "jid": "231327576113399@lid",
       "name": "♤Noel♧",
-      "coins": 12,
+      "coins": 1960,
       "bank": 0,
       "xp": 10,
       "level": 1,
@@ -54990,7 +54990,18 @@
       "lastChest": 0,
       "lastInterest": 0,
       "inventory": [],
-      "characters": [],
+      "characters": [
+        {
+          "id": "1798183062237-18141",
+          "name": "Muten-Roushi",
+          "category": "Anime",
+          "series": "Dragon Ball",
+          "rarity": "Épico",
+          "value": 7793,
+          "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/6/359001.jpg",
+          "claimedAt": 1798183076022
+        }
+      ],
       "stocks": {},
       "farm": null,
       "businesses": {},
@@ -55019,7 +55030,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1798174174904,
-      "updatedAt": 1798174467298,
+      "updatedAt": 1798183076022,
       "lastWork": 1798174174904,
       "lastCrime": 1798174187634
     },
@@ -59358,19 +59369,6 @@
         "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/15/276382.jpg",
         "claimedBy": null,
         "expiresAt": 1796954586869
-      },
-      "120363431555858563@g.us": {
-        "id": "1798183062237-18141",
-        "name": "Muten-Roushi",
-        "category": "Anime",
-        "series": "Dragon Ball",
-        "rarity": "Épico",
-        "rarityEmoji": "💜",
-        "value": 7793,
-        "favorites": 51956,
-        "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/6/359001.jpg",
-        "claimedBy": null,
-        "expiresAt": 1798183662238
       }
     },
     "moderationLog": [
@@ -60471,6 +60469,6 @@
     "lidOwners": "[\"276995896258574\"]"
   },
   "stats": {
-    "commandsUsed": 16448
+    "commandsUsed": 16449
   }
 }
