@@ -635,7 +635,7 @@
     "antiRaid": false,
     "filterWordsEnabled": false,
     "filterWords": [],
-    "muted": true,
+    "muted": false,
     "warns": {},
     "bans": [],
     "warnLimit": 3,
@@ -651,7 +651,7 @@
     "prediction": null,
     "market": [],
     "createdAt": 1795120117239,
-    "updatedAt": 1798238587264
+    "updatedAt": 1798238765467
   },
   "120363431537961471@g.us": {
     "jid": "120363431537961471@g.us",
