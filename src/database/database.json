@@ -54966,7 +54966,7 @@
     "231327576113399@lid": {
       "jid": "231327576113399@lid",
       "name": "♤Noel♧",
-      "coins": 105,
+      "coins": 12,
       "bank": 0,
       "xp": 10,
       "level": 1,
@@ -55007,8 +55007,9 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1798174174904,
-      "updatedAt": 1798174174904,
-      "lastWork": 1798174174904
+      "updatedAt": 1798174187634,
+      "lastWork": 1798174174904,
+      "lastCrime": 1798174187634
     }
   },
   "sessionGroups": {
@@ -60170,6 +60171,6 @@
     "lidOwners": "[\"276995896258574\"]"
   },
   "stats": {
-    "commandsUsed": 16427
+    "commandsUsed": 16430
   }
 }
