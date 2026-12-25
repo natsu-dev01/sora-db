@@ -55392,6 +55392,59 @@
       "updatedAt": 1798223241322,
       "lastWork": 1798223232854,
       "lastCrime": 1798223241322
+    },
+    "25048937177300@lid": {
+      "jid": "25048937177300@lid",
+      "name": "✶ ֪ ᴊᴀᴍ𖹭ׁ ɴᴀ 𝅄 🪩",
+      "coins": 86,
+      "bank": 0,
+      "xp": 18,
+      "level": 1,
+      "lastDaily": 0,
+      "dailyStreak": 0,
+      "bestStreak": 0,
+      "streakShields": 0,
+      "missions": {
+        "date": "2026-12-25",
+        "progress": {
+          "work": 1
+        },
+        "claimed": {}
+      },
+      "lastChest": 0,
+      "lastInterest": 0,
+      "inventory": [],
+      "characters": [],
+      "stocks": {},
+      "farm": null,
+      "businesses": {},
+      "insuranceUntil": 0,
+      "lastTrivia": 0,
+      "lastMemoria": 0,
+      "lastBingo": 0,
+      "lastRusa": 0,
+      "lastAhorcado": 0,
+      "lastTres": 0,
+      "lastAdivina": 0,
+      "lastMayor": 0,
+      "lastMazmorra": 0,
+      "lastPenales": 0,
+      "lastTesoro": 0,
+      "birthday": "",
+      "pet": null,
+      "loanPrincipal": 0,
+      "loanDebt": 0,
+      "loanDue": 0,
+      "premium": false,
+      "premiumSince": 0,
+      "premiumUntil": 0,
+      "creditCard": false,
+      "creditLimit": 0,
+      "creditDebt": 0,
+      "registered": false,
+      "createdAt": 1798224791346,
+      "updatedAt": 1798224791353,
+      "lastWork": 1798224791346
     }
   },
   "sessionGroups": {
@@ -60704,6 +60757,6 @@
     "lidOwners": "[\"276995896258574\"]"
   },
   "stats": {
-    "commandsUsed": 16527
+    "commandsUsed": 16528
   }
 }
