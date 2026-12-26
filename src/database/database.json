@@ -6342,13 +6342,13 @@
     "108397089292482@lid": {
       "jid": "108397089292482@lid",
       "name": "Mati",
-      "coins": 194,
+      "coins": 618,
       "bank": 0,
-      "xp": 16,
+      "xp": 26,
       "level": 1,
-      "lastDaily": 0,
-      "dailyStreak": 0,
-      "bestStreak": 0,
+      "lastDaily": 1798315716984,
+      "dailyStreak": 1,
+      "bestStreak": 1,
       "streakShields": 0,
       "missions": {
         "date": "2026-12-15",
@@ -6389,7 +6389,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795665012381,
-      "updatedAt": 1797338080377,
+      "updatedAt": 1798315716984,
       "lastWork": 1797338080193
     },
     "4376571682909@lid": {
@@ -53966,13 +53966,13 @@
     "170364911018177@lid": {
       "jid": "170364911018177@lid",
       "name": "𝓐́𝓷𝓰𝓮𝓵 ✡️",
-      "coins": 1452,
+      "coins": 1824,
       "bank": 5154,
-      "xp": 245,
+      "xp": 255,
       "level": 3,
-      "lastDaily": 0,
-      "dailyStreak": 0,
-      "bestStreak": 0,
+      "lastDaily": 1798315722625,
+      "dailyStreak": 1,
+      "bestStreak": 1,
       "streakShields": 0,
       "missions": {
         "date": "2026-12-25",
@@ -54024,7 +54024,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1798144875240,
-      "updatedAt": 1798315636730,
+      "updatedAt": 1798315722625,
       "lastWork": 1798315628592,
       "lastCrime": 1798315636730
     },
@@ -61066,6 +61066,6 @@
     "lidOwners": "[\"276995896258574\"]"
   },
   "stats": {
-    "commandsUsed": 16624
+    "commandsUsed": 16629
   }
 }
