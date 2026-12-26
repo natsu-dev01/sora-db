@@ -59557,6 +59557,19 @@
         "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/15/276382.jpg",
         "claimedBy": null,
         "expiresAt": 1796954586869
+      },
+      "120363431555858563@g.us": {
+        "id": "1798308961515-65828",
+        "name": "Nezuko Kamado",
+        "category": "Anime",
+        "series": "Kimetsu no Yaiba",
+        "rarity": "Raro",
+        "rarityEmoji": "💙",
+        "value": 5179,
+        "favorites": 34527,
+        "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/2/378254.jpg",
+        "claimedBy": null,
+        "expiresAt": 1798309561516
       }
     },
     "moderationLog": [
@@ -60655,6 +60668,6 @@
     "lidOwners": "[\"276995896258574\"]"
   },
   "stats": {
-    "commandsUsed": 16601
+    "commandsUsed": 16602
   }
 }
