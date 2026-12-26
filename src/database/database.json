@@ -55305,9 +55305,9 @@
     "109517924745254@lid": {
       "jid": "109517924745254@lid",
       "name": "Joha",
-      "coins": 227,
-      "bank": 0,
-      "xp": 10,
+      "coins": 0,
+      "bank": 706,
+      "xp": 21,
       "level": 1,
       "lastDaily": 1798312568545,
       "dailyStreak": 1,
@@ -55346,7 +55346,9 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1798312568545,
-      "updatedAt": 1798312568546
+      "updatedAt": 1798312631467,
+      "lastWork": 1798312604890,
+      "lastCrime": 1798312609268
     }
   },
   "sessionGroups": {
@@ -60820,6 +60822,6 @@
     "lidOwners": "[\"276995896258574\"]"
   },
   "stats": {
-    "commandsUsed": 16608
+    "commandsUsed": 16611
   }
 }
