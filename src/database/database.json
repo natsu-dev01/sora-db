@@ -59957,17 +59957,17 @@
         "expiresAt": 1796954586869
       },
       "120363431555858563@g.us": {
-        "id": "1798316029371-71163",
-        "name": "Noelle Silva",
+        "id": "1798316084384-5214",
+        "name": "Hideyoshi Nagachika",
         "category": "Anime",
-        "series": "Black Clover",
-        "rarity": "Épico",
-        "rarityEmoji": "💜",
-        "value": 10461,
-        "favorites": 69738,
-        "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/14/338844.jpg",
+        "series": "Tokyo Ghoul",
+        "rarity": "Raro",
+        "rarityEmoji": "💙",
+        "value": 3684,
+        "favorites": 24561,
+        "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/7/290838.jpg",
         "claimedBy": null,
-        "expiresAt": 1798316629372
+        "expiresAt": 1798316684385
       }
     },
     "moderationLog": [
@@ -61066,6 +61066,6 @@
     "lidOwners": "[\"276995896258574\"]"
   },
   "stats": {
-    "commandsUsed": 16639
+    "commandsUsed": 16640
   }
 }
