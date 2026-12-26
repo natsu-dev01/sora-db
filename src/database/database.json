@@ -53966,9 +53966,9 @@
     "170364911018177@lid": {
       "jid": "170364911018177@lid",
       "name": "𝓐́𝓷𝓰𝓮𝓵 ✡️",
-      "coins": 1824,
+      "coins": 1830,
       "bank": 5154,
-      "xp": 255,
+      "xp": 277,
       "level": 3,
       "lastDaily": 1798315722625,
       "dailyStreak": 1,
@@ -54024,9 +54024,9 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1798144875240,
-      "updatedAt": 1798315722625,
-      "lastWork": 1798315628592,
-      "lastCrime": 1798315636730
+      "updatedAt": 1798316012882,
+      "lastWork": 1798316000323,
+      "lastCrime": 1798316012882
     },
     "158377674059946@lid": {
       "jid": "158377674059946@lid",
@@ -59957,17 +59957,17 @@
         "expiresAt": 1796954586869
       },
       "120363431555858563@g.us": {
-        "id": "1798308961515-65828",
-        "name": "Nezuko Kamado",
+        "id": "1798316029371-71163",
+        "name": "Noelle Silva",
         "category": "Anime",
-        "series": "Kimetsu no Yaiba",
-        "rarity": "Raro",
-        "rarityEmoji": "💙",
-        "value": 5179,
-        "favorites": 34527,
-        "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/2/378254.jpg",
+        "series": "Black Clover",
+        "rarity": "Épico",
+        "rarityEmoji": "💜",
+        "value": 10461,
+        "favorites": 69738,
+        "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/14/338844.jpg",
         "claimedBy": null,
-        "expiresAt": 1798309561516
+        "expiresAt": 1798316629372
       }
     },
     "moderationLog": [
@@ -61066,6 +61066,6 @@
     "lidOwners": "[\"276995896258574\"]"
   },
   "stats": {
-    "commandsUsed": 16635
+    "commandsUsed": 16639
   }
 }
