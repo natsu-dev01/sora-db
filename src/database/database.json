@@ -55012,6 +55012,52 @@
       "registered": false,
       "createdAt": 1798256136076,
       "updatedAt": 1798256136076
+    },
+    "207709248962606@lid": {
+      "jid": "207709248962606@lid",
+      "name": "౨ৎ˚₊𝑴ah𖦹 ׂ 𓈒",
+      "coins": 223,
+      "bank": 0,
+      "xp": 10,
+      "level": 1,
+      "lastDaily": 1798261218927,
+      "dailyStreak": 1,
+      "bestStreak": 1,
+      "streakShields": 0,
+      "missions": null,
+      "lastChest": 0,
+      "lastInterest": 0,
+      "inventory": [],
+      "characters": [],
+      "stocks": {},
+      "farm": null,
+      "businesses": {},
+      "insuranceUntil": 0,
+      "lastTrivia": 0,
+      "lastMemoria": 0,
+      "lastBingo": 0,
+      "lastRusa": 0,
+      "lastAhorcado": 0,
+      "lastTres": 0,
+      "lastAdivina": 0,
+      "lastMayor": 0,
+      "lastMazmorra": 0,
+      "lastPenales": 0,
+      "lastTesoro": 0,
+      "birthday": "",
+      "pet": null,
+      "loanPrincipal": 0,
+      "loanDebt": 0,
+      "loanDue": 0,
+      "premium": false,
+      "premiumSince": 0,
+      "premiumUntil": 0,
+      "creditCard": false,
+      "creditLimit": 0,
+      "creditDebt": 0,
+      "registered": false,
+      "createdAt": 1798261218926,
+      "updatedAt": 1798261218927
     }
   },
   "sessionGroups": {
@@ -60245,6 +60291,6 @@
     "lidOwners": "[\"276995896258574\"]"
   },
   "stats": {
-    "commandsUsed": 16568
+    "commandsUsed": 16569
   }
 }
