@@ -53966,7 +53966,7 @@
     "170364911018177@lid": {
       "jid": "170364911018177@lid",
       "name": "𝓐́𝓷𝓰𝓮𝓵 ✡️",
-      "coins": 525,
+      "coins": 357,
       "bank": 5154,
       "xp": 167,
       "level": 2,
@@ -54024,9 +54024,9 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1798144875240,
-      "updatedAt": 1798264161836,
+      "updatedAt": 1798264166975,
       "lastWork": 1798264161835,
-      "lastCrime": 1798263384053
+      "lastCrime": 1798264166974
     },
     "158377674059946@lid": {
       "jid": "158377674059946@lid",
@@ -60291,6 +60291,6 @@
     "lidOwners": "[\"276995896258574\"]"
   },
   "stats": {
-    "commandsUsed": 16586
+    "commandsUsed": 16587
   }
 }
