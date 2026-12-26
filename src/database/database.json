@@ -59184,17 +59184,17 @@
         "expiresAt": 1796954586869
       },
       "120363431555858563@g.us": {
-        "id": "1798251598700-92058",
-        "name": "Ryuk",
+        "id": "1798262130555-65974",
+        "name": "Rika Shinozaki",
         "category": "Anime",
-        "series": "Death Note",
-        "rarity": "Épico",
-        "rarityEmoji": "💜",
-        "value": 7632,
-        "favorites": 50877,
-        "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/10/59125.jpg",
+        "series": "Sword Art Online",
+        "rarity": "Común",
+        "rarityEmoji": "⚪",
+        "value": 1824,
+        "favorites": 12159,
+        "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/9/166543.jpg",
         "claimedBy": null,
-        "expiresAt": 1798252198701
+        "expiresAt": 1798262730556
       }
     },
     "moderationLog": [
@@ -60293,6 +60293,6 @@
     "lidOwners": "[\"276995896258574\"]"
   },
   "stats": {
-    "commandsUsed": 16576
+    "commandsUsed": 16578
   }
 }
