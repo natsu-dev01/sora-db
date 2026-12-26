@@ -58418,19 +58418,6 @@
         "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/12/181511.jpg",
         "claimedBy": null,
         "expiresAt": 1796926696301
-      },
-      "120363428169886332@g.us": {
-        "id": "1796953986868-52868",
-        "name": "Touji Suzuhara",
-        "category": "Anime",
-        "series": "Neon Genesis Evangelion",
-        "rarity": "Común",
-        "rarityEmoji": "⚪",
-        "value": 818,
-        "favorites": 5452,
-        "imageUrl": "https://cdn.myanimelist.net/r/225x350/images/characters/15/276382.jpg",
-        "claimedBy": null,
-        "expiresAt": 1796954586869
       }
     },
     "moderationLog": [
@@ -59529,6 +59516,6 @@
     "lidOwners": "[\"276995896258574\"]"
   },
   "stats": {
-    "commandsUsed": 16562
+    "commandsUsed": 16563
   }
 }
