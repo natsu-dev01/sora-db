@@ -58882,14 +58882,6 @@
     },
     "moderationLog": [
       {
-        "at": 1797476715002,
-        "chat": "120363434841630066@g.us",
-        "sender": "171026050744374@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
-      {
         "at": 1797478505169,
         "chat": "120363434841630066@g.us",
         "sender": "171026050744374@lid",
@@ -59673,6 +59665,14 @@
         "action": "ownerai:agent-cmd-confirmed",
         "command": "bash: sudo fallocate -l 4G /swapfile && sudo chmod 600 /swapfile && sudo mkswap /swapfile && sudo swapon /swapfile",
         "reason": "error: "
+      },
+      {
+        "at": 1798415562936,
+        "chat": "276995896258574@lid",
+        "sender": "276995896258574@lid",
+        "action": "ownerai:agent-cmd-auto",
+        "command": "bash: pm2 status",
+        "reason": "auto-ejecutado en privado"
       }
     ],
     "prefixes": null,
