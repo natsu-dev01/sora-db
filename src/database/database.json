@@ -58652,14 +58652,6 @@
     },
     "moderationLog": [
       {
-        "at": 1797474181829,
-        "chat": "120363415172277944@g.us",
-        "sender": "123773021896913@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
-      {
         "at": 1797474182779,
         "chat": "120363415172277944@g.us",
         "sender": "123773021896913@lid",
@@ -59444,6 +59436,14 @@
         "action": "ownerai:agent-cmd-pending",
         "command": "cmd: pm2 list",
         "reason": "propuesto por la IA; esperando confirmación del owner (anti prompt-injection)"
+      },
+      {
+        "at": 1798384648096,
+        "chat": "276995896258574@lid",
+        "sender": "276995896258574@lid",
+        "action": "ownerai:agent-cmd-confirmed",
+        "command": "cmd: pm2 list",
+        "reason": "error: "
       }
     ],
     "prefixes": null,
