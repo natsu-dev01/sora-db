@@ -58652,38 +58652,6 @@
     },
     "moderationLog": [
       {
-        "at": 1797474182779,
-        "chat": "120363415172277944@g.us",
-        "sender": "123773021896913@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
-      {
-        "at": 1797474197930,
-        "chat": "120363415172277944@g.us",
-        "sender": "123773021896913@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
-      {
-        "at": 1797474198493,
-        "chat": "120363415172277944@g.us",
-        "sender": "123773021896913@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
-      {
-        "at": 1797474273809,
-        "chat": "120363415172277944@g.us",
-        "sender": "123773021896913@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
-      {
         "at": 1797474274786,
         "chat": "120363415172277944@g.us",
         "sender": "123773021896913@lid",
@@ -59443,6 +59411,38 @@
         "sender": "276995896258574@lid",
         "action": "ownerai:agent-cmd-confirmed",
         "command": "cmd: pm2 list",
+        "reason": "error: "
+      },
+      {
+        "at": 1798384659246,
+        "chat": "276995896258574@lid",
+        "sender": "276995896258574@lid",
+        "action": "ownerai:agent-cmd-pending",
+        "command": "cmd: where pm2",
+        "reason": "propuesto por la IA; esperando confirmación del owner (anti prompt-injection)"
+      },
+      {
+        "at": 1798384672202,
+        "chat": "276995896258574@lid",
+        "sender": "276995896258574@lid",
+        "action": "ownerai:agent-cmd-confirmed",
+        "command": "cmd: where pm2",
+        "reason": "error: "
+      },
+      {
+        "at": 1798384707895,
+        "chat": "276995896258574@lid",
+        "sender": "276995896258574@lid",
+        "action": "ownerai:agent-cmd-pending",
+        "command": "cmd: echo hola",
+        "reason": "propuesto por la IA; esperando confirmación del owner (anti prompt-injection)"
+      },
+      {
+        "at": 1798384715255,
+        "chat": "276995896258574@lid",
+        "sender": "276995896258574@lid",
+        "action": "ownerai:agent-cmd-confirmed",
+        "command": "cmd: echo hola",
         "reason": "error: "
       }
     ],
