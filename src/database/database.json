@@ -58882,14 +58882,6 @@
     },
     "moderationLog": [
       {
-        "at": 1797478505169,
-        "chat": "120363434841630066@g.us",
-        "sender": "171026050744374@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
-      {
         "at": 1797478610596,
         "chat": "120363432833244872@g.us",
         "sender": "171026050744374@lid",
@@ -59673,6 +59665,15 @@
         "action": "ownerai:agent-cmd-auto",
         "command": "bash: pm2 status",
         "reason": "auto-ejecutado en privado"
+      },
+      {
+        "at": 1798421081189,
+        "chat": "120363428169886332@g.us",
+        "sender": "235360550391886@lid",
+        "action": "protect:blocked",
+        "command": "expulsar",
+        "target": "45050616643586@lid",
+        "reason": "administrador del grupo"
       }
     ],
     "prefixes": null,
