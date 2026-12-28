@@ -54961,7 +54961,13 @@
       "dailyStreak": 0,
       "bestStreak": 0,
       "streakShields": 0,
-      "missions": null,
+      "missions": {
+        "date": "2026-12-28",
+        "progress": {
+          "play": 1
+        },
+        "claimed": {}
+      },
       "lastChest": 0,
       "lastInterest": 0,
       "inventory": [],
@@ -54994,7 +55000,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1798464864206,
-      "updatedAt": 1798464864206
+      "updatedAt": 1798464874815
     }
   },
   "sessionGroups": {
