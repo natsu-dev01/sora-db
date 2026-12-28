@@ -154,7 +154,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287891296,
-      "updatedAt": 1798414726759,
+      "updatedAt": 1798394536562,
       "lastWork": 1795818503219,
       "lastFish": 1795495994682,
       "lastMine": 1795818499375,
@@ -54949,6 +54949,98 @@
       "registered": false,
       "createdAt": 1798403257238,
       "updatedAt": 1798403257239
+    },
+    "201970971344943@lid": {
+      "jid": "201970971344943@lid",
+      "name": "",
+      "coins": 0,
+      "bank": 0,
+      "xp": 0,
+      "level": 1,
+      "lastDaily": 0,
+      "dailyStreak": 0,
+      "bestStreak": 0,
+      "streakShields": 0,
+      "missions": null,
+      "lastChest": 0,
+      "lastInterest": 0,
+      "inventory": [],
+      "characters": [],
+      "stocks": {},
+      "farm": null,
+      "businesses": {},
+      "insuranceUntil": 0,
+      "lastTrivia": 0,
+      "lastMemoria": 0,
+      "lastBingo": 0,
+      "lastRusa": 0,
+      "lastAhorcado": 0,
+      "lastTres": 0,
+      "lastAdivina": 0,
+      "lastMayor": 0,
+      "lastMazmorra": 0,
+      "lastPenales": 0,
+      "lastTesoro": 0,
+      "birthday": "",
+      "pet": null,
+      "loanPrincipal": 0,
+      "loanDebt": 0,
+      "loanDue": 0,
+      "premium": false,
+      "premiumSince": 0,
+      "premiumUntil": 0,
+      "creditCard": false,
+      "creditLimit": 0,
+      "creditDebt": 0,
+      "registered": false,
+      "createdAt": 1798412895106,
+      "updatedAt": 1798412895106
+    },
+    "214714827161671@lid": {
+      "jid": "214714827161671@lid",
+      "name": "",
+      "coins": 0,
+      "bank": 0,
+      "xp": 0,
+      "level": 1,
+      "lastDaily": 0,
+      "dailyStreak": 0,
+      "bestStreak": 0,
+      "streakShields": 0,
+      "missions": null,
+      "lastChest": 0,
+      "lastInterest": 0,
+      "inventory": [],
+      "characters": [],
+      "stocks": {},
+      "farm": null,
+      "businesses": {},
+      "insuranceUntil": 0,
+      "lastTrivia": 0,
+      "lastMemoria": 0,
+      "lastBingo": 0,
+      "lastRusa": 0,
+      "lastAhorcado": 0,
+      "lastTres": 0,
+      "lastAdivina": 0,
+      "lastMayor": 0,
+      "lastMazmorra": 0,
+      "lastPenales": 0,
+      "lastTesoro": 0,
+      "birthday": "",
+      "pet": null,
+      "loanPrincipal": 0,
+      "loanDebt": 0,
+      "loanDue": 0,
+      "premium": false,
+      "premiumSince": 0,
+      "premiumUntil": 0,
+      "creditCard": false,
+      "creditLimit": 0,
+      "creditDebt": 0,
+      "registered": false,
+      "createdAt": 1798425298414,
+      "updatedAt": 1798425298414
     }
   },
   "sessionGroups": {
@@ -58829,6 +58921,36 @@
       "market": [],
       "createdAt": 1798149994992,
       "updatedAt": 1798149994992
+    },
+    "120363434845242927@g.us::jb:584142600504": {
+      "jid": "120363434845242927@g.us",
+      "welcome": true,
+      "bye": true,
+      "antilink": false,
+      "antiCall": false,
+      "antiCallSet": true,
+      "deleteGroupStatus": false,
+      "antiFlood": false,
+      "antiRaid": false,
+      "filterWordsEnabled": false,
+      "filterWords": [],
+      "muted": false,
+      "warns": {},
+      "bans": [],
+      "warnLimit": 3,
+      "floodLimit": 8,
+      "raidLimit": 5,
+      "welcomeMsg": "",
+      "byeMsg": "",
+      "desc": "",
+      "rules": "",
+      "auction": null,
+      "tournament": null,
+      "giveaway": null,
+      "prediction": null,
+      "market": [],
+      "createdAt": 1798414653524,
+      "updatedAt": 1798414653524
     }
   },
   "settings": {
@@ -58881,6 +59003,62 @@
       }
     },
     "moderationLog": [
+      {
+        "at": 1797474297568,
+        "chat": "120363415172277944@g.us",
+        "sender": "123773021896913@lid",
+        "action": "ownerai:denied",
+        "command": "ia",
+        "reason": "el remitente no es el owner"
+      },
+      {
+        "at": 1797476715002,
+        "chat": "120363434841630066@g.us",
+        "sender": "171026050744374@lid",
+        "action": "ownerai:denied",
+        "command": "ia",
+        "reason": "el remitente no es el owner"
+      },
+      {
+        "at": 1797478505169,
+        "chat": "120363434841630066@g.us",
+        "sender": "171026050744374@lid",
+        "action": "ownerai:denied",
+        "command": "ia",
+        "reason": "el remitente no es el owner"
+      },
+      {
+        "at": 1797478610596,
+        "chat": "120363432833244872@g.us",
+        "sender": "171026050744374@lid",
+        "action": "ownerai:denied",
+        "command": "ia",
+        "reason": "el remitente no es el owner"
+      },
+      {
+        "at": 1797479494070,
+        "chat": "120363432310142560@g.us",
+        "sender": "276995896258574@lid",
+        "action": "subbot:command",
+        "command": "bots",
+        "sub": ""
+      },
+      {
+        "at": 1797479495384,
+        "chat": "120363432310142560@g.us",
+        "sender": "276995896258574@lid",
+        "action": "subbot:command",
+        "command": "bots",
+        "sub": ""
+      },
+      {
+        "at": 1797480583219,
+        "chat": "120363432833244872@g.us",
+        "sender": "171026050744374@lid",
+        "action": "ownerai:denied",
+        "command": "ia",
+        "reason": "el remitente no es el owner"
+      },
       {
         "at": 1797481303241,
         "chat": "120363432844466649@g.us",
@@ -59617,61 +59795,6 @@
         "sender": "108242554327217@lid",
         "action": "kick",
         "target": "57845391352008@lid"
-      },
-      {
-        "at": 1798414807317,
-        "chat": "276995896258574@lid",
-        "sender": "276995896258574@lid",
-        "action": "ownerai:agent-cmd-confirmed",
-        "command": "bash: sudo fallocate -l 4G /swapfile && sudo chmod 600 /swapfile && sudo mkswap /swapfile && sudo swapon /swapfile",
-        "reason": "error: "
-      },
-      {
-        "at": 1798415562936,
-        "chat": "276995896258574@lid",
-        "sender": "276995896258574@lid",
-        "action": "ownerai:agent-cmd-auto",
-        "command": "bash: pm2 status",
-        "reason": "auto-ejecutado en privado"
-      },
-      {
-        "at": 1798421081189,
-        "chat": "120363428169886332@g.us",
-        "sender": "235360550391886@lid",
-        "action": "protect:blocked",
-        "command": "expulsar",
-        "target": "45050616643586@lid",
-        "reason": "administrador del grupo"
-      },
-      {
-        "at": 1798423571229,
-        "chat": "120363428169886332@g.us",
-        "sender": "108242554327217@lid",
-        "action": "promote",
-        "target": "45050616643586@lid"
-      },
-      {
-        "at": 1798424431322,
-        "chat": "120363428169886332@g.us",
-        "sender": "108242554327217@lid",
-        "action": "promote",
-        "target": "45050616643586@lid"
-      },
-      {
-        "at": 1798424605645,
-        "chat": "120363428169886332@g.us",
-        "sender": "235360550391886@lid",
-        "action": "protect:blocked",
-        "command": "expulsar",
-        "target": "215870005604476@lid",
-        "reason": "administrador del grupo"
-      },
-      {
-        "at": 1798425387832,
-        "chat": "120363428169886332@g.us",
-        "sender": "108242554327217@lid",
-        "action": "promote",
-        "target": "235360550391886@lid"
       }
     ],
     "prefixes": null,
@@ -59970,6 +60093,6 @@
     "lidOwners": "[\"276995896258574\"]"
   },
   "stats": {
-    "commandsUsed": 16825
+    "commandsUsed": 16805
   }
 }
