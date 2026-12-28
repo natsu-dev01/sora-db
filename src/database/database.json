@@ -661,7 +661,7 @@
       "bestStreak": 0,
       "streakShields": 0,
       "missions": {
-        "date": "2026-11-26",
+        "date": "2026-12-28",
         "progress": {
           "play": 1
         },
@@ -699,7 +699,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795300207341,
-      "updatedAt": 1795746621536
+      "updatedAt": 1798499355090
     },
     "130472902398099@lid": {
       "jid": "130472902398099@lid",
