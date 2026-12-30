@@ -59506,7 +59506,7 @@
       "antiRaid": false,
       "filterWordsEnabled": false,
       "filterWords": [],
-      "muted": false,
+      "muted": true,
       "warns": {},
       "bans": [],
       "warnLimit": 3,
@@ -59522,7 +59522,7 @@
       "prediction": null,
       "market": [],
       "createdAt": 1798570841849,
-      "updatedAt": 1798570841849
+      "updatedAt": 1798596589390
     },
     "120363416393668492@g.us::jb:51949750455": {
       "jid": "120363416393668492@g.us",
@@ -60724,6 +60724,6 @@
     "lidOwners": "[\"276995896258574\"]"
   },
   "stats": {
-    "commandsUsed": 16899
+    "commandsUsed": 16901
   }
 }
