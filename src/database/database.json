@@ -154,7 +154,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287891296,
-      "updatedAt": 1798585310735,
+      "updatedAt": 1798693820558,
       "lastWork": 1795818503219,
       "lastFish": 1795495994682,
       "lastMine": 1795818499375,
@@ -59256,14 +59256,6 @@
     },
     "moderationLog": [
       {
-        "at": 1797482533667,
-        "chat": "120363415070996818@g.us",
-        "sender": "123773021896913@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
-      {
         "at": 1797482534256,
         "chat": "120363413611787287@g.us",
         "sender": "188524099801294@lid",
@@ -60044,6 +60036,13 @@
         "action": "subbot:command",
         "command": "bots",
         "sub": "list"
+      },
+      {
+        "at": 1798693813746,
+        "chat": "120363432310142560@g.us",
+        "sender": "276995896258574@lid",
+        "action": "owner:command",
+        "command": "diceñobot"
       }
     ],
     "prefixes": null,
@@ -60337,11 +60336,11 @@
     "maintenance": false,
     "ownerAiEnabled": true,
     "afk": {},
-    "botTheme": "navidad",
+    "botTheme": "normal",
     "principalNumbers": "[\"51912388063\"]",
     "lidOwners": "[\"276995896258574\"]"
   },
   "stats": {
-    "commandsUsed": 17142
+    "commandsUsed": 17145
   }
 }
