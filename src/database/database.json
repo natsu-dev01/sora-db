@@ -59493,6 +59493,36 @@
       "market": [],
       "createdAt": 1798760429357,
       "updatedAt": 1798760429357
+    },
+    "120363413283202406@g.us::jb:51930276460": {
+      "jid": "120363413283202406@g.us",
+      "welcome": true,
+      "bye": true,
+      "antilink": false,
+      "antiCall": false,
+      "antiCallSet": true,
+      "deleteGroupStatus": false,
+      "antiFlood": false,
+      "antiRaid": false,
+      "filterWordsEnabled": false,
+      "filterWords": [],
+      "muted": false,
+      "warns": {},
+      "bans": [],
+      "warnLimit": 3,
+      "floodLimit": 8,
+      "raidLimit": 5,
+      "welcomeMsg": "",
+      "byeMsg": "",
+      "desc": "",
+      "rules": "",
+      "auction": null,
+      "tournament": null,
+      "giveaway": null,
+      "prediction": null,
+      "market": [],
+      "createdAt": 1798767761122,
+      "updatedAt": 1798767761122
     }
   },
   "settings": {
@@ -60631,6 +60661,6 @@
     "lidOwners": "[\"276995896258574\"]"
   },
   "stats": {
-    "commandsUsed": 17167
+    "commandsUsed": 17168
   }
 }
