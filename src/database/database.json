@@ -55510,7 +55510,7 @@
     },
     "227049839001828@lid": {
       "jid": "227049839001828@lid",
-      "name": "Isaa🌾",
+      "name": "ྀི🪻 𝓲𝓼𝓪𝓪 🪻ྀི",
       "coins": 0,
       "bank": 0,
       "xp": 0,
@@ -55552,7 +55552,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1798767408620,
-      "updatedAt": 1798767408621
+      "updatedAt": 1798767973732
     }
   },
   "sessionGroups": {
@@ -60661,6 +60661,6 @@
     "lidOwners": "[\"276995896258574\"]"
   },
   "stats": {
-    "commandsUsed": 17168
+    "commandsUsed": 17169
   }
 }
