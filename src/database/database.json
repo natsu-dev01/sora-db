@@ -3417,15 +3417,15 @@
       "loanPrincipal": 0,
       "loanDebt": 0,
       "loanDue": 0,
-      "premium": true,
+      "premium": false,
       "premiumSince": 1795796783101,
-      "premiumUntil": 1798388783101,
+      "premiumUntil": 0,
       "creditCard": false,
       "creditLimit": 0,
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795643199526,
-      "updatedAt": 1798150644892,
+      "updatedAt": 1798766425998,
       "lastWork": 1795879889242,
       "renewalReminderAt": 1798388783101
     },
@@ -60342,6 +60342,6 @@
     "lidOwners": "[\"276995896258574\"]"
   },
   "stats": {
-    "commandsUsed": 17150
+    "commandsUsed": 17152
   }
 }
