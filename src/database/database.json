@@ -61293,7 +61293,7 @@
       }
     ],
     "maintenance": false,
-    "ownerAiEnabled": false,
+    "ownerAiEnabled": true,
     "afk": {},
     "botTheme": "normal",
     "principalNumbers": "[\"51912388063\"]",
