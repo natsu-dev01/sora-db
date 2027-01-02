@@ -59486,13 +59486,6 @@
     },
     "moderationLog": [
       {
-        "at": 1798384500219,
-        "chat": "120363432310142560@g.us",
-        "sender": "276995896258574@lid",
-        "action": "owner:command",
-        "command": "delchat"
-      },
-      {
         "at": 1798384528456,
         "chat": "120363432310142560@g.us",
         "sender": "276995896258574@lid",
@@ -60274,6 +60267,14 @@
         "action": "ownerai:agent-cmd-confirmed",
         "command": "bash: mkdir -p ~/tools && cd ~/tools && for repo in projectdiscovery/subfinder projectdiscovery/ffuf hahwul/dalfox; do name=$(basename $repo); url=$(curl -s https://api.github.com/repos/$repo/releases/latest | grep -o \"https://[^\\\"]*linux_amd64.zip\" | head -1); echo \"== $name -> $url\"; curl -sSL -o $name.zip \"$url\" && python3 -c \"import zipfile;zipfile.ZipFile('$name.zip').extractall('.')\" && chmod +x $name; done; ls -lh ~/tools",
         "reason": "ejecutado tras confirmación del owner"
+      },
+      {
+        "at": 1798878933578,
+        "chat": "276995896258574@lid",
+        "sender": "276995896258574@lid",
+        "action": "ownerai:agent-cmd-confirmed",
+        "command": "bash: mkdir -p ~/tools/bin && cd ~/tools && mv -f nuclei subfinder ~/tools/bin/ 2>/dev/null; cd ~/tools && curl -sSL -o ffuf.tar.gz https://github.com/ffuf/ffuf/releases/download/v2.1.0/ffuf_2.1.0_linux_amd64.tar.gz && tar -xzf ffuf.tar.gz ffuf && mv -f ffuf ~/tools/bin/ && curl -sSL -o dalfox.gz https://github.com/hahwul/dalfox/releases/download/v2.11.3/dalfox_linux_amd64.gz && gunzip -c dalfox.gz > ~/tools/bin/dalfox && chmod +x ~/tools/bin/* && ls -lh ~/tools/bin",
+        "reason": "error: "
       }
     ],
     "prefixes": null,
