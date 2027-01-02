@@ -59486,13 +59486,6 @@
     },
     "moderationLog": [
       {
-        "at": 1797996908367,
-        "chat": "573235013678@s.whatsapp.net",
-        "action": "call:block:private",
-        "target": "573235013678@s.whatsapp.net",
-        "reason": "antillamadas-privado"
-      },
-      {
         "at": 1798049435603,
         "chat": "120363432310142560@g.us",
         "sender": "108366370189346@lid",
@@ -60273,6 +60266,14 @@
         "sender": "276995896258574@lid",
         "action": "ownerai:agent-cmd-auto",
         "command": "bash: grep -rn -iE \"audio|ptt|voice|transcri|\\.ogg|opus\" /home/sora-bot/handler.js /home/sora-bot/plugins/ 2>/dev/null | head -40",
+        "reason": "auto-ejecutado en privado"
+      },
+      {
+        "at": 1798866395950,
+        "chat": "276995896258574@lid",
+        "sender": "276995896258574@lid",
+        "action": "ownerai:agent-cmd-auto",
+        "command": "bash: wc -l /home/sora-bot/lib/voice-ai.js; grep -n -iE \"require\\(|api|key|token|url|model|whisper|openai|stt|transcri|enable|disable|flag|config\" /home/sora-bot/lib/voice-ai.js",
         "reason": "auto-ejecutado en privado"
       }
     ],
