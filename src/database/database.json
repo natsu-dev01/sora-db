@@ -59486,14 +59486,6 @@
     },
     "moderationLog": [
       {
-        "at": 1797533288937,
-        "chat": "276995896258574@lid",
-        "sender": "276995896258574@lid",
-        "action": "ownerai:agent-cmd",
-        "command": "cmd: powershell -NoProfile -Command \"(Get-CimInstance Win32_Processor | Measure-Object -Property LoadPercentage -Average).Average\"",
-        "reason": "ejecutado por la IA"
-      },
-      {
         "at": 1797533324296,
         "chat": "276995896258574@lid",
         "sender": "276995896258574@lid",
@@ -60269,6 +60261,14 @@
         "sender": "276995896258574@lid",
         "action": "ownerai:agent-cmd-auto",
         "command": "powershell: Get-AppxPackage -Name *Claude* | Remove-AppxPackage",
+        "reason": "auto-ejecutado en privado"
+      },
+      {
+        "at": 1798865253407,
+        "chat": "276995896258574@lid",
+        "sender": "276995896258574@lid",
+        "action": "ownerai:agent-cmd-auto",
+        "command": "powershell: Get-CimInstance Win32_Service -Filter \"Name like '%Mongo%'\" | Select-Object Name,State,PathName | Format-List",
         "reason": "auto-ejecutado en privado"
       }
     ],
