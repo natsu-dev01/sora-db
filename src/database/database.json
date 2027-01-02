@@ -59486,21 +59486,6 @@
     },
     "moderationLog": [
       {
-        "at": 1798086436739,
-        "chat": "120363432310142560@g.us",
-        "sender": "229811486199996@lid",
-        "action": "antilink:expulsar",
-        "reason": "enlace no permitido"
-      },
-      {
-        "at": 1798130291231,
-        "chat": "120363428169886332@g.us",
-        "sender": "108242554327217@lid",
-        "action": "subbot:command",
-        "command": "jadibot",
-        "sub": "generar"
-      },
-      {
         "at": 1798143457352,
         "chat": "250676605112502@lid",
         "sender": "250676605112502@lid",
@@ -60274,6 +60259,22 @@
         "sender": "276995896258574@lid",
         "action": "ownerai:agent-cmd-auto",
         "command": "bash: pm2 logs sora-bot --lines 200 --nostream | grep -iE \"voice|audio|transcri|speech|wake|onnx|whisper|error\" | tail -40",
+        "reason": "auto-ejecutado en privado"
+      },
+      {
+        "at": 1798866595534,
+        "chat": "276995896258574@lid",
+        "sender": "276995896258574@lid",
+        "action": "ownerai:agent-cmd-auto",
+        "command": "bash: grep -rn \"parseVoiceWakeWord\" /home/sora-bot/lib/ /home/sora-bot/handler.js",
+        "reason": "auto-ejecutado en privado"
+      },
+      {
+        "at": 1798866647145,
+        "chat": "276995896258574@lid",
+        "sender": "276995896258574@lid",
+        "action": "ownerai:agent-cmd-auto",
+        "command": "bash: sed -n '190,235p' /home/sora-bot/lib/speech.js",
         "reason": "auto-ejecutado en privado"
       }
     ],
