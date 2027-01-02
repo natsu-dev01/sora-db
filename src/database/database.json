@@ -55544,15 +55544,17 @@
       "loanPrincipal": 0,
       "loanDebt": 0,
       "loanDue": 0,
-      "premium": false,
-      "premiumSince": 0,
-      "premiumUntil": 0,
+      "premium": true,
+      "premiumSince": 1798861676178,
+      "premiumUntil": 1798948076178,
       "creditCard": false,
       "creditLimit": 0,
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1798767408620,
-      "updatedAt": 1798767973732
+      "updatedAt": 1798861676178,
+      "trialUsed": true,
+      "trialUsedAt": 1798861676178
     },
     "41249251807275@lid": {
       "jid": "41249251807275@lid",
@@ -61192,6 +61194,6 @@
     "lidOwners": "[\"276995896258574\"]"
   },
   "stats": {
-    "commandsUsed": 17246
+    "commandsUsed": 17248
   }
 }
