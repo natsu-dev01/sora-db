@@ -59486,14 +59486,6 @@
     },
     "moderationLog": [
       {
-        "at": 1798055400321,
-        "chat": "120363432310142560@g.us",
-        "sender": "269140552061167@lid",
-        "action": "subbot:command",
-        "command": "jadibot",
-        "sub": "generar"
-      },
-      {
         "at": 1798083738120,
         "chat": "120363432310142560@g.us",
         "sender": "276995896258574@lid",
@@ -60274,6 +60266,14 @@
         "sender": "276995896258574@lid",
         "action": "ownerai:agent-cmd-auto",
         "command": "bash: sed -n '140,308p' /home/sora-bot/lib/speech.js",
+        "reason": "auto-ejecutado en privado"
+      },
+      {
+        "at": 1798866531765,
+        "chat": "276995896258574@lid",
+        "sender": "276995896258574@lid",
+        "action": "ownerai:agent-cmd-auto",
+        "command": "bash: which ffmpeg; echo \"---\"; python3 -c \"import speech_recognition; print('speech_recognition OK')\" 2>&1 | tail -2; echo \"---\"; ls -la /home/sora-bot/lib/data/models/ 2>&1; echo \"---\"; du -sh /home/sora-bot/lib/data/models/ 2>/dev/null",
         "reason": "auto-ejecutado en privado"
       }
     ],
