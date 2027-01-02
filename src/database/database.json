@@ -59486,14 +59486,6 @@
     },
     "moderationLog": [
       {
-        "at": 1797530411692,
-        "chat": "120363432310142560@g.us",
-        "sender": "276995896258574@lid",
-        "action": "subbot:command",
-        "command": "bots",
-        "sub": ""
-      },
-      {
         "at": 1797530548728,
         "chat": "120363432310142560@g.us",
         "sender": "276995896258574@lid",
@@ -60268,6 +60260,14 @@
         "sender": "276995896258574@lid",
         "action": "ownerai:agent-cmd-auto",
         "command": "powershell: Get-Content C:\\Users\\manuelvgx\\.wslconfig",
+        "reason": "auto-ejecutado en privado"
+      },
+      {
+        "at": 1798864825745,
+        "chat": "276995896258574@lid",
+        "sender": "276995896258574@lid",
+        "action": "ownerai:agent-cmd-auto",
+        "command": "powershell: Get-Process | Sort-Object WorkingSet64 -Descending | Select-Object -First 10 Name, @{N='RAM_MB';E={[math]::Round($_.WorkingSet64/1MB,0)}}",
         "reason": "auto-ejecutado en privado"
       }
     ],
