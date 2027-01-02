@@ -59486,15 +59486,6 @@
     },
     "moderationLog": [
       {
-        "at": 1798147061693,
-        "chat": "120363434040577742@g.us",
-        "sender": "158377674059946@lid",
-        "action": "protect:blocked",
-        "command": "advertir",
-        "target": "106228197933311@lid",
-        "reason": "el bot"
-      },
-      {
         "at": 1798148132960,
         "chat": "120363434040577742@g.us",
         "sender": "250676605112502@lid",
@@ -60272,6 +60263,14 @@
         "action": "ownerai:agent-cmd-auto",
         "command": "bash: grep -n -iE \"isOwner|owner|sender|remoteJid|from|jid\" /home/sora-bot/lib/voice-ai.js | head -40",
         "reason": "auto-ejecutado en privado"
+      },
+      {
+        "at": 1798867117024,
+        "chat": "276995896258574@lid",
+        "sender": "276995896258574@lid",
+        "action": "ownerai:agent-cmd-auto",
+        "command": "bash: cd /home/sora-bot && cp lib/voice-ai.js lib/voice-ai.js.bak && node -e \"const fs=require('fs');const p='lib/voice-ai.js';let s=fs.readFileSync(p,'utf8');const a='async function maybeHandleVoice({ sock, msg, from, sender, isGroup, parsed, body, reply, language }) {';if(!s.includes(a)){console.log('ANCLA_NO_ENCONTRADA');process.exit(1);}const ins=a+'\\n  try {\\n    const _own = ownJids(sock);\\n    if (!isGroup && !_own.some((j) => simple.isSameJid(sender, j))) return false;\\n  } catch { return false; }\\n';s=s.replace(a,ins);fs.writeFileSync(p,s);console.log('PARCHE_OK');\" && node --check lib/voice-ai.js && pm2 restart sora-bot",
+        "reason": "error: PARCHE_OK\nUse --update-env to update environment variables\n[PM2] Applying action restartProcessId on app [sora-bot](ids: [ 1 ])"
       }
     ],
     "prefixes": null,
