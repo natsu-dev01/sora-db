@@ -59486,14 +59486,6 @@
     },
     "moderationLog": [
       {
-        "at": 1797530836431,
-        "chat": "276995896258574@lid",
-        "sender": "276995896258574@lid",
-        "action": "ownerai:command",
-        "command": "config",
-        "reason": "ejecutado (solo lectura)"
-      },
-      {
         "at": 1797533264402,
         "chat": "276995896258574@lid",
         "sender": "276995896258574@lid",
@@ -60269,6 +60261,14 @@
         "sender": "276995896258574@lid",
         "action": "ownerai:agent-cmd-auto",
         "command": "powershell: Get-Process claude -ErrorAction SilentlyContinue | Select-Object Id,ProcessName,Path | Format-List",
+        "reason": "auto-ejecutado en privado"
+      },
+      {
+        "at": 1798865143217,
+        "chat": "276995896258574@lid",
+        "sender": "276995896258574@lid",
+        "action": "ownerai:agent-cmd-auto",
+        "command": "powershell: Get-AppxPackage *Claude* | Select-Object Name,PackageFullName,InstallLocation | Format-List",
         "reason": "auto-ejecutado en privado"
       }
     ],
