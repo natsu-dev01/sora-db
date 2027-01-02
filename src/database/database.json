@@ -59486,14 +59486,6 @@
     },
     "moderationLog": [
       {
-        "at": 1797533264402,
-        "chat": "276995896258574@lid",
-        "sender": "276995896258574@lid",
-        "action": "ownerai:agent-cmd",
-        "command": "cmd: wmic cpu get loadpercentage /value",
-        "reason": "bloqueado/error: "
-      },
-      {
         "at": 1797533288937,
         "chat": "276995896258574@lid",
         "sender": "276995896258574@lid",
@@ -60269,6 +60261,14 @@
         "sender": "276995896258574@lid",
         "action": "ownerai:agent-cmd-auto",
         "command": "powershell: Get-AppxPackage *Claude* | Select-Object Name,PackageFullName,InstallLocation | Format-List",
+        "reason": "auto-ejecutado en privado"
+      },
+      {
+        "at": 1798865200865,
+        "chat": "276995896258574@lid",
+        "sender": "276995896258574@lid",
+        "action": "ownerai:agent-cmd-auto",
+        "command": "powershell: Get-AppxPackage -Name *Claude* | Remove-AppxPackage",
         "reason": "auto-ejecutado en privado"
       }
     ],
