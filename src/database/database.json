@@ -59486,13 +59486,6 @@
     },
     "moderationLog": [
       {
-        "at": 1797908227569,
-        "chat": "120363432630962639@g.us",
-        "sender": "60069865595077@lid",
-        "action": "kick",
-        "target": "127750295781410@lid"
-      },
-      {
         "at": 1797908259992,
         "chat": "120363432630962639@g.us",
         "sender": "60069865595077@lid",
@@ -60270,6 +60263,14 @@
         "sender": "276995896258574@lid",
         "action": "ownerai:agent-cmd-auto",
         "command": "bash: grep -n -iE \"audio|ptt|voice|transcri|\\.ogg|opus\" /home/sora-bot/worker-jadibots.js | head -40",
+        "reason": "auto-ejecutado en privado"
+      },
+      {
+        "at": 1798866121963,
+        "chat": "276995896258574@lid",
+        "sender": "276995896258574@lid",
+        "action": "ownerai:agent-cmd-auto",
+        "command": "bash: wc -l /home/sora-bot/worker-jadibots.js; grep -n -iE \"messages\\.upsert|onMessage|case '|msg\\.type|m\\.type|function handle|const handle|async function\" /home/sora-bot/worker-jadibots.js | head -60",
         "reason": "auto-ejecutado en privado"
       }
     ],
