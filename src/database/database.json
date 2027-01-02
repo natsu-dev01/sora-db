@@ -154,7 +154,7 @@
       "creditDebt": 0,
       "registered": false,
       "createdAt": 1795287891296,
-      "updatedAt": 1798863490883,
+      "updatedAt": 1798867100412,
       "lastWork": 1795818503219,
       "lastFish": 1795495994682,
       "lastMine": 1795818499375,
@@ -59486,15 +59486,6 @@
     },
     "moderationLog": [
       {
-        "at": 1798147059739,
-        "chat": "120363434040577742@g.us",
-        "sender": "106228197933311@lid",
-        "action": "protect:blocked",
-        "command": "advertir",
-        "target": "25048937177300@lid",
-        "reason": "administrador del grupo"
-      },
-      {
         "at": 1798147061693,
         "chat": "120363434040577742@g.us",
         "sender": "158377674059946@lid",
@@ -60273,6 +60264,14 @@
         "action": "ownerai:agent-cmd-auto",
         "command": "bash: grep -n -iE \"isOwner|owner|sender|remoteJid|from|jid\" /home/sora-bot/lib/voice-ai.js | head -30",
         "reason": "auto-ejecutado en privado"
+      },
+      {
+        "at": 1798867100793,
+        "chat": "276995896258574@lid",
+        "sender": "276995896258574@lid",
+        "action": "ownerai:agent-cmd-auto",
+        "command": "bash: grep -n -iE \"isOwner|owner|sender|remoteJid|from|jid\" /home/sora-bot/lib/voice-ai.js | head -40",
+        "reason": "auto-ejecutado en privado"
       }
     ],
     "prefixes": null,
@@ -60571,6 +60570,6 @@
     "lidOwners": "[\"276995896258574\"]"
   },
   "stats": {
-    "commandsUsed": 17211
+    "commandsUsed": 17212
   }
 }
