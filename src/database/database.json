@@ -59486,21 +59486,6 @@
     },
     "moderationLog": [
       {
-        "at": 1797713227910,
-        "chat": "120363432310142560@g.us",
-        "sender": "276995896258574@lid",
-        "action": "owner:command",
-        "command": "diceñobot"
-      },
-      {
-        "at": 1797750636766,
-        "chat": "120363432630962639@g.us",
-        "sender": "169381346713607@lid",
-        "action": "subbot:command",
-        "command": "bots",
-        "sub": ""
-      },
-      {
         "at": 1797776526395,
         "chat": "120363415070996818@g.us",
         "sender": "276995896258574@lid",
@@ -60269,6 +60254,22 @@
         "action": "ownerai:agent-cmd-confirmed",
         "command": "cmd: wsl -e bash -lc \"~/stt-env/bin/pip show faster-whisper | head -3\"",
         "reason": "error: "
+      },
+      {
+        "at": 1798865867540,
+        "chat": "276995896258574@lid",
+        "sender": "276995896258574@lid",
+        "action": "ownerai:agent-cmd-confirmed",
+        "command": "bash: ~/stt-env/bin/pip show faster-whisper",
+        "reason": "ejecutado tras confirmación del owner"
+      },
+      {
+        "at": 1798865910443,
+        "chat": "276995896258574@lid",
+        "sender": "276995896258574@lid",
+        "action": "ownerai:agent-cmd-auto",
+        "command": "bash: ~/stt-env/bin/python -c 'from faster_whisper import WhisperModel; WhisperModel(\"base\", device=\"cpu\", compute_type=\"int8\"); print(\"OK modelo listo\")'",
+        "reason": "auto-ejecutado en privado"
       }
     ],
     "prefixes": null,
