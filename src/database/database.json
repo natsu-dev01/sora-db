@@ -59486,14 +59486,6 @@
     },
     "moderationLog": [
       {
-        "at": 1797921857952,
-        "chat": "120363432310142560@g.us",
-        "sender": "276995896258574@lid",
-        "action": "subbot:command",
-        "command": "bots",
-        "sub": ""
-      },
-      {
         "at": 1797921865104,
         "chat": "120363432310142560@g.us",
         "sender": "276995896258574@lid",
@@ -60272,6 +60264,14 @@
         "sender": "276995896258574@lid",
         "action": "ownerai:agent-cmd-auto",
         "command": "bash: pm2 describe sora-bot | grep -Ei \"script|cwd|exec\"",
+        "reason": "auto-ejecutado en privado"
+      },
+      {
+        "at": 1798866225721,
+        "chat": "276995896258574@lid",
+        "sender": "276995896258574@lid",
+        "action": "ownerai:agent-cmd-auto",
+        "command": "bash: wc -l /home/sora-bot/index.js; grep -n -iE \"messages.upsert|audio|ptt|voice|transcri|\\.ogg|opus\" /home/sora-bot/index.js | head -40",
         "reason": "auto-ejecutado en privado"
       }
     ],
