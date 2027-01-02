@@ -59486,14 +59486,6 @@
     },
     "moderationLog": [
       {
-        "at": 1797612641486,
-        "chat": "120363432310142560@g.us",
-        "sender": "276995896258574@lid",
-        "action": "subbot:command",
-        "command": "bots",
-        "sub": ""
-      },
-      {
         "at": 1797623356608,
         "chat": "120363432630962639@g.us",
         "sender": "60069865595077@lid",
@@ -60270,6 +60262,14 @@
         "action": "ownerai:agent-cmd-auto",
         "command": "cmd: net stop MongoDB",
         "reason": "error: Error de sistema 5.\n\nAcceso denegado."
+      },
+      {
+        "at": 1798865518992,
+        "chat": "276995896258574@lid",
+        "sender": "276995896258574@lid",
+        "action": "ownerai:agent-cmd-auto",
+        "command": "powershell: Start-Process powershell -Verb RunAs -ArgumentList '-NoProfile -Command \"Stop-Service -Name MongoDB; Set-Service -Name MongoDB -StartupType Manual; Get-Service MongoDB | Format-List Name,Status,StartType | Out-File -FilePath C:\\Users\\manuelvgx\\mongo_result.txt -Encoding utf8\"'",
+        "reason": "auto-ejecutado en privado"
       }
     ],
     "prefixes": null,
