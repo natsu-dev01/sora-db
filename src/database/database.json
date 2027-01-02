@@ -59486,15 +59486,6 @@
     },
     "moderationLog": [
       {
-        "at": 1797623356608,
-        "chat": "120363432630962639@g.us",
-        "sender": "60069865595077@lid",
-        "action": "warn",
-        "target": "241923294023864@lid",
-        "count": 1,
-        "reason": ""
-      },
-      {
         "at": 1797636410978,
         "chat": "120363415070996818@g.us",
         "sender": "276995896258574@lid",
@@ -60269,6 +60260,14 @@
         "sender": "276995896258574@lid",
         "action": "ownerai:agent-cmd-auto",
         "command": "powershell: Start-Process powershell -Verb RunAs -ArgumentList '-NoProfile -Command \"Stop-Service -Name MongoDB; Set-Service -Name MongoDB -StartupType Manual; Get-Service MongoDB | Format-List Name,Status,StartType | Out-File -FilePath C:\\Users\\manuelvgx\\mongo_result.txt -Encoding utf8\"'",
+        "reason": "auto-ejecutado en privado"
+      },
+      {
+        "at": 1798865524582,
+        "chat": "276995896258574@lid",
+        "sender": "276995896258574@lid",
+        "action": "ownerai:agent-cmd-auto",
+        "command": "powershell: Get-Content C:\\Users\\manuelvgx\\mongo_result.txt -ErrorAction SilentlyContinue",
         "reason": "auto-ejecutado en privado"
       }
     ],
