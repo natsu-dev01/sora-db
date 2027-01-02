@@ -59486,14 +59486,6 @@
     },
     "moderationLog": [
       {
-        "at": 1797496607451,
-        "chat": "120363415172277944@g.us",
-        "sender": "123773021896913@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
-      {
         "at": 1797511166264,
         "chat": "120363432833244872@g.us",
         "sender": "255576558854180@lid",
@@ -60269,6 +60261,14 @@
         "sender": "276995896258574@lid",
         "action": "owner:command",
         "command": "editar"
+      },
+      {
+        "at": 1798863538015,
+        "chat": "276995896258574@lid",
+        "sender": "276995896258574@lid",
+        "action": "ownerai:agent-cmd-auto",
+        "command": "bash: df -h",
+        "reason": "auto-ejecutado en privado"
       }
     ],
     "prefixes": null,
