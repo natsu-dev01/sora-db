@@ -59486,14 +59486,6 @@
     },
     "moderationLog": [
       {
-        "at": 1797519986643,
-        "chat": "120363413374922544@g.us",
-        "sender": "276995896258574@lid",
-        "action": "subbot:command",
-        "command": "bots",
-        "sub": ""
-      },
-      {
         "at": 1797520812963,
         "chat": "120363428169886332@g.us",
         "sender": "163763261022452@lid",
@@ -60268,6 +60260,14 @@
         "sender": "276995896258574@lid",
         "action": "ownerai:agent-cmd-auto",
         "command": "powershell: Get-ChildItem \"$env:TEMP\" -Recurse -Force -ErrorAction SilentlyContinue | Remove-Item -Recurse -Force -ErrorAction SilentlyContinue; Get-ChildItem \"C:\\Users\\manuelvgx\\.cache\" -Force -ErrorAction SilentlyContinue | Remove-Item -Recurse -Force -ErrorAction SilentlyContinue; Write-Host \"Libre C: \" ([math]::Round((Get-PSDrive C).Free/1GB,2)) \" GB\"",
+        "reason": "auto-ejecutado en privado"
+      },
+      {
+        "at": 1798864510066,
+        "chat": "276995896258574@lid",
+        "sender": "276995896258574@lid",
+        "action": "ownerai:agent-cmd-auto",
+        "command": "powershell: Remove-Item \"C:\\Users\\manuelvgx\\.lmstudio\" -Recurse -Force -ErrorAction SilentlyContinue; $d=Get-PSDrive C; \"{0:N2} GB libres\" -f ($d.Free/1GB)",
         "reason": "auto-ejecutado en privado"
       }
     ],
