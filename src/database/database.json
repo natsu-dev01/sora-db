@@ -59486,21 +59486,6 @@
     },
     "moderationLog": [
       {
-        "at": 1797712514635,
-        "chat": "120363432310142560@g.us",
-        "sender": "276995896258574@lid",
-        "action": "subbot:command",
-        "command": "bots",
-        "sub": ""
-      },
-      {
-        "at": 1797712643438,
-        "chat": "120363432310142560@g.us",
-        "sender": "276995896258574@lid",
-        "action": "owner:command",
-        "command": "reiniciar"
-      },
-      {
         "at": 1797713227910,
         "chat": "120363432310142560@g.us",
         "sender": "276995896258574@lid",
@@ -60268,6 +60253,22 @@
         "action": "ownerai:agent-cmd-auto",
         "command": "bash: pip3 install faster-whisper --user",
         "reason": "error: error: externally-managed-environment\n\n× This environment is externally managed\n╰─> To install Python packages system-wide, try apt install\n    python3-xyz, where xyz is the package you are trying to\n    install.\n\n    If you wish to install a non-Debian-packaged Python package,\n    create a virtual environment using python3 -m venv path/to/venv.\n    Then use path/to/venv/bin/python and path/to/venv/bin/pip. Make\n    sure you have python3-full installed.\n\n    If you wish to install a non-Debian packaged Python application,\n    it may be easiest to use pipx install xyz, which will manage a\n    virtual environment for you. Make sure you have pipx installed.\n\n    See /usr/share/doc/python3.14/README.venv for more information.\n\nnote: If you believe this is a mistake, please contact your Python installation or OS distribution provider. You can override this, at the risk of breaking your Python installation or OS, by passing --break-system-packages.\nhint: See PEP 668 for the detailed specification."
+      },
+      {
+        "at": 1798865825108,
+        "chat": "276995896258574@lid",
+        "sender": "276995896258574@lid",
+        "action": "ownerai:agent-cmd-confirmed",
+        "command": "bash: python3 -m venv ~/stt-env && ~/stt-env/bin/pip install --upgrade pip faster-whisper",
+        "reason": "ejecutado tras confirmación del owner"
+      },
+      {
+        "at": 1798865849973,
+        "chat": "276995896258574@lid",
+        "sender": "276995896258574@lid",
+        "action": "ownerai:agent-cmd-confirmed",
+        "command": "cmd: wsl -e bash -lc \"~/stt-env/bin/pip show faster-whisper | head -3\"",
+        "reason": "error: "
       }
     ],
     "prefixes": null,
