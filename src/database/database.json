@@ -59486,14 +59486,6 @@
     },
     "moderationLog": [
       {
-        "at": 1797803941197,
-        "chat": "120363432310142560@g.us",
-        "sender": "276995896258574@lid",
-        "action": "subbot:command",
-        "command": "bots",
-        "sub": ""
-      },
-      {
         "at": 1797875209665,
         "chat": "120363432310142560@g.us",
         "sender": "108366370189346@lid",
@@ -60270,6 +60262,14 @@
         "action": "ownerai:agent-cmd-auto",
         "command": "bash: pm2 describe sora-jadibots",
         "reason": "auto-ejecutado en privado"
+      },
+      {
+        "at": 1798866046164,
+        "chat": "276995896258574@lid",
+        "sender": "276995896258574@lid",
+        "action": "ownerai:agent-cmd-auto",
+        "command": "bash: find ~ -maxdepth 4 -name \"worker-jadibots.js\" 2>/dev/null",
+        "reason": "auto-ejecutado en privado"
       }
     ],
     "prefixes": null,
@@ -60568,6 +60568,6 @@
     "lidOwners": "[\"276995896258574\"]"
   },
   "stats": {
-    "commandsUsed": 17210
+    "commandsUsed": 17211
   }
 }
