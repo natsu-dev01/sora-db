@@ -59486,20 +59486,6 @@
     },
     "moderationLog": [
       {
-        "at": 1798384477134,
-        "chat": "120363432310142560@g.us",
-        "sender": "276995896258574@lid",
-        "action": "owner:command",
-        "command": "delchat"
-      },
-      {
-        "at": 1798384487535,
-        "chat": "120363432310142560@g.us",
-        "sender": "276995896258574@lid",
-        "action": "owner:command",
-        "command": "delchat"
-      },
-      {
         "at": 1798384500219,
         "chat": "120363432310142560@g.us",
         "sender": "276995896258574@lid",
@@ -60272,6 +60258,22 @@
         "action": "ownerai:agent-cmd-confirmed",
         "command": "bash: uname -m && echo \"---\" && which curl wget tar unzip python3 pip3 && echo \"---\" && python3 --version",
         "reason": "error: "
+      },
+      {
+        "at": 1798878819359,
+        "chat": "276995896258574@lid",
+        "sender": "276995896258574@lid",
+        "action": "ownerai:agent-cmd-confirmed",
+        "command": "bash: mkdir -p ~/tools && cd ~/tools && URL=$(curl -s https://api.github.com/repos/projectdiscovery/nuclei/releases/latest | grep -o 'https://[^\"]*linux_amd64.zip' | head -1) && echo \"URL: $URL\" && curl -sSL -o nuclei.zip \"$URL\" && python3 -c \"import zipfile;zipfile.ZipFile('nuclei.zip').extractall('.')\" && chmod +x nuclei && ls -lh nuclei",
+        "reason": "ejecutado tras confirmación del owner"
+      },
+      {
+        "at": 1798878860383,
+        "chat": "276995896258574@lid",
+        "sender": "276995896258574@lid",
+        "action": "ownerai:agent-cmd-confirmed",
+        "command": "bash: mkdir -p ~/tools && cd ~/tools && for repo in projectdiscovery/subfinder projectdiscovery/ffuf hahwul/dalfox; do name=$(basename $repo); url=$(curl -s https://api.github.com/repos/$repo/releases/latest | grep -o \"https://[^\\\"]*linux_amd64.zip\" | head -1); echo \"== $name -> $url\"; curl -sSL -o $name.zip \"$url\" && python3 -c \"import zipfile;zipfile.ZipFile('$name.zip').extractall('.')\" && chmod +x $name; done; ls -lh ~/tools",
+        "reason": "ejecutado tras confirmación del owner"
       }
     ],
     "prefixes": null,
