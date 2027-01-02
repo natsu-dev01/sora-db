@@ -59486,15 +59486,6 @@
     },
     "moderationLog": [
       {
-        "at": 1798150263448,
-        "chat": "120363434040577742@g.us",
-        "sender": "228509842690218@lid",
-        "action": "warn",
-        "target": "205011757846727@lid",
-        "count": 1,
-        "reason": "vamo a plobal"
-      },
-      {
         "at": 1798158645373,
         "chat": "120363432310142560@g.us",
         "sender": "276995896258574@lid",
@@ -60270,6 +60261,14 @@
         "sender": "276995896258574@lid",
         "action": "ownerai:agent-cmd-auto",
         "command": "bash: free -h && echo \"---\" && df -h / && echo \"---\" && uptime && echo \"---\" && pm2 status",
+        "reason": "auto-ejecutado en privado"
+      },
+      {
+        "at": 1798878333986,
+        "chat": "276995896258574@lid",
+        "sender": "276995896258574@lid",
+        "action": "ownerai:agent-cmd-auto",
+        "command": "bash: curl -sSI https://sora-bot.darkcore.xyz",
         "reason": "auto-ejecutado en privado"
       }
     ],
