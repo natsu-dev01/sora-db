@@ -59486,15 +59486,6 @@
     },
     "moderationLog": [
       {
-        "at": 1798146894442,
-        "chat": "120363434040577742@g.us",
-        "sender": "250676605112502@lid",
-        "action": "protect:blocked",
-        "command": "advertir",
-        "target": "158377674059946@lid",
-        "reason": "administrador del grupo"
-      },
-      {
         "at": 1798146912340,
         "chat": "120363434040577742@g.us",
         "sender": "250676605112502@lid",
@@ -60275,6 +60266,14 @@
         "sender": "276995896258574@lid",
         "action": "ownerai:agent-cmd-auto",
         "command": "bash: cp /home/sora-bot/lib/speech.js /home/sora-bot/lib/speech.js.bak && echo \"backup listo\"",
+        "reason": "auto-ejecutado en privado"
+      },
+      {
+        "at": 1798866735209,
+        "chat": "276995896258574@lid",
+        "sender": "276995896258574@lid",
+        "action": "ownerai:agent-cmd-auto",
+        "command": "bash: cd /home/sora-bot && grep -n \"matched: false\" lib/speech.js && sed -i \"s/matched: false, prompt: clean, greetingOnly: false/matched: true, prompt: clean, greetingOnly: false/\" lib/speech.js && echo \"--- DESPUES ---\" && grep -n \"matched: true, prompt: clean\" lib/speech.js",
         "reason": "auto-ejecutado en privado"
       }
     ],
