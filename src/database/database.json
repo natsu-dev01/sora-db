@@ -59486,14 +59486,6 @@
     },
     "moderationLog": [
       {
-        "at": 1797514041429,
-        "chat": "120363413536861196@g.us",
-        "sender": "123773021896913@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
-      {
         "at": 1797514041781,
         "chat": "120363413536861196@g.us",
         "sender": "123773021896913@lid",
@@ -60268,6 +60260,14 @@
         "sender": "276995896258574@lid",
         "action": "ownerai:agent-cmd-auto",
         "command": "powershell: $b=(Get-PSDrive C).Free; Remove-Item \"$env:TEMP\\*\" -Recurse -Force -ErrorAction SilentlyContinue; Remove-Item \"C:\\Windows\\Temp\\*\" -Recurse -Force -ErrorAction SilentlyContinue; $a=(Get-PSDrive C).Free; \"Liberado: {0:N2} GB\" -f (($a-$b)/1GB)",
+        "reason": "auto-ejecutado en privado"
+      },
+      {
+        "at": 1798863662559,
+        "chat": "276995896258574@lid",
+        "sender": "276995896258574@lid",
+        "action": "ownerai:agent-cmd-auto",
+        "command": "powershell: Get-ChildItem \"C:\\Users\\manuelvgx\" -Force | Select-Object Mode, LastWriteTime, Length, Name | Format-Table -AutoSize",
         "reason": "auto-ejecutado en privado"
       }
     ],
