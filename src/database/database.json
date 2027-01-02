@@ -59486,14 +59486,6 @@
     },
     "moderationLog": [
       {
-        "at": 1797547335500,
-        "chat": "276995896258574@lid",
-        "sender": "276995896258574@lid",
-        "action": "ownerai:agent-cmd",
-        "command": "cmd: pm2 jlist",
-        "reason": "ejecutado por la IA"
-      },
-      {
         "at": 1797612641486,
         "chat": "120363432310142560@g.us",
         "sender": "276995896258574@lid",
@@ -60270,6 +60262,14 @@
         "action": "ownerai:agent-cmd-auto",
         "command": "powershell: Stop-Service -Name MongoDB -ErrorAction SilentlyContinue; Get-Service MongoDB | Select-Object Name,Status,StartType",
         "reason": "auto-ejecutado en privado"
+      },
+      {
+        "at": 1798865388573,
+        "chat": "276995896258574@lid",
+        "sender": "276995896258574@lid",
+        "action": "ownerai:agent-cmd-auto",
+        "command": "cmd: net stop MongoDB",
+        "reason": "error: Error de sistema 5.\n\nAcceso denegado."
       }
     ],
     "prefixes": null,
