@@ -59486,13 +59486,6 @@
     },
     "moderationLog": [
       {
-        "at": 1797974771517,
-        "chat": "120363432630962639@g.us",
-        "sender": "223506490982552@lid",
-        "action": "kick",
-        "target": "43774961021070@lid"
-      },
-      {
         "at": 1797996908367,
         "chat": "573235013678@s.whatsapp.net",
         "action": "call:block:private",
@@ -60272,6 +60265,14 @@
         "sender": "276995896258574@lid",
         "action": "ownerai:agent-cmd-auto",
         "command": "bash: ls -la /home/sora-bot",
+        "reason": "auto-ejecutado en privado"
+      },
+      {
+        "at": 1798866347621,
+        "chat": "276995896258574@lid",
+        "sender": "276995896258574@lid",
+        "action": "ownerai:agent-cmd-auto",
+        "command": "bash: grep -rn -iE \"audio|ptt|voice|transcri|\\.ogg|opus\" /home/sora-bot/handler.js /home/sora-bot/plugins/ 2>/dev/null | head -40",
         "reason": "auto-ejecutado en privado"
       }
     ],
