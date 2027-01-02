@@ -59486,13 +59486,6 @@
     },
     "moderationLog": [
       {
-        "at": 1797530778783,
-        "chat": "120363432310142560@g.us",
-        "sender": "276995896258574@lid",
-        "action": "owner:command",
-        "command": "ownerai"
-      },
-      {
         "at": 1797530836431,
         "chat": "276995896258574@lid",
         "sender": "276995896258574@lid",
@@ -60269,6 +60262,14 @@
         "action": "ownerai:agent-cmd-auto",
         "command": "cmd: tasklist /fi \"imagename eq claude.exe\"",
         "reason": "error: Error: Argumento u opción no válido - \"eq\".\nEscriba \"TASKLIST /?\" para su uso."
+      },
+      {
+        "at": 1798865106669,
+        "chat": "276995896258574@lid",
+        "sender": "276995896258574@lid",
+        "action": "ownerai:agent-cmd-auto",
+        "command": "powershell: Get-Process claude -ErrorAction SilentlyContinue | Select-Object Id,ProcessName,Path | Format-List",
+        "reason": "auto-ejecutado en privado"
       }
     ],
     "prefixes": null,
