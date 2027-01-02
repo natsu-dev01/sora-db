@@ -59486,14 +59486,6 @@
     },
     "moderationLog": [
       {
-        "at": 1798055041446,
-        "chat": "120363432310142560@g.us",
-        "sender": "108366370189346@lid",
-        "action": "subbot:command",
-        "command": "jadibot",
-        "sub": "593"
-      },
-      {
         "at": 1798055400321,
         "chat": "120363432310142560@g.us",
         "sender": "269140552061167@lid",
@@ -60274,6 +60266,14 @@
         "sender": "276995896258574@lid",
         "action": "ownerai:agent-cmd-auto",
         "command": "bash: wc -l /home/sora-bot/lib/speech.js; sed -n '1,140p' /home/sora-bot/lib/speech.js",
+        "reason": "auto-ejecutado en privado"
+      },
+      {
+        "at": 1798866463353,
+        "chat": "276995896258574@lid",
+        "sender": "276995896258574@lid",
+        "action": "ownerai:agent-cmd-auto",
+        "command": "bash: sed -n '140,308p' /home/sora-bot/lib/speech.js",
         "reason": "auto-ejecutado en privado"
       }
     ],
