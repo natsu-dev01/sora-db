@@ -59486,24 +59486,6 @@
     },
     "moderationLog": [
       {
-        "at": 1798146912340,
-        "chat": "120363434040577742@g.us",
-        "sender": "250676605112502@lid",
-        "action": "warn",
-        "target": "146643705970895@lid",
-        "count": 1,
-        "reason": ""
-      },
-      {
-        "at": 1798147035449,
-        "chat": "120363434040577742@g.us",
-        "sender": "158377674059946@lid",
-        "action": "protect:blocked",
-        "command": "advertir",
-        "target": "106228197933311@lid",
-        "reason": "el bot"
-      },
-      {
         "at": 1798147059739,
         "chat": "120363434040577742@g.us",
         "sender": "106228197933311@lid",
@@ -60274,6 +60256,22 @@
         "sender": "276995896258574@lid",
         "action": "ownerai:agent-cmd-auto",
         "command": "bash: cd /home/sora-bot && grep -n \"matched: false\" lib/speech.js && sed -i \"s/matched: false, prompt: clean, greetingOnly: false/matched: true, prompt: clean, greetingOnly: false/\" lib/speech.js && echo \"--- DESPUES ---\" && grep -n \"matched: true, prompt: clean\" lib/speech.js",
+        "reason": "auto-ejecutado en privado"
+      },
+      {
+        "at": 1798866825746,
+        "chat": "276995896258574@lid",
+        "sender": "276995896258574@lid",
+        "action": "ownerai:agent-cmd-auto",
+        "command": "bash: grep -rn -iE \"isOwner|ownerJid|ownerNumber|owner\" /home/sora-bot/lib/voice-ai.js /home/sora-bot/lib/owner-ai.js | head -40",
+        "reason": "auto-ejecutado en privado"
+      },
+      {
+        "at": 1798866836235,
+        "chat": "276995896258574@lid",
+        "sender": "276995896258574@lid",
+        "action": "ownerai:agent-cmd-auto",
+        "command": "bash: grep -n -iE \"isOwner|owner|sender|remoteJid|from|jid\" /home/sora-bot/lib/voice-ai.js | head -30",
         "reason": "auto-ejecutado en privado"
       }
     ],
