@@ -59486,14 +59486,6 @@
     },
     "moderationLog": [
       {
-        "at": 1797514042417,
-        "chat": "120363413536861196@g.us",
-        "sender": "50204359299210@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
-      {
         "at": 1797514042484,
         "chat": "120363413536861196@g.us",
         "sender": "205050697752808@lid",
@@ -60269,6 +60261,14 @@
         "action": "ownerai:agent-cmd-auto",
         "command": "powershell: gci C:\\Users\\manuelvgx -Directory -Force | %{ $n=$_.FullName; $s=(gci $n -Recurse -File -Force -EA 0 | measure Length -Sum).Sum; \"$([math]::Round($s/1MB,0)) MB",
         "reason": "error: Falta la cadena en el terminador: \".\n    + CategoryInfo          : ParserError: (:) [], ParentContainsErrorRecordException\n    + FullyQualifiedErrorId : TerminatorExpectedAtEndOfString"
+      },
+      {
+        "at": 1798863866955,
+        "chat": "276995896258574@lid",
+        "sender": "276995896258574@lid",
+        "action": "ownerai:agent-cmd-auto",
+        "command": "powershell: Get-ChildItem \"C:\\Users\\manuelvgx\" -Directory -Force | ForEach-Object { $s=(Get-ChildItem $_.FullName -Recurse -Force -ErrorAction SilentlyContinue | Measure-Object -Property Length -Sum).Sum; [PSCustomObject]@{Carpeta=$_.Name; GB=[math]::Round($s/1GB,2)} } | Sort-Object GB -Descending | Format-Table -AutoSize",
+        "reason": "error: Command failed: /mnt/c/Windows/System32/WindowsPowerShell/v1.0/powershell.exe -NoProfile -NonInteractive -Command [Console]::OutputEncoding = [System.Text.Encoding]::UTF8; Get-ChildItem \"C:\\Users\\manuelvgx\" -Directory -Force | ForEach-Object { $s=(Get-ChildItem $_.FullName -Recurse -Force -ErrorAction SilentlyContinue | Measure-Object -Property Length -Sum).Sum; [PSCustomObject]@{Carpeta=$_.Name; GB=[math]::Round($s/1GB,2)} } | Sort-Object GB -Descending | Format-Table -AutoSize\n"
       }
     ],
     "prefixes": null,
