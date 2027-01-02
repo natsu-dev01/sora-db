@@ -59486,22 +59486,6 @@
     },
     "moderationLog": [
       {
-        "at": 1797520812963,
-        "chat": "120363428169886332@g.us",
-        "sender": "163763261022452@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
-      {
-        "at": 1797520813086,
-        "chat": "120363428169886332@g.us",
-        "sender": "163763261022452@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
-      {
         "at": 1797520813242,
         "chat": "120363428169886332@g.us",
         "sender": "163763261022452@lid",
@@ -60268,6 +60252,22 @@
         "sender": "276995896258574@lid",
         "action": "ownerai:agent-cmd-auto",
         "command": "powershell: Remove-Item \"C:\\Users\\manuelvgx\\.lmstudio\" -Recurse -Force -ErrorAction SilentlyContinue; $d=Get-PSDrive C; \"{0:N2} GB libres\" -f ($d.Free/1GB)",
+        "reason": "auto-ejecutado en privado"
+      },
+      {
+        "at": 1798864535652,
+        "chat": "276995896258574@lid",
+        "sender": "276995896258574@lid",
+        "action": "ownerai:agent-cmd-auto",
+        "command": "cmd: wmic logicaldisk get caption,size,freespace",
+        "reason": "error: \"wmic\" no se reconoce como un comando interno o externo,\nprograma o archivo por lotes ejecutable."
+      },
+      {
+        "at": 1798864537397,
+        "chat": "276995896258574@lid",
+        "sender": "276995896258574@lid",
+        "action": "ownerai:agent-cmd-auto",
+        "command": "cmd: powershell -Command \"Get-PSDrive C | Select-Object Used,Free\"",
         "reason": "auto-ejecutado en privado"
       }
     ],
