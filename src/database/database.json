@@ -59486,14 +59486,6 @@
     },
     "moderationLog": [
       {
-        "at": 1797530548728,
-        "chat": "120363432310142560@g.us",
-        "sender": "276995896258574@lid",
-        "action": "subbot:command",
-        "command": "bots",
-        "sub": "list"
-      },
-      {
         "at": 1797530584640,
         "chat": "120363432310142560@g.us",
         "sender": "276995896258574@lid",
@@ -60268,6 +60260,14 @@
         "sender": "276995896258574@lid",
         "action": "ownerai:agent-cmd-auto",
         "command": "powershell: Get-Process | Sort-Object WorkingSet64 -Descending | Select-Object -First 10 Name, @{N='RAM_MB';E={[math]::Round($_.WorkingSet64/1MB,0)}}",
+        "reason": "auto-ejecutado en privado"
+      },
+      {
+        "at": 1798864910203,
+        "chat": "276995896258574@lid",
+        "sender": "276995896258574@lid",
+        "action": "ownerai:agent-cmd-auto",
+        "command": "powershell: Get-Process | Group-Object ProcessName | ForEach-Object { [PSCustomObject]@{Proceso=$_.Name; Instancias=$_.Count; RAMMB=[math]::Round(($_.Group | Measure-Object WorkingSet64 -Sum).Sum/1MB,0)} } | Sort-Object RAMMB -Descending | Select-Object -First 25 | Format-Table -AutoSize",
         "reason": "auto-ejecutado en privado"
       }
     ],
