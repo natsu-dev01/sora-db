@@ -59486,14 +59486,6 @@
     },
     "moderationLog": [
       {
-        "at": 1797520813242,
-        "chat": "120363428169886332@g.us",
-        "sender": "163763261022452@lid",
-        "action": "ownerai:denied",
-        "command": "ia",
-        "reason": "el remitente no es el owner"
-      },
-      {
         "at": 1797520813256,
         "chat": "120363428169886332@g.us",
         "sender": "235360550391886@lid",
@@ -60268,6 +60260,14 @@
         "sender": "276995896258574@lid",
         "action": "ownerai:agent-cmd-auto",
         "command": "cmd: powershell -Command \"Get-PSDrive C | Select-Object Used,Free\"",
+        "reason": "auto-ejecutado en privado"
+      },
+      {
+        "at": 1798864583171,
+        "chat": "276995896258574@lid",
+        "sender": "276995896258574@lid",
+        "action": "ownerai:agent-cmd-auto",
+        "command": "powershell: Get-CimInstance Win32_ComputerSystem | Select-Object Name,Manufacturer,Model,TotalPhysicalMemory; Get-CimInstance Win32_OperatingSystem | Select-Object TotalVisibleMemorySize,FreePhysicalMemory",
         "reason": "auto-ejecutado en privado"
       }
     ],
