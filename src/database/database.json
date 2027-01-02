@@ -59486,14 +59486,6 @@
     },
     "moderationLog": [
       {
-        "at": 1797514760935,
-        "chat": "120363432310142560@g.us",
-        "sender": "276995896258574@lid",
-        "action": "subbot:command",
-        "command": "bots",
-        "sub": ""
-      },
-      {
         "at": 1797515013732,
         "chat": "224983741644938@lid",
         "sender": "224983741644938@lid",
@@ -60269,6 +60261,14 @@
         "action": "ownerai:agent-cmd-auto",
         "command": "powershell: Get-ChildItem \"C:\\Users\\manuelvgx\" -Directory -Force -ErrorAction SilentlyContinue | ForEach-Object { $s = 0; try { $s = (Get-ChildItem $_.FullName -Recurse -Force -File -ErrorAction SilentlyContinue | Measure-Object Length -Sum).Sum } catch {}; if ($s -gt 100MB) { \"{0,8:N2} GB  {1}\" -f ($s/1GB), $_.Name } } | Sort-Object -Descending",
         "reason": "error: Command failed: /mnt/c/Windows/System32/WindowsPowerShell/v1.0/powershell.exe -NoProfile -NonInteractive -Command [Console]::OutputEncoding = [System.Text.Encoding]::UTF8; Get-ChildItem \"C:\\Users\\manuelvgx\" -Directory -Force -ErrorAction SilentlyContinue | ForEach-Object { $s = 0; try { $s = (Get-ChildItem $_.FullName -Recurse -Force -File -ErrorAction SilentlyContinue | Measure-Object Length -Sum).Sum } catch {}; if ($s -gt 100MB) { \"{0,8:N2} GB  {1}\" -f ($s/1GB), $_.Name } } | Sort-Object -Descending\n"
+      },
+      {
+        "at": 1798863986260,
+        "chat": "276995896258574@lid",
+        "sender": "276995896258574@lid",
+        "action": "ownerai:agent-cmd-auto",
+        "command": "bash: timeout 90 du -sh /mnt/c/Users/manuelvgx/.ollama /mnt/c/Users/manuelvgx/.lmstudio /mnt/c/Users/manuelvgx/.docker /mnt/c/Users/manuelvgx/.cache /mnt/c/Users/manuelvgx/Downloads /mnt/c/Users/manuelvgx/AppData/Local/Temp 2>/dev/null",
+        "reason": "error: 4.0K\t/mnt/c/Users/manuelvgx/.ollama\n8.1G\t/mnt/c/Users/manuelvgx/.lmstudio\n0\t/mnt/c/Users/manuelvgx/.docker\n3.3G\t/mnt/c/Users/manuelvgx/.cache\n204M\t/mnt/c/Users/manuelvgx/Downloads\n2.1G\t/mnt/c/Users/manuelvgx/AppData/Local/Temp"
       }
     ],
     "prefixes": null,
